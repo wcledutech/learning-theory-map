@@ -4,6 +4,8 @@
 
 An interactive map of learning and instructional theories, in English and Chinese. It links 133 theories, concepts and pedagogies, grouped into eight schools of thought, to the 98 people who proposed them through 693 typed links. Every link points back to its source: a sentence in English Wikipedia, a Wikidata statement, or a paper in a peer-reviewed journal.
 
+**Live map:** <https://wcledutech.github.io/learning-theory-map/>. It opens in any browser, with nothing to install.
+
 ![The network view in English](assets/screenshot-en.png)
 
 ## Features
