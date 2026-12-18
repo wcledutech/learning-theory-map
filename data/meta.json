@@ -1,0 +1,84 @@
+{
+ "built": "2026-12-18",
+ "method": [
+  "候选：从英文维基 4 个总览条目（Learning theory (education)、Educational psychology、Instructional theory、Learning sciences）的全部链接和 6 个相关分类中收集到 1,547 个条目。按来源打分后，排在最前面的多是“各国教育”这类导航框条目，所以没有直接按分数选点。",
+  "节点：由 Claude 挑出 133 个学习与教学理论、概念和教学法，分到 8 个流派。其中 7 个在维基上只有其他条目里的一节，SAMR 模型、先行组织者、抛锚式教学、认知灵活性理论这 4 个在维基上没有条目。",
+  "文献：维基上没有条目或只有一节的 11 个理论，改以发表在同行评议期刊上的英文原始文献为来源；另有 7 个理论的提出者没有维基条目，也补了原始文献。共 23 篇，DOI 都经 Crossref 核对。",
+  "人物：来自 Wikidata 的提出者属性、一份理论家名单、AI 抽取的提出者和上述文献，只保留至少提出了一个节点的人。人名用英文，中文界面在括号里附中文译名。",
+  "关系一，Wikidata：subclass of、part of、has part、based on、opposite of 和提出者属性，以及人物之间的 influenced by、student of、doctoral advisor。",
+  "关系二，See also：一个节点的条目在“See also”里列出另一个节点，记为“相关”；两者已有更具体的关系时，只把 See also 记为佐证来源。",
+  "关系三，AI 抽取：Claude 读每个节点条目的导言和提到其他节点的句子，以及上述文献中有摘要的那些，抽出源于、批判/对立、包含、指导、归属五类关系。每条关系都记下支撑句的开头几个词，用来生成定位原文的链接；对不上原文的一律剔除。",
+  "中文名：Claude 参考中文维基标题和 Wikidata 中文标签，以大陆学界通行译名为主名，台湾译名、繁体写法和旧译列为别名。",
+  "点的大小：英文维基近 60 天的页面浏览量；只有文献来源的节点按最小尺寸画。"
+ ],
+ "methodEn": [
+  "Candidates: 1,547 articles collected from every link in four English Wikipedia overview articles (Learning theory (education), Educational psychology, Instructional theory, Learning sciences) and six related categories. Ranking them by link sources put navigation-box pages such as “Education in [country]” on top, so nodes were not chosen by score.",
+  "Nodes: Claude selected 133 learning and instructional theories, concepts and pedagogies and grouped them into 8 schools. Seven exist on Wikipedia only as a section of another article; four (the SAMR model, advance organizer, anchored instruction and cognitive flexibility theory) have no Wikipedia article at all.",
+  "Literature: the 11 theories without a Wikipedia article of their own are sourced from peer-reviewed English-language journal articles, and original papers were added for 7 more theories whose proposers have no Wikipedia article: 23 papers in all, each DOI checked against Crossref.",
+  "People: from Wikidata's proposer properties, a list of theorists, AI-extracted proposers and the papers above; only people who proposed at least one node are kept.",
+  "Links, part 1 (Wikidata): subclass of, part of, has part, based on, opposite of and proposer properties, plus influenced by, student of and doctoral advisor between people.",
+  "Links, part 2 (See also): when one node's article lists another under “See also”, the pair is marked “related”; if a more specific link already exists, See also is kept only as corroboration.",
+  "Links, part 3 (AI extraction): Claude read each node's lead section and the sentences that mention other nodes, plus the abstracts of the papers above where available, and extracted five kinds of links: builds on, critiques or contrasts, includes, informs, and is a kind of. Each link keeps the first words of its supporting sentence to build a link back to the source; links whose words could not be found in the source were dropped.",
+  "Chinese names: Claude chose the names most used in mainland Chinese scholarship, consulting Chinese Wikipedia titles and Wikidata labels, and listed Taiwanese, traditional-script and older translations as alternatives.",
+  "Dot size: English Wikipedia page views over the last 60 days; nodes sourced only from literature are drawn at the minimum size."
+ ],
+ "refs": {
+  "10.1007/BF00120003": "Merrill, M. D. (1987). The new component design theory: Instructional design for courseware authoring. Instructional Science, 16(1), 19–34.",
+  "10.1007/BF00177327": "Reigeluth, C. M., Merrill, M. D., Wilson, B. G., & Spiller, R. T. (1980). The elaboration theory of instruction: A model for sequencing and synthesizing instruction. Instructional Science, 9(3), 195–219.",
+  "10.1007/s11528-016-0091-y": "Hamilton, E. R., Rosenberg, J. M., & Akcaoglu, M. (2016). The substitution augmentation modification redefinition (SAMR) model: A critical review and suggestions for its use. TechTrends, 60(5), 433–441.",
+  "10.1016/S1096-7516(00)00016-6": "Garrison, D. R., Anderson, T., & Archer, W. (1999). Critical inquiry in a text-based environment: Computer conferencing in higher education. The Internet and Higher Education, 2(2–3), 87–105.",
+  "10.1037/0033-295X.100.3.363": "Ericsson, K. A., Krampe, R. T., & Tesch-Römer, C. (1993). The role of deliberate practice in the acquisition of expert performance. Psychological Review, 100(3), 363–406.",
+  "10.1037/0033-295X.95.2.256": "Dweck, C. S., & Leggett, E. L. (1988). A social-cognitive approach to motivation and personality. Psychological Review, 95(2), 256–273.",
+  "10.1037/h0046669": "Ausubel, D. P. (1960). The use of advance organizers in the learning and retention of meaningful verbal material. Journal of Educational Psychology, 51(5), 267–272.",
+  "10.1080/00461520.2014.965823": "Chi, M. T. H., & Wylie, R. (2014). The ICAP framework: Linking cognitive engagement to active learning outcomes. Educational Psychologist, 49(4), 219–243.",
+  "10.1080/13639080020028747": "Engeström, Y. (2001). Expansive learning at work: Toward an activity theoretical reconceptualization. Journal of Education and Work, 14(1), 133–156.",
+  "10.1111/j.1467-8624.2007.00995.x": "Blackwell, L. S., Trzesniewski, K. H., & Dweck, C. S. (2007). Implicit theories of intelligence predict achievement across an adolescent transition: A longitudinal study and an intervention. Child Development, 78(1), 246–263.",
+  "10.1111/j.1467-9620.2006.00684.x": "Mishra, P., & Koehler, M. J. (2006). Technological pedagogical content knowledge: A framework for teacher knowledge. Teachers College Record, 108(6), 1017–1054.",
+  "10.1111/j.1756-8765.2008.01005.x": "Chi, M. T. H. (2009). Active-constructive-interactive: A conceptual framework for differentiating learning activities. Topics in Cognitive Science, 1(1), 73–105.",
+  "10.1207/s1532690xci0102_1": "Palincsar, A. S., & Brown, A. L. (1984). Reciprocal teaching of comprehension-fostering and comprehension-monitoring activities. Cognition and Instruction, 1(2), 117–175.",
+  "10.1287/mnsc.35.8.982": "Davis, F. D., Bagozzi, R. P., & Warshaw, P. R. (1989). User acceptance of computer technology: A comparison of two theoretical models. Management Science, 35(8), 982–1003.",
+  "10.17763/haer.57.1.j463w79r56455411": "Shulman, L. S. (1987). Knowledge and teaching: Foundations of the new reform. Harvard Educational Review, 57(1), 1–23.",
+  "10.19173/irrodl.v13i1.1076": "Blaschke, L. M. (2012). Heutagogy and lifelong learning: A review of heutagogical practice and self-determined learning. International Review of Research in Open and Distributed Learning, 13(1), 56–71.",
+  "10.2190/4T1B-HBP0-3F7E-J4PN": "Jacobson, M. J., & Spiro, R. J. (1995). Hypertext learning environments, cognitive flexibility, and the transfer of complex knowledge: An empirical investigation. Journal of Educational Computing Research, 12(4), 301–333.",
+  "10.2307/249008": "Davis, F. D. (1989). Perceived usefulness, perceived ease of use, and user acceptance of information technology. MIS Quarterly, 13(3), 319–340.",
+  "10.2307/30036540": "Venkatesh, V., Morris, M. G., Davis, G. B., & Davis, F. D. (2003). User acceptance of information technology: Toward a unified view. MIS Quarterly, 27(3), 425–478.",
+  "10.29173/cmplct8766": "Hase, S., & Kenyon, C. (2007). Heutagogy: A child of complexity theory. Complicity: An International Journal of Complexity and Education, 4(1).",
+  "10.3102/0013189X015002004": "Shulman, L. S. (1986). Those who understand: Knowledge growth in teaching. Educational Researcher, 15(2), 4–14.",
+  "10.3102/0013189X018001032": "Brown, J. S., Collins, A., & Duguid, P. (1989). Situated cognition and the culture of learning. Educational Researcher, 18(1), 32–42.",
+  "10.3102/0013189X019006002": "Cognition and Technology Group at Vanderbilt. (1990). Anchored instruction and its relationship to situated cognition. Educational Researcher, 19(6), 2–10."
+ },
+ "anchors": {
+  "behaviorism": [
+   0.0,
+   -1.0
+  ],
+  "cognitivism": [
+   1.1314,
+   -0.7071
+  ],
+  "constructivism": [
+   1.6,
+   0.0
+  ],
+  "sociocultural": [
+   1.1314,
+   0.7071
+  ],
+  "experiential": [
+   0.0,
+   1.0
+  ],
+  "motivation": [
+   -1.1314,
+   0.7071
+  ],
+  "instructional": [
+   -1.6,
+   0.0
+  ],
+  "edtech": [
+   -1.1314,
+   -0.7071
+  ]
+ }
+}
