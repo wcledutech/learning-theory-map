@@ -1,0 +1,370 @@
+[
+  {
+    "id": "self-concept",
+    "zh": "自我概念",
+    "zh_alt": ["自我观念", "自我觀念", "自我观", "自我结构"],
+    "en": "Self-concept",
+    "type": "concept",
+    "lane": "motivation",
+    "year": null,
+    "proposers": [],
+    "def_zh": "个体对自身特征、能力与社会角色等所持有的一整套描述性信念，回答“我是谁”，区别于评价性的自尊。",
+    "def_en": "A person's organized set of descriptive beliefs about their own traits, abilities and social roles; unlike self-esteem, it describes rather than evaluates the self.",
+    "relations": [
+      {
+        "from": "andragogy", "to": "self-concept", "type": "has_concept",
+        "note_zh": "自我概念是Knowles成人教育学的原则之一：成人须为自己的学习决定负责",
+        "note_en": "Self-concept is one of Knowles' andragogy principles: adults need to take responsibility for decisions about their own education.",
+        "evidence": {"kind": "wiki", "article": "Andragogy", "quote_start": "Self-concept: Adults need to be responsible for their decisions"},
+        "conf": "high"
+      },
+      {
+        "from": "self-efficacy", "to": "self-concept", "type": "contrasts",
+        "note_zh": "与自我效能感相比，自我概念的测量更概括，还包含与行为相关的自我价值感",
+        "note_en": "Compared with self-efficacy, self-concept is measured more generally and also includes feelings of self-worth tied to the behaviors.",
+        "evidence": {"kind": "wiki", "article": "Self-efficacy", "quote_start": "Self-concept is measured more generally and includes the evaluation"},
+        "conf": "high"
+      },
+      {
+        "from": "expectancy-value-theory", "to": "self-concept", "type": "has_concept",
+        "note_zh": "期望价值理论中的期望与自我概念、自我效能感等能力信念相关",
+        "note_en": "In expectancy-value theory, expectancies are tied to ability beliefs such as self-concept and self-efficacy.",
+        "evidence": {"kind": "wiki", "article": "Expectancy-value theory", "quote_start": "Expectancies are related to ability-beliefs such as self-concept and"},
+        "conf": "medium"
+      },
+      {
+        "from": "humanistic-psychology", "to": "self-concept", "type": "has_concept",
+        "note_zh": "人本主义疗法帮助来访者理解当下，把积极经验纳入其真实的自我概念",
+        "note_en": "Humanistic therapy helps clients understand the present and add positive experiences to their real self-concept.",
+        "evidence": {"kind": "wiki", "article": "Humanistic psychology", "quote_start": "Through humanistic therapy, an understanding of the present allows clients"},
+        "conf": "medium"
+      },
+      {
+        "from": "self-concept", "to": "schema-psychology", "type": "has_concept",
+        "note_zh": "自我概念由个体的自我图式构成，并与自尊、自我知识等共同组成整体自我",
+        "note_en": "Self-concept consists of one's self-schemas and, together with self-esteem and self-knowledge, makes up the whole self.",
+        "evidence": {"kind": "wiki", "article": "Self-concept", "quote_start": "Self-concept is made up of one's self-schemas, and interacts"},
+        "conf": "medium"
+      },
+      {
+        "from": "self-concept", "to": "maslow-s-hierarchy-of-needs", "type": "related",
+        "note_zh": "Maslow推动了自我概念的普及，并把自我实现纳入其需求层次理论",
+        "note_en": "Maslow, who helped popularize self-concept, built his idea of self-actualization into his hierarchy of needs.",
+        "evidence": {"kind": "wiki", "article": "Self-concept", "quote_start": "Abraham Maslow applied his concept of self-actualization in his"},
+        "conf": "medium"
+      },
+      {
+        "from": "cooperative-learning", "to": "self-concept", "type": "related",
+        "note_zh": "合作学习让学生共同学习，可提升自尊与自我概念并促进积极交往",
+        "note_en": "Working together in cooperative learning raises students' self-esteem and self-concept and fosters positive peer relationships.",
+        "evidence": {"kind": "wiki", "article": "Cooperative learning", "quote_start": "Student perceptions of each other are enhanced when given the"},
+        "conf": "high"
+      },
+      {
+        "from": "metacognition", "to": "self-concept", "type": "related",
+        "note_zh": "社会元认知与自我概念存在交互，可从关于自我的内隐理论中看出",
+        "note_en": "Social metacognition interacts with self-concept, as seen in people's implicit theories about the self.",
+        "evidence": {"kind": "wiki", "article": "Metacognition", "quote_start": "An example of the interaction between social metacognition and self-concept"},
+        "conf": "medium"
+      }
+    ]
+  },
+  {
+    "id": "samr-model",
+    "zh": "SAMR模型",
+    "zh_alt": ["SAMR模式", "替代-增强-修改-重塑模型", "替代-增强-修改-重新定义模型", "替代、擴增、修改、重新定義模式"],
+    "en": "SAMR model",
+    "type": "theory",
+    "lane": "edtech",
+    "year": 2006,
+    "proposers": [],
+    "def_zh": "按技术对学习任务的改造程度，将课堂技术整合分为替代、增强、修改、重塑四个层级的模型。",
+    "def_en": "A four-level model (Substitution, Augmentation, Modification, Redefinition) describing how far classroom technology use enhances or transforms learning tasks.",
+    "relations": []
+  },
+  {
+    "id": "advance-organizer",
+    "zh": "先行组织者",
+    "zh_alt": ["先行組織者", "前导组织者", "前導組體", "先行组织", "先行组织者策略"],
+    "en": "Advance organizer",
+    "type": "pedagogy",
+    "lane": "cognitivism",
+    "year": 1960,
+    "proposers": [],
+    "def_zh": "在学习新材料之前呈现的、抽象概括程度更高的引导性材料，用来把新知识与已有认知结构联系起来。",
+    "def_en": "Introductory material, more general and inclusive than the content that follows, presented before learning to link new information to learners' existing cognitive structure.",
+    "relations": [
+      {
+        "from": "meaningful-learning", "to": "advance-organizer", "type": "applied_as",
+        "note_zh": "研究假设：预先引入上位概念（组织者）可促进有意义言语材料的学习与保持",
+        "note_en": "Hypothesis tested: introducing relevant subsuming concepts (organizers) in advance aids learning and retention of meaningful verbal material.",
+        "evidence": {"kind": "lit", "doi": "10.1037/h0046669", "quote_start": "The purpose of this study is to test the"},
+        "conf": "high"
+      }
+    ]
+  },
+  {
+    "id": "anchored-instruction",
+    "zh": "抛锚式教学",
+    "zh_alt": ["抛锚式教学法", "锚定式教学", "锚式教学", "錨式情境教學", "錨定式教學"],
+    "en": "Anchored instruction",
+    "type": "pedagogy",
+    "lane": "sociocultural",
+    "year": 1990,
+    "proposers": [],
+    "def_zh": "把教学“锚定”在逼真的问题情境故事（如视频案例）中，让学生在探究和解决复杂问题中学习的教学方法。",
+    "def_en": "An instructional approach that situates learning in realistic problem narratives, often video-based, that students explore and solve, recreating apprenticeship-like learning in classrooms.",
+    "relations": [
+      {
+        "from": "situated-cognition", "to": "anchored-instruction", "type": "applied_as",
+        "note_zh": "情境认知为抛锚式教学提供框架，后者把教学锚定在影碟呈现的问题解决环境中",
+        "note_en": "Situated cognition provides the framework for anchored instruction, which situates teaching in videodisc-based problem-solving environments.",
+        "evidence": {"kind": "lit", "doi": "10.3102/0013189X019006002", "quote_start": "We argue that situated cognition provides a broad, useful framework"},
+        "conf": "high"
+      },
+      {
+        "from": "situated-learning", "to": "anchored-instruction", "type": "applied_as",
+        "note_zh": "抛锚式教学与基于案例学习、认知学徒制等被视为符合情境学习观的教学技术",
+        "note_en": "Anchored instruction, like case-based learning and cognitive apprenticeship, counts as a technique consistent with the situated learning perspective.",
+        "evidence": {"kind": "wiki", "article": "Situated cognition", "quote_start": "Classroom practices such as project-based learning and problem-based learning"},
+        "conf": "medium"
+      },
+      {
+        "from": "constructivism-philosophy-of-education", "to": "anchored-instruction", "type": "applied_as",
+        "note_zh": "建构主义认为互动式学习可借助互惠教学、认知学徒制、抛锚式教学等方法实现",
+        "note_en": "Constructivist interactive learning can be facilitated through approaches such as reciprocal teaching, cognitive apprenticeship and anchored instruction.",
+        "evidence": {"kind": "wiki", "article": "Constructivism (philosophy of education)", "quote_start": "Interactive learning can be facilitated through various approaches such as"},
+        "conf": "medium"
+      }
+    ]
+  },
+  {
+    "id": "cognitive-flexibility-theory",
+    "zh": "认知灵活性理论",
+    "zh_alt": ["认知弹性理论", "認知彈性理論", "認知靈活性理論"],
+    "en": "Cognitive flexibility theory",
+    "type": "theory",
+    "lane": "constructivism",
+    "year": 1988,
+    "proposers": [],
+    "def_zh": "主张在劣构领域中，通过从多个情境和视角反复考察案例来学习，从而形成能灵活迁移的知识的理论。",
+    "def_en": "A theory holding that learners best master complex, ill-structured domains by revisiting cases from multiple perspectives and contexts, building knowledge that transfers flexibly to new situations.",
+    "relations": [
+      {
+        "from": "cognitive-flexibility-theory", "to": "transfer-of-learning", "type": "related",
+        "note_zh": "多情境呈现知识的超文本学习环境虽事实记忆较弱，却促进了更好的知识迁移",
+        "note_en": "A hypertext environment presenting knowledge in multiple contexts yielded weaker factual recall but superior knowledge transfer.",
+        "evidence": {"kind": "lit", "doi": "10.2190/4T1B-HBP0-3F7E-J4PN", "quote_start": "The main results of the study revealed that although the"},
+        "conf": "medium"
+      },
+      {
+        "from": "worked-example-effect", "to": "cognitive-flexibility-theory", "type": "related",
+        "note_zh": "Spiro等认为提供体现多种策略的丰富样例，有助于广泛迁移和认知灵活性",
+        "note_en": "Spiro and colleagues held that varied examples showing multiple strategies foster broad transfer and cognitive flexibility.",
+        "evidence": {"kind": "wiki", "article": "Worked-example effect", "quote_start": "In addition, Spiro, Feltovich, Jacobson, & Coulson affirmed that"},
+        "conf": "medium"
+      }
+    ]
+  },
+  {
+    "id": "icap-framework",
+    "relations": [
+      {
+        "from": "icap-framework", "to": "active-learning", "type": "builds_on",
+        "note_zh": "ICAP框架把常用的主动、建构、互动等术语按外显活动与学习过程加以区分",
+        "note_en": "ICAP sharpens the loosely used terms active, constructive and interactive by defining them through observable activities and learning processes.",
+        "evidence": {"kind": "lit", "doi": "10.1111/j.1756-8765.2008.01005.x", "quote_start": "Thus, a framework is provided here that offers a"},
+        "conf": "medium"
+      }
+    ]
+  },
+  {
+    "id": "pedagogical-content-knowledge",
+    "relations": [
+      {
+        "from": "technological-pedagogical-content-knowledge", "to": "pedagogical-content-knowledge", "type": "has_concept",
+        "note_zh": "TPACK框架中，两类知识交叉形成PCK、TCK、TPK等更具体的知识",
+        "note_en": "In TPACK, pedagogical content knowledge is one of the specific knowledge forms where two of its three categories intersect.",
+        "evidence": {"kind": "wiki", "article": "Technological pedagogical content knowledge", "quote_start": "At the intersection of two categories are more specific"},
+        "conf": "high"
+      }
+    ]
+  },
+  {
+    "id": "growth-mindset",
+    "relations": [
+      {
+        "from": "growth-mindset", "to": "goal-orientation", "type": "related",
+        "note_zh": "Dweck等的模型认为内隐理论引导个体趋向特定目标，进而形成不同行为模式",
+        "note_en": "Dweck and Leggett's model holds that implicit theories orient people toward particular goals, which produce different behavior patterns.",
+        "evidence": {"kind": "lit", "doi": "10.1037/0033-295X.95.2.256", "quote_start": "The model specifies how individuals ' implicit theories orient them"},
+        "conf": "medium"
+      },
+      {
+        "from": "growth-mindset", "to": "attribution-psychology", "type": "related",
+        "note_zh": "智力内隐理论影响成绩的中介模型中包含学习目标、努力信念与因果归因",
+        "note_en": "A mediational model linking implicit theories of intelligence to achievement included learning goals, effort beliefs and causal attributions.",
+        "evidence": {"kind": "lit", "doi": "10.1111/j.1467-8624.2007.00995.x", "quote_start": "A mediational model including learning goals, positive beliefs about effort,"},
+        "conf": "medium"
+      },
+      {
+        "from": "growth-mindset", "to": "learned-helplessness", "type": "related",
+        "note_zh": "Dweck等的模型用内隐理论与目标来解释掌握型与无助型两种行为模式",
+        "note_en": "Dweck and Leggett's model explains the mastery-oriented and helpless behavior patterns through implicit theories and goals.",
+        "evidence": {"kind": "lit", "doi": "10.1037/0033-295X.95.2.256", "quote_start": "Past work has documented and described major patterns of"},
+        "conf": "medium"
+      }
+    ]
+  },
+  {
+    "id": "deliberate-practice",
+    "relations": [
+      {
+        "from": "active-learning", "to": "deliberate-practice", "type": "has_concept",
+        "note_zh": "主动学习的相关原则强调刻意练习，即通过持续而有目的的重复来发现并纠正错误",
+        "note_en": "An active-learning principle stresses deliberate practice: finding and correcting errors through sustained, purposeful repetition.",
+        "evidence": {"kind": "wiki", "article": "Active learning", "quote_start": "The principle further stresses the importance of deliberate practice,"},
+        "conf": "medium"
+      }
+    ]
+  },
+  {
+    "id": "component-display-theory",
+    "relations": [
+      {
+        "from": "component-display-theory", "to": "instructional-design", "type": "applied_as",
+        "note_zh": "Merrill的成分显示理论聚焦教学材料的呈现技术，服务于教学设计",
+        "note_en": "Merrill's Component Display Theory, cited in instructional design, focuses on techniques for presenting instructional materials.",
+        "evidence": {"kind": "wiki", "article": "Instructional design", "quote_start": "David Merrill for instance developed Component Display Theory (CDT),"},
+        "conf": "medium"
+      }
+    ]
+  },
+  {
+    "id": "elaboration-theory",
+    "relations": [
+      {
+        "from": "elaboration-theory", "to": "instructional-design", "type": "applied_as",
+        "note_zh": "Reigeluth及其细化理论被列为教学设计领域的代表性贡献",
+        "note_en": "The instructional design article lists Reigeluth's Elaboration Theory among influential contributions to the field.",
+        "evidence": {"kind": "wiki", "article": "Instructional design", "quote_start": "Reigeluth, Charles – Elaboration Theory, \"Green Books\""},
+        "conf": "medium"
+      }
+    ]
+  },
+  {
+    "id": "heutagogy",
+    "relations": [
+      {
+        "from": "heutagogy", "to": "andragogy", "type": "builds_on",
+        "note_zh": "自我决定学习的实践与原则植根于成人教育学",
+        "note_en": "Heutagogy is a form of self-determined learning whose practices and principles are rooted in andragogy.",
+        "evidence": {"kind": "lit", "doi": "10.19173/irrodl.v13i1.1076", "quote_start": "Heutagogy, a form of self-determined learning with practices"},
+        "conf": "high"
+      },
+      {
+        "from": "heutagogy", "to": "distance-education", "type": "applied_as",
+        "note_zh": "自我决定学习被提出作为在远程教育中应用新兴技术、指导远程教学实践的理论",
+        "note_en": "Heutagogy has been proposed as a theory for applying emerging technologies in distance education and guiding its practice.",
+        "evidence": {"kind": "lit", "doi": "10.19173/irrodl.v13i1.1076", "quote_start": "The approach has been proposed as a theory for applying"},
+        "conf": "high"
+      },
+      {
+        "from": "heutagogy", "to": "student-centered-learning", "type": "is_a",
+        "note_zh": "自我决定学习以学习者为中心，学习过程中的决定由学生自己掌控",
+        "note_en": "In heutagogy, learning is learner-centric: students themselves make the decisions about their learning process.",
+        "evidence": {"kind": "wiki", "article": "Andragogy", "quote_start": "In addition, in heutagogy, learning is learner-centric - where"},
+        "conf": "medium"
+      }
+    ]
+  },
+  {
+    "id": "technology-acceptance-model",
+    "relations": []
+  },
+  {
+    "id": "unified-theory-of-acceptance-and-use-of-technology",
+    "relations": [
+      {
+        "from": "unified-theory-of-acceptance-and-use-of-technology", "to": "technology-acceptance-model", "type": "builds_on",
+        "note_zh": "UTAUT整合了包括技术接受模型在内的八个用户接受模型的要素",
+        "note_en": "UTAUT integrates elements of eight user-acceptance models, including the technology acceptance model.",
+        "evidence": {"kind": "lit", "doi": "10.2307/30036540", "quote_start": "The eight models reviewed are the theory of reasoned"},
+        "conf": "high"
+      },
+      {
+        "from": "unified-theory-of-acceptance-and-use-of-technology", "to": "diffusion-of-innovations", "type": "builds_on",
+        "note_zh": "UTAUT整合的八个模型之一是创新扩散理论",
+        "note_en": "Innovation diffusion theory is one of the eight models whose elements UTAUT integrates.",
+        "evidence": {"kind": "lit", "doi": "10.2307/30036540", "quote_start": "The eight models reviewed are the theory of reasoned"},
+        "conf": "high"
+      },
+      {
+        "from": "unified-theory-of-acceptance-and-use-of-technology", "to": "social-cognitive-theory", "type": "builds_on",
+        "note_zh": "UTAUT整合的八个模型之一是社会认知理论",
+        "note_en": "Social cognitive theory is one of the eight models whose elements UTAUT integrates.",
+        "evidence": {"kind": "lit", "doi": "10.2307/30036540", "quote_start": "The eight models reviewed are the theory of reasoned"},
+        "conf": "high"
+      }
+    ]
+  },
+  {
+    "id": "cultural-historical-activity-theory",
+    "relations": [
+      {
+        "from": "cultural-historical-activity-theory", "to": "activity-theory", "type": "builds_on",
+        "note_zh": "文化历史活动理论历经三代发展，第三代以两个互动的活动系统为分析单位",
+        "note_en": "Cultural-historical activity theory evolved through three generations; the third takes two interacting activity systems as its unit of analysis.",
+        "evidence": {"kind": "lit", "doi": "10.1080/13639080020028747", "quote_start": "Cultural-historical activity theory has evolved through three generations of"},
+        "conf": "medium"
+      }
+    ]
+  },
+  {
+    "id": "reciprocal-teaching",
+    "relations": [
+      {
+        "from": "reciprocal-teaching", "to": "transfer-of-learning", "type": "related",
+        "note_zh": "互惠教学提升了阅读理解，并使所训练的概括、提问、澄清技能迁移到新任务",
+        "note_en": "Reciprocal teaching improved comprehension and led to transfer of the trained summarizing, questioning and clarifying skills to novel tasks.",
+        "evidence": {"kind": "lit", "doi": "10.1207/s1532690xci0102_1", "quote_start": "It also led to sizable gains on criterion tests"},
+        "conf": "medium"
+      }
+    ]
+  },
+  {
+    "id": "situated-cognition",
+    "relations": [
+      {
+        "from": "situated-cognition", "to": "cognitive-apprenticeship", "type": "applied_as",
+        "note_zh": "Brown等主张以尊重知识情境性的认知学徒制替代传统教学实践",
+        "note_en": "Brown, Collins and Duguid propose cognitive apprenticeship, which honors the situated nature of knowledge, as an alternative to conventional schooling.",
+        "evidence": {"kind": "lit", "doi": "10.3102/0013189X018001032", "quote_start": "As an alternative to conventional practices, they propose cognitive"},
+        "conf": "high"
+      }
+    ]
+  },
+  {
+    "id": "technological-pedagogical-content-knowledge",
+    "relations": [
+      {
+        "from": "technological-pedagogical-content-knowledge", "to": "pedagogical-content-knowledge", "type": "builds_on",
+        "note_zh": "TPACK在Shulman的学科教学知识基础上，扩展到教师的技术整合",
+        "note_en": "TPACK builds on Shulman's pedagogical content knowledge and extends it to teachers' integration of technology.",
+        "evidence": {"kind": "lit", "doi": "10.1111/j.1467-9620.2006.00684.x", "quote_start": "In this article we propose a conceptual framework for"},
+        "conf": "high"
+      },
+      {
+        "from": "technological-pedagogical-content-knowledge", "to": "educational-technology", "type": "is_a",
+        "note_zh": "TPACK是为教育技术领域提出的概念框架，以弥补该领域理论基础的不足",
+        "note_en": "TPACK was proposed as a conceptual framework for educational technology, a field criticized for lacking theoretical grounding.",
+        "evidence": {"kind": "lit", "doi": "10.1111/j.1467-9620.2006.00684.x", "quote_start": "In this article we propose a conceptual framework for"},
+        "conf": "medium"
+      }
+    ]
+  },
+  {
+    "id": "community-of-inquiry",
+    "relations": []
+  }
+]

@@ -1,0 +1,409 @@
+[
+ {
+  "id": "self-efficacy",
+  "zh": "自我效能感",
+  "zh_alt": ["自我效能", "自我效能信念", "自我效力感"],
+  "type": "concept",
+  "lane": "motivation",
+  "year": 1977,
+  "year_basis": "text",
+  "proposers": ["p-albert-bandura"],
+  "def_zh": "个体对自己能否组织并执行达成特定目标所需行动的能力信念。",
+  "def_en": "A person's judgment of how capable they are of carrying out the actions needed to succeed at a particular task or goal.",
+  "relations": [
+   {"target": "social-cognitive-theory", "type": "is_a", "note_zh": "自我效能理论处于班杜拉社会认知理论的核心", "quote_start": "The theory of self-efficacy lies at the center of", "conf": "high"},
+   {"target": "learned-helplessness", "type": "related", "note_zh": "低自我效能可能使人陷入习得性无助状态", "quote_start": "A negative effect of low self-efficacy is that", "conf": "high"},
+   {"target": "social-learning-theory", "type": "related", "note_zh": "文中将社会学习理论列为理解自我效能的理论视角之一", "quote_start": "Social learning theory describes the acquisition of skills that", "conf": "medium"},
+   {"target": "attribution-psychology", "type": "related", "note_zh": "归因理论探讨归因信念与自我知觉的互动，作为相关理论视角", "quote_start": "Attribution theory focuses on how people attribute events and", "conf": "medium"},
+   {"target": "metacognition", "type": "related", "note_zh": "元认知取向的干预可使自我效能信念与实际能力相匹配", "quote_start": "Self-regulatory and metacognitive approaches that address students' conceptions", "conf": "medium"},
+   {"target": "self-regulated-learning", "type": "related", "note_zh": "自我调节取向的教学可使学生的自我效能信念与实际能力相符", "quote_start": "Self-regulatory and metacognitive approaches that address students' conceptions", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "self-regulated-learning",
+  "zh": "自我调节学习",
+  "zh_alt": ["自我调控学习", "自主学习", "自我調節學習", "自我調整學習", "自律學習"],
+  "type": "theory",
+  "lane": "motivation",
+  "year": 1986,
+  "year_basis": "knowledge",
+  "proposers": ["p-barry-zimmerman"],
+  "def_zh": "学习者借助元认知、学习策略和动机，主动计划、监控并调节自身学习以实现目标的过程。",
+  "def_en": "Learning in which students actively plan, monitor and adjust their own thinking, strategies, motivation and behaviour in pursuit of their learning goals.",
+  "relations": [
+   {"target": "metacognition", "type": "has_concept", "note_zh": "自我调节学习由元认知、策略性行动和学习动机共同引导", "quote_start": "Broadly speaking, it refers to learning that is guided", "conf": "high"},
+   {"target": "self-efficacy", "type": "has_concept", "note_zh": "预备阶段需评估动机状态与自我效能，自我调节者通常自我效能较高", "quote_start": "This stage involves determining motivational states, self-efficacy, and", "conf": "medium"},
+   {"target": "growth-mindset", "type": "related", "note_zh": "自我调节学习者持能力可增长的增量观而非固定观", "quote_start": "These learners hold incremental beliefs about intelligence", "conf": "medium"},
+   {"target": "information-processing-theory", "type": "related", "note_zh": "教师可借助信息加工模型培养自我调节学习者", "quote_start": "During a student's school career, the primary goal of", "conf": "medium"},
+   {"target": "reciprocal-teaching", "type": "applied_as", "note_zh": "交互式教学等策略可用于培养学生的自我调节能力", "quote_start": "In the area of literacy instruction, educators can teach", "conf": "medium"},
+   {"target": "project-based-learning", "type": "applied_as", "note_zh": "项目式学习被列为培养自我调节学习者的策略之一", "quote_start": "In the area of literacy instruction, educators can teach", "conf": "medium"},
+   {"target": "educational-technology", "type": "related", "note_zh": "在允许自主选择的在线课程中，自我调节对学业成功尤为重要", "quote_start": "Self-regulation is an important construct in student success", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "social-cognitive-theory",
+  "zh": "社会认知理论",
+  "zh_alt": ["社会认知论", "社會認知理論", "社會認知論"],
+  "type": "theory",
+  "lane": "motivation",
+  "year": 1986,
+  "year_basis": "text",
+  "proposers": ["p-albert-bandura"],
+  "def_zh": "班杜拉提出的理论，认为个人、行为与环境三者交互决定人的行为，强调观察学习与自我效能。",
+  "def_en": "Bandura's theory that behaviour results from continuous interplay among personal factors, behaviour and environment, giving central roles to learning by observing others and to self-efficacy.",
+  "relations": [
+   {"target": "social-learning-theory", "type": "builds_on", "note_zh": "班杜拉将其作为自身社会学习理论的扩展提出", "quote_start": "This theory was advanced by Albert Bandura as an", "conf": "high"},
+   {"target": "self-efficacy", "type": "has_concept", "note_zh": "自我效能是社会认知理论的六大构念之一", "quote_start": "Self-efficacy is just one of six constructs that SCT", "conf": "high"},
+   {"target": "reciprocal-determinism", "type": "has_concept", "note_zh": "交互决定论是社会认知理论的基础构念之一", "quote_start": "Self-efficacy is just one of six constructs that SCT", "conf": "high"},
+   {"target": "observational-learning", "type": "has_concept", "note_zh": "观察学习是社会认知理论的基础构念之一", "quote_start": "Self-efficacy is just one of six constructs that SCT", "conf": "high"}
+  ]
+ },
+ {
+  "id": "social-learning-theory",
+  "zh": "社会学习理论",
+  "zh_alt": ["社會學習理論", "社会学习论"],
+  "type": "theory",
+  "lane": "motivation",
+  "year": 1963,
+  "year_basis": "text",
+  "proposers": ["p-albert-bandura"],
+  "def_zh": "认为人可通过观察和模仿他人及其行为后果（替代强化）习得新行为、态度与情绪反应的学习理论。",
+  "def_en": "A theory that people learn new behaviour vicariously, by observing models and the rewards or punishments those models receive, rather than only through their own reinforcement.",
+  "relations": [
+   {"target": "behaviorism", "type": "builds_on", "note_zh": "在传统行为主义强化理论基础上扩展，强调学习者内部过程", "quote_start": "The theory expands on traditional behavioral theories, in which", "conf": "high"},
+   {"target": "operant-conditioning", "type": "contrasts", "note_zh": "班杜拉认为操作性条件作用不足以解释人际情境中的学习", "quote_start": "Within this context, Albert Bandura studied learning processes that", "conf": "high"},
+   {"target": "observational-learning", "type": "has_concept", "note_zh": "核心主张是通过观察与模仿他人习得行为", "quote_start": "Social learning theory is a psychological theory of social", "conf": "high"},
+   {"target": "reciprocal-determinism", "type": "has_concept", "note_zh": "认知、环境与行为相互影响，即交互决定论", "quote_start": "Cognition, environment, and behavior all mutually influence each other", "conf": "high"}
+  ],
+  "flag": "year 1963 = Bandura & Walters book; Bandura's book 'Social Learning Theory' is 1977"
+ },
+ {
+  "id": "addie-model",
+  "zh": "ADDIE模型",
+  "zh_alt": ["ADDIE模式", "ADDIE教学设计模型"],
+  "type": "theory",
+  "lane": "instructional",
+  "year": 1975,
+  "year_basis": "text",
+  "proposers": [],
+  "def_zh": "把教学开发划分为分析、设计、开发、实施、评价五个阶段的通用教学系统设计流程模型。",
+  "def_en": "A generic instructional systems design process that organizes the building of courses and training into analysis, design, development, implementation and evaluation phases.",
+  "relations": [
+   {"target": "instructional-design", "type": "is_a", "note_zh": "ADDIE是教学设计人员广泛使用的教学系统设计框架", "quote_start": "The ADDIE model is an instructional systems design (ISD)", "conf": "high"},
+   {"target": "formative-assessment", "type": "has_concept", "note_zh": "形成性评价贯穿ADDIE各阶段，总结性评价针对成品", "quote_start": "Formative evaluation is present in each stage of the", "conf": "medium"},
+   {"target": "instructional-theory", "type": "related", "note_zh": "文中指出教学理论对教学材料设计十分重要", "quote_start": "Instructional theories are important in instructional materials design.", "conf": "medium"}
+  ],
+  "flag": "developed institutionally (Florida State University for the US military); no individual proposer"
+ },
+ {
+  "id": "active-learning",
+  "zh": "主动学习",
+  "zh_alt": ["主動學習", "积极学习"],
+  "type": "pedagogy",
+  "lane": "instructional",
+  "year": 1991,
+  "year_basis": "text",
+  "proposers": [],
+  "def_zh": "让学生通过讨论、写作、解决问题等活动亲身参与学习过程，而非被动听讲的教学方式。",
+  "def_en": "An instructional approach in which students learn by doing things such as discussing, writing and solving problems, instead of only listening passively to the teacher.",
+  "relations": [
+   {"target": "constructivism-philosophy-of-education", "type": "builds_on", "note_zh": "主动学习与建构主义原则相契合", "quote_start": "Active learning coordinates with the principles of constructivism which", "conf": "medium"},
+   {"target": "social-constructivism", "type": "builds_on", "note_zh": "受维果茨基影响的建构观主张在认知策略框架下开展合作小组学习", "quote_start": "Constructivism, influenced by researchers such as Lev Vygotsky, suggests", "conf": "medium"},
+   {"target": "discovery-learning", "type": "has_concept", "note_zh": "受布鲁纳影响的发现学习被列为主动学习途径之一", "quote_start": "Learning through discovery, influenced by Jerome Bruner, where students", "conf": "medium"},
+   {"target": "meaningful-learning", "type": "related", "note_zh": "文中列出受奥苏贝尔影响、重视先前知识的有意义接受学习", "quote_start": "Learning through meaningful reception, influenced by David Ausubel, who", "conf": "medium"},
+   {"target": "collaborative-learning", "type": "has_concept", "note_zh": "合作学习小组被列为主动学习的有效形式", "quote_start": "A collaborative learning group is a successful way to", "conf": "medium"},
+   {"target": "desirable-difficulty", "type": "has_concept", "note_zh": "该原则纳入合意困难：活动应足够有挑战但不致负担过重", "quote_start": "The maxim also incorporates the concept of desirable difficulty,", "conf": "medium"},
+   {"target": "deliberate-practice", "type": "has_concept", "note_zh": "该原则强调通过持续有目的的重复识别并纠正错误的刻意练习", "quote_start": "The principle further stresses the importance of deliberate practice,", "conf": "medium"},
+   {"target": "bloom-s-taxonomy", "type": "related", "note_zh": "依布鲁姆认知目标分类，高阶问题促使学生超越基础知识", "quote_start": "According to Bloom's Cognitive Taxonomy, a higher-order question will", "conf": "medium"}
+  ],
+  "flag": "term popularised by Bonwell & Eison (1991); not added as proposers (no known Wikipedia articles)"
+ },
+ {
+  "id": "bloom-s-2-sigma-problem",
+  "zh": "布鲁姆2σ问题",
+  "zh_alt": ["布卢姆2σ问题", "布鲁姆2σ难题", "2西格玛问题", "布魯姆2σ問題"],
+  "type": "concept",
+  "lane": "instructional",
+  "year": 1984,
+  "year_basis": "text",
+  "proposers": ["p-benjamin-bloom"],
+  "def_zh": "布鲁姆发现一对一辅导结合掌握学习可使学生成绩高出常规班级约两个标准差，由此提出寻找同等有效群体教学方法的难题。",
+  "def_en": "Bloom's finding that one-to-one tutoring combined with mastery learning raises achievement about two standard deviations above conventional classes, and his challenge to match it with group instruction.",
+  "relations": [
+   {"target": "mastery-learning", "type": "builds_on", "note_zh": "该现象源于采用掌握学习技术的一对一辅导效果对比", "quote_start": "Bloom's 2 sigma problem refers to the educational phenomenon", "conf": "high"},
+   {"target": "intelligent-tutoring-system", "type": "related", "note_zh": "该问题推动了认知导师等教育人机交互技术的发展", "quote_start": "The phenomenon has also motivated developments in human-computer interaction", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "bloom-s-taxonomy",
+  "zh": "布鲁姆教育目标分类学",
+  "zh_alt": ["布卢姆教育目标分类学", "布鲁姆教育目标分类", "布鲁姆分类学", "布卢姆分类学", "布魯姆分類學"],
+  "type": "theory",
+  "lane": "instructional",
+  "year": 1956,
+  "year_basis": "text",
+  "proposers": ["p-benjamin-bloom"],
+  "def_zh": "将教育目标分为认知、情感、动作技能三大领域，并在各领域内由简到繁划分层级的目标分类框架。",
+  "def_en": "A hierarchical scheme that sorts educational objectives into cognitive, affective and psychomotor domains, each arranged from simpler to more complex levels of learning.",
+  "relations": [
+   {"target": "instructional-design", "type": "applied_as", "note_zh": "该分类学被广泛用于教学设计、评价策略和学习结果制定", "quote_start": "Bloom's taxonomy has become a widely adopted tool in", "conf": "high"},
+   {"target": "instructional-scaffolding", "type": "related", "note_zh": "从低阶到高阶技能搭建支架被视为维果茨基建构主义的应用", "quote_start": "Instructional scaffolding from lower-level to higher-level skills is an", "conf": "medium"},
+   {"target": "problem-based-learning", "type": "related", "note_zh": "有人主张在基于问题的学习中可先应用后引入概念，打破层级顺序", "quote_start": "While some consider the three lower levels hierarchically ordered", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "component-display-theory",
+  "zh": "成分显示理论",
+  "zh_alt": ["成分呈现理论", "成分顯示理論"],
+  "type": "theory",
+  "lane": "instructional",
+  "year": 1983,
+  "year_basis": "knowledge",
+  "proposers": ["p-m-david-merrill"],
+  "def_zh": "梅里尔提出的教学设计理论，按内容类型（事实、概念、程序、原理）与表现水平（记忆、运用、发现）匹配呈现方式。",
+  "def_en": "Merrill's instructional design theory that matches presentation forms to a content type (fact, concept, procedure, principle) and a performance level (remember, use, find).",
+  "relations": [
+   {"target": "instructional-design", "type": "applied_as", "note_zh": "梅里尔的成分显示理论是支撑教学设计与技术学科的重要理论之一", "quote_start": "Merrill's research has helped lead to the development of", "conf": "high"},
+   {"target": "instructional-theory", "type": "is_a", "note_zh": "与首要教学原理等并列，属梅里尔提出的教学理论", "quote_start": "Merrill's research has helped lead to the development of", "conf": "medium"},
+   {"target": "first-principles-of-instruction", "type": "related", "note_zh": "两者同为梅里尔研究衍生的教学设计理论", "quote_start": "Merrill's research has helped lead to the development of", "conf": "medium"},
+   {"target": "educational-technology", "type": "applied_as", "note_zh": "为计算机辅助学习系统的课程设计提供基础", "quote_start": "The component display theory can be used to design", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "conditions-of-learning",
+  "zh": "学习条件理论",
+  "zh_alt": ["学习的条件", "加涅学习条件理论", "學習的條件"],
+  "type": "theory",
+  "lane": "instructional",
+  "year": 1965,
+  "year_basis": "text",
+  "proposers": ["p-robert-m-gagne"],
+  "def_zh": "加涅提出的理论：五类学习结果各需不同的内外部条件，据此按学习层级排序并安排九大教学事件。",
+  "def_en": "Gagné's account of five kinds of learning outcomes, each requiring distinct learner and instructional conditions, sequenced through learning hierarchies and nine events of instruction.",
+  "relations": [
+   {"target": "instructional-design", "type": "applied_as", "note_zh": "该理论被应用于各领域的教学设计，九大教学事件是设计与选媒体的依据", "quote_start": "The theory has been applied to the design of", "conf": "high"},
+   {"target": "educational-technology", "type": "related", "note_zh": "加涅1987年论述了教学技术在学习中的作用", "quote_start": "Gagné (1987) addresses the role of instructional technology in", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "constructive-alignment",
+  "zh": "建构性一致",
+  "zh_alt": ["建构性对齐", "建设性对齐", "建构一致性"],
+  "type": "theory",
+  "lane": "instructional",
+  "year": 1996,
+  "year_basis": "knowledge",
+  "proposers": ["new:John B. Biggs"],
+  "def_zh": "比格斯提出的课程设计原则：使预期学习结果、教学活动与评价任务相互对齐，让学生在活动中建构意义。",
+  "def_en": "Biggs's principle that intended learning outcomes, learning activities and assessment tasks be deliberately aligned, since students build understanding through the activities they perform.",
+  "relations": [
+   {"target": "constructivism-philosophy-of-education", "type": "builds_on", "note_zh": "其“学习者建构意义”的理念源自建构主义理论", "quote_start": "This concept derives from cognitive psychology and constructivist theory,", "conf": "high"},
+   {"target": "cognitivism-psychology", "type": "builds_on", "note_zh": "该理念同样源自认知心理学，重视新旧知识联结", "quote_start": "This concept derives from cognitive psychology and constructivist theory,", "conf": "medium"}
+  ],
+  "flag": "thin dossier (3 sentences); English Wikipedia title for proposer 'John B. Biggs' not verified"
+ },
+ {
+  "id": "differentiated-instruction",
+  "zh": "差异化教学",
+  "zh_alt": ["差异教学", "差異化教學", "區分性教學", "分化教学"],
+  "type": "pedagogy",
+  "lane": "instructional",
+  "year": 1995,
+  "year_basis": "knowledge",
+  "proposers": ["p-carol-ann-tomlinson"],
+  "def_zh": "依据学生的准备水平、兴趣和学习特点，调整教学内容、过程、成果与环境，使不同能力学生都能有效学习的教学框架。",
+  "def_en": "A teaching framework that varies content, process, products and learning environment according to students' readiness, interests and learning profiles so that learners of differing ability all progress.",
+  "relations": [
+   {"target": "understanding-by-design", "type": "related", "note_zh": "汤姆林森与麦克泰格认为UbD与差异化教学构成必要的伙伴关系", "quote_start": "This model was further refined by Carol Ann Tomlinson", "conf": "high"},
+   {"target": "formative-assessment", "type": "has_concept", "note_zh": "单元中借形成性评价了解学生学习并持续指导教学决策", "quote_start": "Formative assessments are used during a unit to provide", "conf": "high"},
+   {"target": "learning-styles", "type": "builds_on", "note_zh": "按学习风格区分学习过程，因而也受到学习风格批评者质疑", "quote_start": "The process of learning may be differentiated for students", "conf": "medium"},
+   {"target": "bloom-s-taxonomy", "type": "builds_on", "note_zh": "教师可设计覆盖布鲁姆分类不同层级的活动来区分内容", "quote_start": "The teacher may differentiate the content by designing activities", "conf": "medium"},
+   {"target": "theory-of-multiple-intelligences", "type": "related", "note_zh": "多元智能量表可作为了解学生差异的前测信息来源", "quote_start": "This information can be gathered through diagnostic (pre-assessments), formative,", "conf": "medium"},
+   {"target": "student-centered-learning", "type": "is_a", "note_zh": "差异化教学以个体学生为中心，强调灵活而有挑战的教学与评价", "quote_start": "In contrast, differentiation is individually student-centered and focused on", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "direct-instruction",
+  "zh": "直接教学",
+  "zh_alt": ["直接教学法", "直接教學法", "直接指导教学"],
+  "type": "pedagogy",
+  "lane": "instructional",
+  "year": 1966,
+  "year_basis": "knowledge",
+  "proposers": ["p-siegfried-engelmann", "p-carl-bereiter"],
+  "def_zh": "教师通过讲解与示范明确传授技能的教学方式；恩格尔曼的直接教学采用严格脚本化、循序编排的课程。",
+  "def_en": "Explicit, teacher-led teaching of skills through clear explanation and demonstration; in Engelmann's Direct Instruction, via tightly scripted, carefully sequenced lessons with frequent student responses.",
+  "relations": [
+   {"target": "inquiry-based-learning", "type": "contrasts", "note_zh": "以明确讲授为主，与探究式学习等探索型模式相对", "quote_start": "DI teaches by explicit instruction, in contrast to exploratory", "conf": "high"},
+   {"target": "active-learning", "type": "has_concept", "note_zh": "直接教学形式包括讨论、研讨、实验课及主动学习等", "quote_start": "DI includes tutorials, participatory laboratory classes, discussions, recitation,", "conf": "medium"}
+  ],
+  "flag": "text dates DI only to the 1960s (1966 = Bereiter & Engelmann book); co-developer Wesley C. Becker not added (Wikipedia article not confirmed)"
+ },
+ {
+  "id": "elaboration-theory",
+  "zh": "精细加工理论",
+  "zh_alt": ["细化理论", "精加工理论", "精緻化理論"],
+  "type": "theory",
+  "lane": "instructional",
+  "year": 1979,
+  "year_basis": "knowledge",
+  "proposers": ["p-charles-reigeluth"],
+  "def_zh": "瑞格卢斯提出的教学内容组织理论，先呈现简单概括的整体，再逐层展开更具体细致的内容。",
+  "def_en": "Reigeluth's theory for sequencing instruction from a simple, general overview toward progressively more detailed and complex elaborations, so new content always sits within a meaningful context.",
+  "relations": [
+   {"target": "instructional-design", "type": "is_a", "note_zh": "精细加工理论是瑞格卢斯创建的一种教学设计体系", "quote_start": "Reigeluth is the creator of an instructional design system", "conf": "high"}
+  ],
+  "flag": "section-level text from the Charles Reigeluth biography; only one sentence on the theory"
+ },
+ {
+  "id": "first-principles-of-instruction",
+  "zh": "首要教学原理",
+  "zh_alt": ["五星教学模式", "教学首要原理", "首要教學原理"],
+  "type": "theory",
+  "lane": "instructional",
+  "year": 2002,
+  "year_basis": "knowledge",
+  "proposers": ["p-m-david-merrill"],
+  "def_zh": "梅里尔从众多教学理论中提炼的五条共通原理：聚焦问题、激活旧知、示证新知、应用新知、融会贯通。",
+  "def_en": "Merrill's synthesis of principles shared by many instructional theories: learning improves when instruction is problem-centred and activates prior knowledge, demonstrates, applies and integrates new knowledge.",
+  "relations": [
+   {"target": "instructional-theory", "type": "is_a", "note_zh": "一种基于广泛综述多种教学模型与理论而形成的教学理论", "quote_start": "David Merrill, Professor Emeritus at Utah State University, is", "conf": "high"},
+   {"target": "instructional-design", "type": "applied_as", "note_zh": "可帮助教师、培训者和教学设计者开发循证教学材料", "quote_start": "These principles can be used to assist teachers, trainers", "conf": "high"},
+   {"target": "problem-based-learning", "type": "contrasts", "note_zh": "与基于问题的学习不同，提供更多指导和示范并随专长增长而减少", "quote_start": "First Principles is different than problem-based-learning, however, in", "conf": "high"},
+   {"target": "e-learning-theory", "type": "related", "note_zh": "示证环节遵循基于研究的数字化学习原则时效果更好", "quote_start": "Demonstration is enhanced when it adheres to research-based principles", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "formative-assessment",
+  "zh": "形成性评价",
+  "zh_alt": ["形成性评估", "形成性評量", "促进学习的评价", "進展性評估", "促進學習的評估"],
+  "type": "concept",
+  "lane": "instructional",
+  "year": 1967,
+  "year_basis": "text",
+  "proposers": ["new:Michael Scriven", "p-benjamin-bloom"],
+  "def_zh": "在教学过程中持续收集学生学习证据并及时反馈，据此调整教与学以促进学习的评价。",
+  "def_en": "Ongoing assessment during teaching that gathers evidence of student understanding and feeds it back so teachers and learners can adjust instruction and learning.",
+  "relations": [
+   {"target": "mastery-learning", "type": "applied_as", "note_zh": "布鲁姆1968年在《为掌握而学习》中把形成性评价作为改进教学的工具", "quote_start": "Benjamin Bloom took up the term in 1968 in", "conf": "medium"},
+   {"target": "self-efficacy", "type": "related", "note_zh": "将关注点从分数转向学习过程，以提升自我效能", "quote_start": "to move focus away from achieving grades and onto", "conf": "medium"},
+   {"target": "metacognition", "type": "related", "note_zh": "目的之一是提高学生对自身学习方式的元认知意识", "quote_start": "to improve students' metacognitive awareness of how they learn", "conf": "medium"},
+   {"target": "understanding-by-design", "type": "related", "note_zh": "汤姆林森与麦克泰格指出逆向设计使评价更恰当、目标更清晰", "quote_start": "Tomlinson and McTighe wrote, \"Although not a new idea,", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "icap-framework",
+  "zh": "ICAP框架",
+  "zh_alt": ["ICAP学习方式框架", "ICAP认知投入框架", "ICAP理论"],
+  "type": "theory",
+  "lane": "instructional",
+  "year": 2014,
+  "year_basis": "knowledge",
+  "proposers": ["p-michelene-t-h-chi"],
+  "def_zh": "按学生外显投入行为把学习活动分为被动、主动、建构、互动四种模式，并预测学习效果依次递增的框架。",
+  "def_en": "Chi's framework classifying learners' overt engagement as passive, active, constructive or interactive, predicting that learning increases as engagement moves up through these modes.",
+  "relations": [
+   {"target": "active-learning", "type": "builds_on", "note_zh": "Chi为主动学习构建的理论框架，将学生投入行为细分为四种模式", "quote_start": "Chi developed a theoretical framework for active learning called", "conf": "high"}
+  ],
+  "flag": "section-level text from the Michelene Chi biography; little text on the framework itself"
+ },
+ {
+  "id": "instructional-design",
+  "zh": "教学设计",
+  "zh_alt": ["教学系统设计", "教學設計", "教学系统开发"],
+  "type": "pedagogy",
+  "lane": "instructional",
+  "year": null,
+  "year_basis": "knowledge",
+  "proposers": [],
+  "def_zh": "系统分析学习者需求与教学目标，并据此设计、开发、实施和评价教学材料与学习经验的实践过程。",
+  "def_en": "The systematic process of analysing learners' needs, setting instructional goals, and then creating, delivering and evaluating learning resources and activities that help learners reach those goals.",
+  "relations": [
+   {"target": "addie-model", "type": "has_concept", "note_zh": "众多教学设计模型多以ADDIE五阶段模型为基础", "quote_start": "There are numerous instructional design models, but many are", "conf": "high"},
+   {"target": "behaviorism", "type": "builds_on", "note_zh": "教学设计在历史上植根于行为主义心理学", "quote_start": "As a field, instructional design is historically and traditionally", "conf": "high"},
+   {"target": "cognitivism-psychology", "type": "builds_on", "note_zh": "教学设计在历史上植根于认知心理学", "quote_start": "As a field, instructional design is historically and traditionally", "conf": "high"},
+   {"target": "constructivism-philosophy-of-education", "type": "builds_on", "note_zh": "近年来建构主义也影响了教学设计领域的思想", "quote_start": "As a field, instructional design is historically and traditionally", "conf": "medium"},
+   {"target": "programmed-learning", "type": "builds_on", "note_zh": "斯金纳的程序教学材料主张小步子、频繁提问、即时反馈和自定步调", "quote_start": "Skinner suggested that effective instructional materials, called programmed", "conf": "medium"},
+   {"target": "bloom-s-taxonomy", "type": "builds_on", "note_zh": "布鲁姆分类学至今仍影响教学设计", "quote_start": "Bloom's taxonomy still influences the design of instruction.", "conf": "high"},
+   {"target": "conditions-of-learning", "type": "builds_on", "note_zh": "加涅学习条件中的学习结果与九大教学事件仍是教学设计实践的基础", "quote_start": "In 1965, Robert Gagné described three domains of learning", "conf": "high"},
+   {"target": "component-display-theory", "type": "has_concept", "note_zh": "梅里尔的成分显示理论聚焦教学材料的呈现方式，是该领域理论之一", "quote_start": "David Merrill for instance developed Component Display Theory (CDT),", "conf": "medium"}
+  ],
+  "flag": "a field/practice with no single founder or founding year; year left null"
+ },
+ {
+  "id": "instructional-theory",
+  "zh": "教学理论",
+  "zh_alt": ["教學理論", "教学设计理论", "教学论"],
+  "type": "paradigm",
+  "lane": "instructional",
+  "year": null,
+  "year_basis": "knowledge",
+  "proposers": [],
+  "def_zh": "关注怎样教才能有效促进学习与发展，规定教学方法及其适用条件的处方性理论。",
+  "def_en": "A prescriptive body of theory specifying which teaching methods to use, and under what conditions, to produce intended learning outcomes.",
+  "relations": [
+   {"target": "behaviorism", "type": "builds_on", "note_zh": "教学理论受行为主义这一教育思想基础理论影响", "quote_start": "Originating in the United States in the late 1970s,", "conf": "high"},
+   {"target": "cognitivism-psychology", "type": "builds_on", "note_zh": "教学理论受认知主义（学习即知识获得）影响", "quote_start": "Originating in the United States in the late 1970s,", "conf": "high"},
+   {"target": "constructivism-philosophy-of-education", "type": "builds_on", "note_zh": "教学理论受建构主义（学习即知识建构）影响", "quote_start": "Originating in the United States in the late 1970s,", "conf": "high"},
+   {"target": "bloom-s-taxonomy", "type": "builds_on", "note_zh": "教学理论深受布鲁姆1956年教育目标分类学影响", "quote_start": "Instructional theory is heavily influenced by the 1956 work", "conf": "high"},
+   {"target": "conditions-of-learning", "type": "builds_on", "note_zh": "加涅1965年出版的《学习的条件》是教学理论的重要来源", "quote_start": "Gagne, who in 1965 published Conditions of Learning for", "conf": "medium"},
+   {"target": "first-principles-of-instruction", "type": "has_concept", "note_zh": "梅里尔的首要教学原理讨论普适教学方法与情境化方法", "quote_start": "David Merrill's First Principles of Instruction discusses universal methods", "conf": "medium"},
+   {"target": "critical-pedagogy", "type": "contrasts", "note_zh": "弗莱雷批判知识获取立场的教学取向与“灌输式”教育", "quote_start": "Paulo Freire's work appears to critique instructional approaches that", "conf": "medium"}
+  ],
+  "flag": "text gives origin only as 'late 1970s'; year left null"
+ },
+ {
+  "id": "keller-plan",
+  "zh": "凯勒计划",
+  "zh_alt": ["个别化教学系统", "个人化教学系统", "PSI教学法", "凱勒計畫", "個人化系統教學"],
+  "type": "pedagogy",
+  "lane": "instructional",
+  "year": 1967,
+  "year_basis": "knowledge",
+  "proposers": ["p-fred-s-keller"],
+  "def_zh": "凯勒依据斯金纳强化原理设计的个别化教学系统：学生自定步调学习书面单元，通过掌握测验后才进入下一单元，并由助教辅导。",
+  "def_en": "Keller's Personalized System of Instruction: students work through written units at their own pace, must pass a mastery test before advancing, and are supported by proctors.",
+  "relations": [
+   {"target": "operant-conditioning", "type": "builds_on", "note_zh": "被构想为斯金纳学习理论的应用，以操作性条件作用策略为基础", "quote_start": "PSI was conceived of as an application of Skinner's", "conf": "high"},
+   {"target": "behaviorism", "type": "builds_on", "note_zh": "作为行为主义的应用，力求最大化可被强化的操作性行为", "quote_start": "As an application of behaviorism, the Keller Plan was", "conf": "high"},
+   {"target": "mastery-learning", "type": "is_a", "note_zh": "学生须证明掌握后才能进入下一单元，这被视为一种强化", "quote_start": "From the point of view of behaviorism, demonstrating mastery", "conf": "medium"},
+   {"target": "educational-technology", "type": "related", "note_zh": "有人推测现代教育技术可减轻频繁测验负担而使其复兴", "quote_start": "However, it has been speculated that PSI might see", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "mastery-learning",
+  "zh": "掌握学习",
+  "zh_alt": ["精熟学习", "掌握學習", "精熟學習", "为掌握而学习"],
+  "type": "pedagogy",
+  "lane": "instructional",
+  "year": 1968,
+  "year_basis": "text",
+  "proposers": ["p-benjamin-bloom"],
+  "def_zh": "主张给予足够时间与矫正性帮助，使学生在先备内容上达到既定掌握标准后再学习新内容的教学策略。",
+  "def_en": "A teaching approach requiring each learner to demonstrate a preset level of mastery on a unit, given corrective support and enough time, before progressing to the next unit.",
+  "relations": [
+   {"target": "formative-assessment", "type": "has_concept", "note_zh": "布鲁姆强调诊断后须给出矫正处方，形成性评价结果宜不计等级", "quote_start": "Bloom insists that the diagnostic process has to be", "conf": "high"},
+   {"target": "keller-plan", "type": "has_concept", "note_zh": "掌握学习策略的代表是布鲁姆的LFM和凯勒的个别化教学系统", "quote_start": "Mastery learning strategies are best represented by Bloom's Learning", "conf": "high"},
+   {"target": "bloom-s-2-sigma-problem", "type": "related", "note_zh": "2σ问题源于采用掌握学习技术的一对一辅导效果", "quote_start": "Bloom's 2 Sigma Problem is an educational phenomenon observed", "conf": "high"},
+   {"target": "programmed-learning", "type": "related", "note_zh": "文中回溯斯金纳程序教学将复杂行为拆分为小步骤逐一强化的思想", "quote_start": "At the core of programmed instruction was Skinner's belief", "conf": "medium"},
+   {"target": "constructivism-philosophy-of-education", "type": "contrasts", "note_zh": "侧重直接评估知识，与重视意义建构和应用的建构主义取向相悖", "quote_start": "This contradicts many of today's modern learning approaches which", "conf": "high"},
+   {"target": "differentiated-instruction", "type": "applied_as", "note_zh": "掌握学习的核心原则仍体现在差异化教学中", "quote_start": "However, the central tenets of mastery learning are still", "conf": "high"},
+   {"target": "understanding-by-design", "type": "applied_as", "note_zh": "掌握学习的核心原则仍体现在追求理解的教学设计中", "quote_start": "However, the central tenets of mastery learning are still", "conf": "high"},
+   {"target": "andragogy", "type": "related", "note_zh": "这种以学习者为中心的做法与成人教育学原则相一致", "quote_start": "This learner-centered approach also aligns with andragogy principles", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "pedagogical-content-knowledge",
+  "zh": "学科教学知识",
+  "zh_alt": ["教学内容知识", "学科教学法知识", "學科教學知識", "教學內容知識"],
+  "type": "concept",
+  "lane": "instructional",
+  "year": 1986,
+  "year_basis": "text",
+  "proposers": ["p-lee-shulman"],
+  "def_zh": "舒尔曼提出的教师知识类型，指将特定学科内容转化为学生易于理解形式的专门知识。",
+  "def_en": "Shulman's term for the teacher knowledge that blends subject matter and pedagogy: knowing how to represent and teach particular topics so that specific learners can understand them.",
+  "relations": [],
+  "flag": "section-level text from the Lee Shulman biography; text names no other map nodes, so no relations"
+ }
+]

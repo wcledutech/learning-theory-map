@@ -1,0 +1,744 @@
+[
+ {
+  "id": "heutagogy",
+  "zh": "自我决定学习",
+  "zh_alt": ["自决学习", "自我决定学习理论"],
+  "type": "theory",
+  "lane": "experiential",
+  "year": 2000,
+  "year_basis": "text",
+  "proposers": [],
+  "def_zh": "主张学习者完全自主决定学什么、怎么学，并凭好奇心在新经验中探索与试验的学习理论",
+  "def_en": "A learner-centred theory in which learners themselves decide what and how to learn, experimenting with different routes to knowledge out of personal curiosity.",
+  "relations": [
+   {
+    "target": "andragogy",
+    "type": "contrasts",
+    "note_zh": "文中对比：成人教育学重自主与自我导向，自我决定学习重从新经验中自主管理学习",
+    "quote_start": "Andragogy \"strive[s] for autonomy and self-direction",
+    "conf": "medium"
+   }
+  ],
+  "flag": "section-level text from Autodidacticism, very thin; coiners Stewart Hase & Chris Kenyon (2000) have no enwiki articles, so proposers left empty"
+ },
+ {
+  "id": "humanistic-education",
+  "zh": "人本主义教育",
+  "zh_alt": ["人本教育", "以人为中心的教育", "人本主義教育"],
+  "type": "theory",
+  "lane": "experiential",
+  "year": 1969,
+  "year_basis": "knowledge",
+  "proposers": ["p-carl-rogers", "p-abraham-maslow"],
+  "def_zh": "以人本主义心理学为基础，关注学生整体发展，强调教师以共情、关怀和真诚促进学习的教育取向",
+  "def_en": "An approach to schooling grounded in humanistic psychology that educates the whole person, with empathic, caring and genuine teachers facilitating self-directed learning.",
+  "relations": [
+   {
+    "target": "humanistic-psychology",
+    "type": "builds_on",
+    "note_zh": "以马斯洛、罗杰斯等人本主义心理学家的工作为基础",
+    "quote_start": "Humanistic education (also called person-centered education) is an approach",
+    "conf": "high"
+   },
+   {
+    "target": "meaningful-learning",
+    "type": "related",
+    "note_zh": "人本主义教育者反对导致死记硬背的常规测验，主张促进有意义学习",
+    "quote_start": "Humanistic educators disagree with routine testing because they believe",
+    "conf": "medium"
+   },
+   {
+    "target": "student-centered-learning",
+    "type": "related",
+    "note_zh": "2010年元分析把人本主义教育研究纳入以学习者为中心的教学",
+    "quote_start": "In 2010, Jeffrey Cornelius-White and Adam Harbaugh published a",
+    "conf": "medium"
+   }
+  ],
+  "flag": ""
+ },
+ {
+  "id": "humanistic-psychology",
+  "zh": "人本主义心理学",
+  "zh_alt": ["人本主義心理學", "人文主义心理学", "第三势力心理学"],
+  "type": "paradigm",
+  "lane": "experiential",
+  "year": 1961,
+  "year_basis": "knowledge",
+  "proposers": ["p-abraham-maslow", "p-carl-rogers", "new:Rollo May"],
+  "def_zh": "强调人的整体性、主观经验与自我实现潜能，作为精神分析和行为主义之外“第三势力”的心理学取向",
+  "def_en": "A 'third force' in psychology that studies people as whole persons, stressing subjective experience, free choice and growth toward self-actualization rather than drives or conditioning.",
+  "relations": [
+   {
+    "target": "behaviorism",
+    "type": "contrasts",
+    "note_zh": "作为对弗洛伊德精神分析和斯金纳行为主义的回应而兴起",
+    "quote_start": "Humanistic psychology is a psychological perspective that arose in",
+    "conf": "high"
+   },
+   {
+    "target": "maslow-s-hierarchy-of-needs",
+    "type": "has_concept",
+    "note_zh": "马斯洛在人本主义理论框架下提出需要层次",
+    "quote_start": "Abraham Maslow: In regards to humanistic theory, Maslow developed",
+    "conf": "high"
+   }
+  ],
+  "flag": ""
+ },
+ {
+  "id": "kolb-s-experiential-learning",
+  "zh": "库伯体验学习理论",
+  "zh_alt": ["库伯经验学习理论", "科尔布体验学习理论", "库伯学习圈"],
+  "type": "theory",
+  "lane": "experiential",
+  "year": 1984,
+  "year_basis": "text",
+  "proposers": ["p-david-a-kolb"],
+  "def_zh": "库伯提出的学习理论，认为学习经由具体经验、反思观察、抽象概括、主动检验四阶段循环，并据此区分四种学习风格",
+  "def_en": "Kolb's model in which learning cycles through concrete experience, reflective observation, abstract conceptualization and active experimentation, with preferences across stages defining four learning styles.",
+  "relations": [
+   {
+    "target": "experiential-learning",
+    "type": "is_a",
+    "note_zh": "库伯1984年发表的体验学习理论（ELT）",
+    "quote_start": "Kolb published his experiential learning theory (ELT) in 1984,",
+    "conf": "high"
+   },
+   {
+    "target": "learning-styles",
+    "type": "has_concept",
+    "note_zh": "理论包含四阶段学习循环与四种学习风格两个层面",
+    "quote_start": "The approach works on two levels: a four-stage learning cycle",
+    "conf": "high"
+   }
+  ],
+  "flag": ""
+ },
+ {
+  "id": "learning-styles",
+  "zh": "学习风格",
+  "zh_alt": ["學習風格", "学习类型"],
+  "type": "theory",
+  "lane": "experiential",
+  "year": null,
+  "year_basis": "knowledge",
+  "proposers": [],
+  "def_zh": "认为个体在接收和加工信息上存在稳定偏好、可据此分类并匹配教学的一类理论，其教学有效性缺乏实证支持",
+  "def_en": "A family of models claiming people have characteristic preferred ways of taking in information and that matching teaching to them helps; evidence for such matching is weak.",
+  "relations": [
+   {
+    "target": "kolb-s-experiential-learning",
+    "type": "builds_on",
+    "note_zh": "库伯的学习风格模型以其体验学习模型为基础",
+    "quote_start": "Kolb's model is based on his experiential learning model,",
+    "conf": "medium"
+   }
+  ],
+  "flag": "year null: diffuse family of models (popular from the 1970s), no single founder"
+ },
+ {
+  "id": "learning-by-doing",
+  "zh": "做中学",
+  "zh_alt": ["从做中学", "在做中学", "做中學", "實作學習"],
+  "type": "pedagogy",
+  "lane": "experiential",
+  "year": 1896,
+  "year_basis": "knowledge",
+  "proposers": ["p-john-dewey"],
+  "def_zh": "主张学生通过动手操作、完成真实任务来主动学习，而非被动接受书本知识的教学理念",
+  "def_en": "A hands-on, task-centred approach in which students learn by actively carrying out practical work rather than passively absorbing facts from texts or lectures.",
+  "relations": [
+   {
+    "target": "experiential-learning",
+    "type": "related",
+    "note_zh": "文中称做中学与体验学习等学习类型相关",
+    "quote_start": "Learning by doing is related to other types of learning",
+    "conf": "medium"
+   },
+   {
+    "target": "cooperative-learning",
+    "type": "related",
+    "note_zh": "文中称做中学与合作学习等学习类型相关",
+    "quote_start": "Learning by doing is related to other types of learning",
+    "conf": "medium"
+   },
+   {
+    "target": "situated-learning",
+    "type": "related",
+    "note_zh": "文中称做中学与情境学习等学习类型相关",
+    "quote_start": "Learning by doing is related to other types of learning",
+    "conf": "medium"
+   },
+   {
+    "target": "progressive-education",
+    "type": "related",
+    "note_zh": "杜威的做中学观点对确立进步主义教育实践很重要",
+    "quote_start": "His views have been important in establishing practices of progressive",
+    "conf": "medium"
+   },
+   {
+    "target": "discovery-learning",
+    "type": "related",
+    "note_zh": "布鲁纳作为做中学理论的贡献者提出了发现学习",
+    "quote_start": "He introduced the concepts of discovery learning and spiral",
+    "conf": "medium"
+   }
+  ],
+  "flag": "year 1896 = Dewey's Laboratory School (idea itself is older)"
+ },
+ {
+  "id": "maslow-s-hierarchy-of-needs",
+  "zh": "马斯洛需要层次理论",
+  "zh_alt": ["马斯洛需求层次理论", "需要层次论", "需求层次理论", "馬斯洛需求層次理論"],
+  "type": "theory",
+  "lane": "experiential",
+  "year": 1943,
+  "year_basis": "text",
+  "proposers": ["p-abraham-maslow"],
+  "def_zh": "马斯洛提出的动机理论，认为人的需要从生理、安全、爱与归属、尊重到自我实现逐级排列，低层需要通常优先",
+  "def_en": "Maslow's motivation theory ordering human needs from physiological and safety needs through love and esteem up to self-actualization, with lower needs generally taking precedence.",
+  "relations": [],
+  "flag": "no other map nodes named in the text, so no relations"
+ },
+ {
+  "id": "progressive-education",
+  "zh": "进步主义教育",
+  "zh_alt": ["进步教育", "进步教育运动", "進步主義教育", "新教育运动"],
+  "type": "paradigm",
+  "lane": "experiential",
+  "year": 1875,
+  "year_basis": "knowledge",
+  "proposers": ["new:Francis Wayland Parker", "p-john-dewey"],
+  "def_zh": "19世纪末兴起的教育改革运动，反对传统古典课程，倡导儿童中心、做中学、问题解决和面向民主社会的教育",
+  "def_en": "A reform movement from the late 1800s that rejected rigid classical schooling in favour of child-centred, hands-on, problem-solving education preparing citizens for democracy.",
+  "relations": [
+   {
+    "target": "learning-by-doing",
+    "type": "has_concept",
+    "note_zh": "重视做中学是多数进步主义教育项目的共同特征",
+    "quote_start": "Emphasis on learning by doing – hands-on projects,",
+    "conf": "high"
+   },
+   {
+    "target": "experiential-learning",
+    "type": "has_concept",
+    "note_zh": "体验学习被列为做中学的表现形式之一",
+    "quote_start": "Emphasis on learning by doing – hands-on projects,",
+    "conf": "medium"
+   },
+   {
+    "target": "cooperative-learning",
+    "type": "has_concept",
+    "note_zh": "协作与合作学习项目被列为进步主义教育的共同特征",
+    "quote_start": "Most progressive education programs have these qualities in common:",
+    "conf": "medium"
+   },
+   {
+    "target": "experiential-education",
+    "type": "related",
+    "note_zh": "进步主义实践后来的变体吸收了杜威的经验教育思想",
+    "quote_start": "For example, the work of Zacharias and Bruner was based",
+    "conf": "medium"
+   },
+   {
+    "target": "constructivism-philosophy-of-education",
+    "type": "related",
+    "note_zh": "进步主义影响扩散后，布鲁纳的工作成为建构主义运动的核心",
+    "quote_start": "Bruner's analysis of developmental psychology became the core of a",
+    "conf": "medium"
+   }
+  ],
+  "flag": "year 1875 = Parker's Quincy reforms (text says only late 19th century)"
+ },
+ {
+  "id": "reflective-practice",
+  "zh": "反思性实践",
+  "zh_alt": ["反思实践", "反省實踐", "反映的實踐"],
+  "type": "concept",
+  "lane": "experiential",
+  "year": 1983,
+  "year_basis": "text",
+  "proposers": ["p-donald-schon", "p-john-dewey"],
+  "def_zh": "从业者在行动中和行动后批判性审视自身经验、假设与决策，以持续改进专业实践的能力与过程",
+  "def_en": "Practitioners' habit of critically examining their own actions, assumptions and experiences, both during and after practice, in order to keep learning and improve professional judgement.",
+  "relations": [
+   {
+    "target": "kolb-s-experiential-learning",
+    "type": "related",
+    "note_zh": "库伯的反思模型突出体验学习，关注把信息转化为知识",
+    "quote_start": "Kolb's reflective model, which also draws from the works of",
+    "conf": "medium"
+   },
+   {
+    "target": "experiential-learning",
+    "type": "related",
+    "note_zh": "1970年代以来体验学习与反思实践的文献同步增长",
+    "quote_start": "Since the 1970s, there has been growing literature and focus",
+    "conf": "medium"
+   },
+   {
+    "target": "metacognition",
+    "type": "is_a",
+    "note_zh": "哈特曼把教育中的反思实践描述为教师元认知",
+    "quote_start": "Education professor Hope Hartman has described reflective practice in education",
+    "conf": "medium"
+   }
+  ],
+  "flag": ""
+ },
+ {
+  "id": "student-centered-learning",
+  "zh": "以学生为中心的学习",
+  "zh_alt": ["以学习者为中心的教育", "学生中心学习", "以學生為中心的學習", "学习者中心教学"],
+  "type": "pedagogy",
+  "lane": "experiential",
+  "year": 1951,
+  "year_basis": "knowledge",
+  "proposers": ["p-carl-rogers", "p-john-dewey"],
+  "def_zh": "把教学重心从教师转向学生，由学生对学习内容、进度与评价承担主动责任、教师充当促进者的教学取向",
+  "def_en": "An approach that puts learners rather than teachers at the centre of instruction, giving students responsibility for their own learning while teachers facilitate.",
+  "relations": [
+   {
+    "target": "constructivism-philosophy-of-education",
+    "type": "builds_on",
+    "note_zh": "以建构主义学习理论为基础，强调学习者主动建构意义",
+    "quote_start": "Student-centred learning theory and practice are based on the constructivist",
+    "conf": "high"
+   },
+   {
+    "target": "progressive-education",
+    "type": "builds_on",
+    "note_zh": "杜威倡导的进步主义教育推动了以学生为中心的学习",
+    "quote_start": "Dewey advocated progressive education and believed learning is a social,",
+    "conf": "medium"
+   },
+   {
+    "target": "learning-by-doing",
+    "type": "builds_on",
+    "note_zh": "吸收杜威观点：学习是主动的经验过程，儿童在做中学",
+    "quote_start": "Dewey advocated progressive education and believed learning is a social,",
+    "conf": "medium"
+   },
+   {
+    "target": "zone-of-proximal-development",
+    "type": "builds_on",
+    "note_zh": "借维果茨基最近发展区理论说明学生彼此间接学习",
+    "quote_start": "According to Lev Vygotsky's theory of the zone of proximal",
+    "conf": "medium"
+   },
+   {
+    "target": "active-learning",
+    "type": "has_concept",
+    "note_zh": "以学生为中心的课堂大力鼓励主动学习",
+    "quote_start": "On the other hand, in student-centered classrooms, active learning",
+    "conf": "high"
+   },
+   {
+    "target": "formative-assessment",
+    "type": "has_concept",
+    "note_zh": "比教师中心教学更多采用形成性评价、更少总结性评价",
+    "quote_start": "Student-centered learning typically involves more formative assessment and less",
+    "conf": "high"
+   },
+   {
+    "target": "self-determination-theory",
+    "type": "related",
+    "note_zh": "文中引自我决定理论讨论学生行为的自我激励与自主",
+    "quote_start": "Self-determination theory focuses on the degree to which an individual's",
+    "conf": "medium"
+   },
+   {
+    "target": "learning-styles",
+    "type": "related",
+    "note_zh": "强调关注每个学生的兴趣、能力与学习风格",
+    "quote_start": "In this sense, student-centered learning emphasizes each student's interests, abilities,",
+    "conf": "medium"
+   }
+  ],
+  "flag": "year 1951 = Rogers' 'student-centered teaching' chapter; origins diffuse"
+ },
+ {
+  "id": "transformative-learning",
+  "zh": "转化学习",
+  "zh_alt": ["质变学习", "转换学习", "变革性学习", "轉化學習"],
+  "type": "theory",
+  "lane": "experiential",
+  "year": 1978,
+  "year_basis": "text",
+  "proposers": ["p-jack-mezirow"],
+  "def_zh": "麦基罗提出的成人学习理论，认为人在困境触发下通过批判性反思改变原有参照框架，进而重塑世界观与自我认识",
+  "def_en": "Mezirow's adult learning theory in which a disorienting dilemma triggers critical reflection on assumptions, changing one's frame of reference, beliefs and sense of self.",
+  "relations": [
+   {
+    "target": "constructivism-philosophy-of-education",
+    "type": "related",
+    "note_zh": "其意义建构概念多见于杜威、皮亚杰等人的建构主义教育取向",
+    "quote_start": "The term \"meaning making\" (i.e., constructing meaning) is found",
+    "conf": "medium"
+   },
+   {
+    "target": "discovery-learning",
+    "type": "applied_as",
+    "note_zh": "教育者应借学习契约、角色扮演、案例等方法促进发现学习",
+    "quote_start": "It is the role of the educator to promote discovery",
+    "conf": "medium"
+   },
+   {
+    "target": "collaborative-learning",
+    "type": "related",
+    "note_zh": "在对话中批判审视证据与不同观点，可促进协作学习",
+    "quote_start": "This dialogue provides the opportunity to critically examine evidence, arguments,",
+    "conf": "medium"
+   }
+  ],
+  "flag": ""
+ },
+ {
+  "id": "attribution-psychology",
+  "zh": "归因理论",
+  "zh_alt": ["归因", "歸因理論", "归因论"],
+  "type": "theory",
+  "lane": "motivation",
+  "year": 1958,
+  "year_basis": "knowledge",
+  "proposers": ["new:Fritz Heider", "new:Harold Kelley", "p-bernard-weiner"],
+  "def_zh": "研究人们如何将行为与事件的原因归于内部或外部因素，以及这些归因如何影响动机、情绪和行为的理论",
+  "def_en": "Theories of how people explain the causes of behaviour and events, as internal or external, stable or unstable, and how these explanations shape motivation and emotion.",
+  "relations": [
+   {
+    "target": "law-of-effect",
+    "type": "builds_on",
+    "note_zh": "韦纳的归因理论部分建立在桑代克效果律等理论之上",
+    "quote_start": "Weiner built his contribution of Attribution theory off of other",
+    "conf": "medium"
+   },
+   {
+    "target": "self-determination-theory",
+    "type": "related",
+    "note_zh": "海德的知觉因果源观点最终引出德西和瑞安的自我决定理论",
+    "quote_start": "Attribution theory also influenced several other theories as well such",
+    "conf": "high"
+   }
+  ],
+  "flag": ""
+ },
+ {
+  "id": "cognitive-evaluation-theory",
+  "zh": "认知评价理论",
+  "zh_alt": ["认知评估理论", "認知評價理論"],
+  "type": "theory",
+  "lane": "motivation",
+  "year": 1975,
+  "year_basis": "knowledge",
+  "proposers": ["p-edward-l-deci", "p-richard-m-ryan"],
+  "def_zh": "自我决定理论的子理论，解释奖励、反馈等外部事件如何通过影响自主感和胜任感来增强或削弱内在动机",
+  "def_en": "A sub-theory of self-determination theory explaining how rewards, feedback and other external events strengthen or weaken intrinsic motivation through their effects on perceived autonomy and competence.",
+  "relations": [
+   {
+    "target": "self-determination-theory",
+    "type": "is_a",
+    "note_zh": "认知评价理论是自我决定理论的子理论",
+    "quote_start": "Specifically, CET is a sub-theory of self-determination theory that",
+    "conf": "high"
+   },
+   {
+    "target": "overjustification-effect",
+    "type": "related",
+    "note_zh": "过度理由效应被列为内在动机削弱效应的另一种解释",
+    "quote_start": "Other explanations for the undermining effect include the",
+    "conf": "medium"
+   },
+   {
+    "target": "behaviorism",
+    "type": "contrasts",
+    "note_zh": "部分行为主义心理学家对内在动机削弱提出了不同解释",
+    "quote_start": "Some behaviorist psychologists have offered up other explanations for the",
+    "conf": "medium"
+   }
+  ],
+  "flag": ""
+ },
+ {
+  "id": "expectancy-value-theory",
+  "zh": "期望价值理论",
+  "zh_alt": ["期望-价值理论", "期待价值理论", "期望價值理論"],
+  "type": "theory",
+  "lane": "motivation",
+  "year": 1957,
+  "year_basis": "knowledge",
+  "proposers": ["new:John William Atkinson", "p-jacquelynne-eccles"],
+  "def_zh": "认为个体的成就选择、坚持与表现取决于对成功的期望和对任务价值的主观判断二者共同作用的动机理论",
+  "def_en": "A motivation theory holding that people's achievement choices, persistence and performance depend jointly on how well they expect to do and how much they value the task.",
+  "relations": [
+   {
+    "target": "self-efficacy",
+    "type": "related",
+    "note_zh": "期望与自我概念、自我效能感等能力信念相关",
+    "quote_start": "Expectancies are related to ability-beliefs such as self-concept and",
+    "conf": "high"
+   }
+  ],
+  "flag": "mention p-richard-c-atkinson is a false positive (founder is John William Atkinson); text also covers Fishbein's attitude model from another field"
+ },
+ {
+  "id": "flow-psychology",
+  "zh": "心流",
+  "zh_alt": ["心流体验", "心流理论", "沉浸理论", "福流", "心流經驗"],
+  "type": "concept",
+  "lane": "motivation",
+  "year": 1975,
+  "year_basis": "text",
+  "proposers": ["p-mihaly-csikszentmihalyi"],
+  "def_zh": "个体在挑战与技能相匹配的活动中全神贯注、忘却时间并伴随愉悦感的最佳体验状态",
+  "def_en": "An optimal experience of total absorption and enjoyment in an activity, arising when its challenge closely matches one's skill and often altering the sense of time.",
+  "relations": [
+   {
+    "target": "law-of-effect",
+    "type": "related",
+    "note_zh": "与心流相伴的积极情绪被认为与效果律有关",
+    "quote_start": "The positive emotions associated with flow are associated with the",
+    "conf": "medium"
+   },
+   {
+    "target": "technology-acceptance-model",
+    "type": "related",
+    "note_zh": "简化的心流概念与技术接受模型结合，用于解释内在动机型系统的采纳",
+    "quote_start": "A simplified modification to flow has been combined with the",
+    "conf": "high"
+   },
+   {
+    "target": "educational-technology",
+    "type": "related",
+    "note_zh": "心流在在线学习与数字教育平台中的作用被列为未来研究方向",
+    "quote_start": "Another critical avenue for future research is the role of",
+    "conf": "medium"
+   }
+  ],
+  "flag": ""
+ },
+ {
+  "id": "goal-orientation",
+  "zh": "成就目标定向",
+  "zh_alt": ["目标定向", "成就目标理论", "目标取向", "成就目標導向"],
+  "type": "theory",
+  "lane": "motivation",
+  "year": 1986,
+  "year_basis": "knowledge",
+  "proposers": ["p-carol-s-dweck"],
+  "def_zh": "个体在成就情境中以发展能力（掌握定向）或展示能力（表现定向）为目的的动机倾向，影响其认知、情感与行为",
+  "def_en": "A motivational disposition describing whether a person in achievement settings mainly seeks to develop competence (mastery orientation) or to demonstrate it to others (performance orientation).",
+  "relations": [
+   {
+    "target": "self-efficacy",
+    "type": "related",
+    "note_zh": "自我效能感是目标定向影响后续学习过程的主要动机机制",
+    "quote_start": "Since \"self-efficacy functions as a primary motivational mechanism by which",
+    "conf": "high"
+   },
+   {
+    "target": "metacognition",
+    "type": "related",
+    "note_zh": "文献考察目标定向与自我效能、元认知等近端结果的关系",
+    "quote_start": "The goal orientation literature has examined the relationships among goal",
+    "conf": "high"
+   },
+   {
+    "target": "growth-mindset",
+    "type": "related",
+    "note_zh": "文中提出教师应鼓励学生迎接挑战，以培养成长型思维",
+    "quote_start": "In order to foster a growth mindset, teachers need to",
+    "conf": "medium"
+   }
+  ],
+  "flag": ""
+ },
+ {
+  "id": "growth-mindset",
+  "zh": "成长型思维",
+  "zh_alt": ["成长型思维模式", "成长心态", "成长思维", "成長型思維", "成长型心智模式"],
+  "type": "theory",
+  "lane": "motivation",
+  "year": 2006,
+  "year_basis": "knowledge",
+  "proposers": ["p-carol-s-dweck"],
+  "def_zh": "德韦克提出的观念：相信能力和智力可通过努力、策略与学习不断发展，因而乐于迎接挑战并从失败中学习",
+  "def_en": "Dweck's notion that believing ability can be developed through effort and good strategies leads people to embrace challenges, persist and learn from failure, unlike a fixed mindset.",
+  "relations": [
+   {
+    "target": "goal-orientation",
+    "type": "related",
+    "note_zh": "研究发现成长型思维的学生具有更强的学习（掌握）目标",
+    "quote_start": "Blackwell builds on Dweck's research, observing minority groups and finding",
+    "conf": "medium"
+   }
+  ],
+  "flag": "section-level text from Mindset; few linkable nodes"
+ },
+ {
+  "id": "learned-helplessness",
+  "zh": "习得性无助",
+  "zh_alt": ["习得无助", "習得性失助", "習得無助"],
+  "type": "concept",
+  "lane": "motivation",
+  "year": 1967,
+  "year_basis": "text",
+  "proposers": ["p-martin-seligman"],
+  "def_zh": "个体反复经历无法控制的负性事件后，形成努力无济于事的预期而放弃尝试的心理状态",
+  "def_en": "A state in which repeated exposure to uncontrollable negative events leads an individual to expect that effort is futile, so they stop trying to change outcomes.",
+  "relations": [
+   {
+    "target": "self-efficacy",
+    "type": "related",
+    "note_zh": "在人类身上，习得性无助与自我效能感概念相关",
+    "quote_start": "In humans, learned helplessness is related to the concept of",
+    "conf": "high"
+   },
+   {
+    "target": "attribution-psychology",
+    "type": "builds_on",
+    "note_zh": "1978年阿布拉姆森等人运用归因理论重新表述习得性无助",
+    "quote_start": "Teasdale reformulated Seligman's & Paul's work, using attribution",
+    "conf": "high"
+   }
+  ],
+  "flag": ""
+ },
+ {
+  "id": "observational-learning",
+  "zh": "观察学习",
+  "zh_alt": ["觀察學習", "模仿学习", "替代学习"],
+  "type": "concept",
+  "lane": "motivation",
+  "year": 1961,
+  "year_basis": "text",
+  "proposers": ["p-albert-bandura"],
+  "def_zh": "个体通过观察榜样的行为及其后果而习得新行为的学习方式，不一定需要亲身强化",
+  "def_en": "Acquiring new behaviour by watching a model's actions and their consequences, then retaining and later reproducing them, without needing to be reinforced directly oneself.",
+  "relations": [
+   {
+    "target": "social-learning-theory",
+    "type": "is_a",
+    "note_zh": "观察学习被视为社会学习的一种形式",
+    "quote_start": "It is a form of social learning which takes various",
+    "conf": "medium"
+   },
+   {
+    "target": "social-cognitive-theory",
+    "type": "is_a",
+    "note_zh": "班杜拉社会认知理论提出影响观察学习的四个因素",
+    "quote_start": "Bandura's social cognitive learning theory states that there are four",
+    "conf": "high"
+   },
+   {
+    "target": "classical-conditioning",
+    "type": "builds_on",
+    "note_zh": "动物的观察学习常以经典条件作用为基础",
+    "quote_start": "In animals, observational learning is often based on classical conditioning,",
+    "conf": "medium"
+   },
+   {
+    "target": "reciprocal-determinism",
+    "type": "related",
+    "note_zh": "班杜拉认为环境与行为相互影响，即交互决定论",
+    "quote_start": "Bandura believes in reciprocal determinism in which the environment can",
+    "conf": "medium"
+   },
+   {
+    "target": "direct-instruction",
+    "type": "contrasts",
+    "note_zh": "通过观察学习时，儿童无需口头追问或直接教学",
+    "quote_start": "In learning by observation, children use observation to learn without",
+    "conf": "medium"
+   }
+  ],
+  "flag": ""
+ },
+ {
+  "id": "overjustification-effect",
+  "zh": "过度理由效应",
+  "zh_alt": ["德西效应", "过度辩护效应", "动机偏移", "过度合理化效应", "過度理由效應"],
+  "type": "concept",
+  "lane": "motivation",
+  "year": 1971,
+  "year_basis": "text",
+  "proposers": ["p-edward-l-deci", "p-mark-lepper"],
+  "def_zh": "对原本感兴趣的活动给予预期的外部奖励，反而削弱个体从事该活动的内在动机的现象",
+  "def_en": "The finding that giving expected external rewards for an already enjoyable activity can lower people's intrinsic interest in it, especially once the rewards are withdrawn.",
+  "relations": [
+   {
+    "target": "cognitive-evaluation-theory",
+    "type": "related",
+    "note_zh": "德西等人提出认知评价理论来解释该效应的成因",
+    "quote_start": "Deci and his colleagues developed the cognitive evaluation theory to",
+    "conf": "high"
+   },
+   {
+    "target": "self-determination-theory",
+    "type": "related",
+    "note_zh": "该效应并非一成不变，与认知评价理论和自我决定理论的解释相符",
+    "quote_start": "Overall, these findings show that the overjustification effect is not",
+    "conf": "high"
+   }
+  ],
+  "flag": ""
+ },
+ {
+  "id": "reciprocal-determinism",
+  "zh": "交互决定论",
+  "zh_alt": ["三元交互决定论", "相互决定论", "交互決定論", "相互決定論"],
+  "type": "concept",
+  "lane": "motivation",
+  "year": 1978,
+  "year_basis": "knowledge",
+  "proposers": ["p-albert-bandura"],
+  "def_zh": "班杜拉提出的观点，认为个人因素、行为与环境三者相互影响、互为因果",
+  "def_en": "Bandura's principle that a person's behaviour, personal factors and social environment continually influence one another, rather than environment simply shaping behaviour one way.",
+  "relations": [
+   {
+    "target": "social-cognitive-theory",
+    "type": "is_a",
+    "note_zh": "交互决定论是班杜拉社会认知学习理论的组成部分",
+    "quote_start": "Reciprocal determinism is the theory set forth by psychologist Albert",
+    "conf": "high"
+   },
+   {
+    "target": "self-efficacy",
+    "type": "related",
+    "note_zh": "研究考察数学自我效能感与数学成绩之间的交互决定关系",
+    "quote_start": "Another relevant research is regarding the reciprocal determinism of self-efficacy",
+    "conf": "medium"
+   }
+  ],
+  "flag": ""
+ },
+ {
+  "id": "self-determination-theory",
+  "zh": "自我决定理论",
+  "zh_alt": ["自我决定论", "自我決定論", "自我決定理論"],
+  "type": "theory",
+  "lane": "motivation",
+  "year": 1985,
+  "year_basis": "text",
+  "proposers": ["p-edward-l-deci", "p-richard-m-ryan"],
+  "def_zh": "德西和瑞安提出的动机理论，认为满足自主、胜任和关系三种基本心理需要能促进内在动机与外在动机内化",
+  "def_en": "Deci and Ryan's broad theory of motivation holding that satisfying basic needs for autonomy, competence and relatedness supports intrinsic motivation and internalization of external goals.",
+  "relations": [
+   {
+    "target": "humanistic-psychology",
+    "type": "builds_on",
+    "note_zh": "人本主义心理学对自我决定理论的创立有重要影响",
+    "quote_start": "Humanistic psychology has been influential in the creation of",
+    "conf": "high"
+   },
+   {
+    "target": "cognitive-evaluation-theory",
+    "type": "has_concept",
+    "note_zh": "认知评价理论是自我决定理论五个主要子理论之一",
+    "quote_start": "The main five mini-theories are cognitive evaluation theory, organismic integration",
+    "conf": "high"
+   }
+  ],
+  "flag": ""
+ }
+]

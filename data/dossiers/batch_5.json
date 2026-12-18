@@ -1,0 +1,2347 @@
+[
+ {
+  "id": "self-determination-theory",
+  "title": "Self-determination theory",
+  "source_article": "Self-determination theory",
+  "section_level": false,
+  "lane": "motivation",
+  "type": "theory",
+  "desc": "Macro theory of human motivation and personality",
+  "zh_candidates": {
+   "zhwiki_title": "自我決定論",
+   "wikidata_labels": {
+    "zh": "self-determination theory"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Self-determination theory (SDT) is a macro theory of human motivation and personality that deals with people's natural tendencies toward growth and innate psychological needs. It focuses on the motivation behind the choices people make on their own, and on how outside influences can support or undermine that motivation. SDT focuses on the degree to which human behavior is self-motivated and self-determined. In the 1970s, the research that led to SDT evolved from studies comparing intrinsic and extrinsic motives and a growing understanding of the dominant role that intrinsic motivation plays in individual behavior. SDT was formally introduced in 1985, when Edward L. Deci and Richard Ryan published Intrinsic Motivation and Self-Determination in Human Behavior, which brought together the empirical support for the theory. Since the 2000s, research into practical applications of SDT has increased significantly. SDT is rooted in the psychology of intrinsic motivation, drawing upon the complexities of human motivation and the factors that foster or hinder autonomous engagement in activities. Intrinsic motivation refers to initiating an activity because it is interesting and satisfying to do so, as opposed to doing an activity to obtain an external goal (i.e., from extrinsic motivation). A taxonomy of motivations has been described based on the degree to which they are internalized. Internalization refers to the active attempt to transform an extrinsic motive into personally endorsed values and thus assimilate behavioral regulations that …",
+  "sentences": [
+   {
+    "s": "Deci and Richard Ryan published Intrinsic Motivation and Self-Determination in Human Behavior, which brought together the empirical support for the theory.",
+    "mentions": [
+     "p-edward-l-deci",
+     "p-richard-m-ryan"
+    ]
+   },
+   {
+    "s": "Deci and Ryan later expanded on their early work distinguishing intrinsic from extrinsic  motivation, and proposed three basic psychological needs involved in self-determination: autonomy, competence, and relatedness.",
+    "mentions": [
+     "p-edward-l-deci",
+     "p-richard-m-ryan"
+    ]
+   },
+   {
+    "s": "According to Deci and Ryan, these three basic psychological needs motivate self-initiated behavior and specify essential nutrients for individual psychological health and well-being.",
+    "mentions": [
+     "p-edward-l-deci",
+     "p-richard-m-ryan"
+    ]
+   },
+   {
+    "s": "Humanistic psychology has been influential in the creation of SDT.",
+    "mentions": [
+     "humanistic-psychology"
+    ]
+   },
+   {
+    "s": "Humanistic psychology is interested in looking at a person's psyche and personal achievement for self-efficacy and self-actualization.",
+    "mentions": [
+     "humanistic-psychology",
+     "self-efficacy"
+    ]
+   },
+   {
+    "s": "Whether or not an individual's self-efficacy and self-actualization are fulfilled can affect their motivation.",
+    "mentions": [
+     "self-efficacy"
+    ]
+   },
+   {
+    "s": "As SDT has developed, more mini-theories have been added to what was originally proposed by Deci and Ryan in 1985.",
+    "mentions": [
+     "p-edward-l-deci",
+     "p-richard-m-ryan"
+    ]
+   },
+   {
+    "s": "The main five mini-theories are cognitive evaluation theory, organismic integration theory, causality orientations theory, basic needs theory, and goal contents theory.",
+    "mentions": [
+     "cognitive-evaluation-theory"
+    ]
+   },
+   {
+    "s": "Cognitive evaluation theory (CET): explains the relationship between internal motivation and external rewards.",
+    "mentions": [
+     "cognitive-evaluation-theory"
+    ]
+   },
+   {
+    "s": "Deci found that offering people extrinsic rewards for behavior that is intrinsically motivated undermined the intrinsic motivation as they grew less interested in it.",
+    "mentions": [
+     "p-edward-l-deci"
+    ]
+   },
+   {
+    "s": "Deci found that giving people unexpected positive feedback on a task increases their intrinsic motivation to do it, meaning that this was because positive feedback fulfilled people's need for competence.",
+    "mentions": [
+     "p-edward-l-deci"
+    ]
+   },
+   {
+    "s": "Deci and Ryan claim that there are three essential elements of the theory:",
+    "mentions": [
+     "p-edward-l-deci",
+     "p-richard-m-ryan"
+    ]
+   },
+   {
+    "s": "Cognitive evaluation theory (CET) is a sub-theory of SDT that specifies factors explaining intrinsic motivation and variability with it and looks at how social and environmental factors help or hinder intrinsic motivations.",
+    "mentions": [
+     "cognitive-evaluation-theory"
+    ]
+   },
+   {
+    "s": "Deci and Ryan developed organismic integration theory (OIT) as a sub-theory of SDT to explain the different ways extrinsically motivated behaviour is regulated.",
+    "mentions": [
+     "p-edward-l-deci",
+     "p-richard-m-ryan"
+    ]
+   },
+   {
+    "s": "Deci and Ryan claim such behaviour normally represents regulation by contingent self-esteem, citing ego involvement as a classic form of introjections.",
+    "mentions": [
+     "p-edward-l-deci",
+     "p-richard-m-ryan"
+    ]
+   },
+   {
+    "s": "As Deci expected, when external reward was introduced during session two, the participants spent more time working on the puzzles during the free choice period in comparison to session 1 and when the external reward was removed in the third session, the time spent working on the puzzle dropped lower than the first session.",
+    "mentions": [
+     "p-edward-l-deci"
+    ]
+   },
+   {
+    "s": "Brown and Ryan conducted a series of five experiments to study mindfulness: They defined mindfulness as open, undivided attention to what is happening within and around oneself.",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-seely-brown",
+     "p-richard-m-ryan"
+    ]
+   },
+   {
+    "s": "Ryan and Deci define vitality as energy available to the self, either directly or indirectly, from basic psychological needs.",
+    "mentions": [
+     "p-edward-l-deci",
+     "p-richard-m-ryan"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "self-efficacy",
+  "title": "Self-efficacy",
+  "source_article": "Self-efficacy",
+  "section_level": false,
+  "lane": "motivation",
+  "type": "concept",
+  "desc": "Psychology concept",
+  "zh_candidates": {
+   "zhwiki_title": "自我效能",
+   "wikidata_labels": {
+    "zh-tw": "自我效能",
+    "zh": "自我效能"
+   },
+   "wikidata_aliases": [
+    "自我效能感"
+   ]
+  },
+  "lead": "In psychology, self-efficacy is an individual's belief in their capacity to act in the ways necessary to reach specific goals. The concept was originally proposed by the psychologist Albert Bandura in 1977. Self-efficacy affects every area of human endeavor. By determining the beliefs a person holds regarding their power to affect situations, self-efficacy strongly influences both the power a person actually has to face challenges competently and the choices a person is most likely to make. These effects are particularly apparent, and compelling, with regard to investment behaviors such as in health, education, and economic development. A strong sense of self-efficacy promotes human accomplishment and personal well-being. A person with high self-efficacy views challenges as things that are supposed to be mastered rather than threats to avoid. These people are able to recover from failure faster and are more likely to attribute failure to a lack of effort. They approach threatening situations with the belief that they can control them. These things have been linked to lower levels of stress and a lower vulnerability to depression. In contrast, people with a low sense of self-efficacy view difficult tasks as personal threats and are more likely to avoid these tasks as these individuals lack the confidence in their own skills and abilities. Difficult tasks lead them to look at the skills they lack rather than the ones they have, and they …",
+  "sentences": [
+   {
+    "s": "The concept was originally proposed by the psychologist Albert Bandura in 1977.",
+    "mentions": [
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "Psychologist Albert Bandura has defined self-efficacy as one's belief in one's ability to succeed in specific situations or accomplish a task.",
+    "mentions": [
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "The theory of self-efficacy lies at the center of Bandura's social cognitive theory, which emphasizes the role of observational learning and social experience in the development of personality.",
+    "mentions": [
+     "observational-learning",
+     "p-albert-bandura",
+     "social-cognitive-theory"
+    ]
+   },
+   {
+    "s": "The main concept in social cognitive theory is that an individual's actions and reactions, including social behaviors and cognitive processes, in almost every situation are influenced by the actions that individual has observed in others.",
+    "mentions": [
+     "social-cognitive-theory"
+    ]
+   },
+   {
+    "s": "Because self-efficacy is developed from external experiences and self-perception and is influential in determining the outcome of many events, it is an important aspect of social cognitive theory.",
+    "mentions": [
+     "social-cognitive-theory"
+    ]
+   },
+   {
+    "s": "According to Bandura's theory, people with high self-efficacy—that is, those who believe they can perform well—are more likely to view difficult tasks as something to be mastered rather than something to be avoided.",
+    "mentions": [
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "Social learning theory describes the acquisition of skills that are developed exclusively or primarily within a social group.",
+    "mentions": [
+     "observational-learning",
+     "social-learning-theory"
+    ]
+   },
+   {
+    "s": "Social learning depends on how individuals either succeed or fail at dynamic interactions within groups, and promotes the development of individual emotional and practical skills as well as accurate perception of self and acceptance of others.",
+    "mentions": [
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "Self-concept theory seeks to explain how people perceive and interpret their own existence from clues they receive from external sources, focusing on how these impressions are organized and how they are active throughout life.",
+    "mentions": [
+     "self-concept"
+    ]
+   },
+   {
+    "s": "This theory describes self-concept as learned (i.e., not present at birth); organized (in the way it is applied to the self); and dynamic (i.e., ever-changing, and not fixed at a certain age).",
+    "mentions": [
+     "self-concept"
+    ]
+   },
+   {
+    "s": "Attribution theory focuses on how people attribute events and how those beliefs interact with self-perception.",
+    "mentions": [
+     "attribution-psychology"
+    ]
+   },
+   {
+    "s": "Attribution theory defines three major elements of cause:",
+    "mentions": [
+     "attribution-psychology"
+    ]
+   },
+   {
+    "s": "According to Bandura, the most effective way to build self-efficacy is to engage in mastery experiences.",
+    "mentions": [
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "A negative effect of low self-efficacy is that it can lead to a state of learned helplessness.",
+    "mentions": [
+     "learned-helplessness"
+    ]
+   },
+   {
+    "s": "Learned helplessness was studied by Martin Seligman in an experiment in which shocks were applied to animals.",
+    "mentions": [
+     "learned-helplessness",
+     "p-martin-seligman"
+    ]
+   },
+   {
+    "s": "Bandura showed that difference in self-efficacy correlates to fundamentally different world views.",
+    "mentions": [
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "Attitudes may also serve as intermediary factors through which anxiety affects confidence, indicating that emotional experiences can play a major role in shaping individual's engagement with and perceptions of writing.",
+    "mentions": [
+     "operant-conditioning",
+     "shaping-psychology"
+    ]
+   },
+   {
+    "s": "Self-concept is measured more generally and includes the evaluation of such competence and the feelings of self-worth associated with the behaviors in question.",
+    "mentions": [
+     "self-concept"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "self-regulated-learning",
+  "title": "Self-regulated learning",
+  "source_article": "Self-regulated learning",
+  "section_level": false,
+  "lane": "motivation",
+  "type": "theory",
+  "desc": "Educational strategy",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "自主学习",
+    "zh-cn": "自主学习"
+   },
+   "wikidata_aliases": [
+    "自我调节学习"
+   ]
+  },
+  "lead": "Self-regulated learning (SRL) is one of the domains of self-regulation, and is aligned most closely with educational aims. Broadly speaking, it refers to learning that is guided by metacognition (thinking about one's thinking), strategic action (planning, monitoring, and evaluating personal progress against a standard), and motivation to learn. A self-regulated learner \"monitors, directs, and regulates actions toward goals of information acquisition, expanding expertise, and self-improvement\". In particular, self-regulated learners are cognizant of their academic strengths and weaknesses, and they have a repertoire of strategies they appropriately apply to tackle the day-to-day challenges of academic tasks. These learners hold incremental beliefs about intelligence (as opposed to entity, or fixed views of intelligence) and attribute their successes or failures to factors (e.g., effort expended on a task, effective use of strategies) within their control. Finally, self-regulated learners take on challenging tasks, practice their learning, develop a deep understanding of subject matter, and exert effort towards academic success. In part, these characteristics may help to explain why self-regulated learners usually exhibit a high sense of self-efficacy. In the educational psychology literature, researchers have linked these characteristics to success in and beyond school. Self-regulated learners are successful because they control their learning environment. They exert this control by directing and regulating their own actions toward their learning goals. Self-regulated learning should be used in three different phases of learning. The first phase is during …",
+  "sentences": [
+   {
+    "s": "Broadly speaking, it refers to learning that is guided by metacognition (thinking about one's thinking), strategic action (planning, monitoring, and evaluating personal progress against a standard), and motivation to learn.",
+    "mentions": [
+     "metacognition"
+    ]
+   },
+   {
+    "s": "In particular, self-regulated learners are cognizant of their academic strengths and weaknesses, and they have a repertoire of strategies they appropriately apply to tackle the day-to-day challenges of academic tasks.",
+    "mentions": []
+   },
+   {
+    "s": "In part, these characteristics may help to explain why self-regulated learners usually exhibit a high sense of self-efficacy.",
+    "mentions": [
+     "self-efficacy"
+    ]
+   },
+   {
+    "s": "Self-regulation is an important construct in student success within an environment that allows learner choice, such as online courses.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Within the remained time of explanation, there will be different types of self-regulations such as the focus is the differences between first- and second-generation college students' ability to self-regulate their online learning.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "A comfort level of using the computer as a control provided evidence that first-generation students report significantly lower levels of self-regulation for online learning than their second-generation counterparts.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Resulting in the importance of self-regulation in online learning, particularly with first-year and second-year college-generation students.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Overall, fostering self-regulation and providing support for diverse learning strategies are essential for students' success in online courses.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "This stage involves determining motivational states, self-efficacy, and information about the environment around them.",
+    "mentions": [
+     "self-efficacy"
+    ]
+   },
+   {
+    "s": "Zimmerman suggested that self-regulated learning process has three stages:",
+    "mentions": [
+     "p-barry-zimmerman"
+    ]
+   },
+   {
+    "s": "Baba and Nitta (2015) demonstrated that Zimmerman's cyclical self-regulatory processes can be extended to longer periods of time and self-reflection has a close connection to second language writing development.",
+    "mentions": [
+     "p-barry-zimmerman"
+    ]
+   },
+   {
+    "s": "Zimmerman et al. specified three important characteristics of self-regulated learning:",
+    "mentions": [
+     "p-barry-zimmerman"
+    ]
+   },
+   {
+    "s": "During a student's school career, the primary goal of teachers is to produce self-regulated learners by using such theories as the Information Processing Model (IPM).",
+    "mentions": [
+     "information-processing-theory"
+    ]
+   },
+   {
+    "s": "In the area of literacy instruction, educators can teach students the skills necessary to lead them to become self-regulated learners by using strategies such as reciprocal teaching, open-ended tasks, and project-based learning.",
+    "mentions": [
+     "project-based-learning",
+     "reciprocal-teaching"
+    ]
+   },
+   {
+    "s": "These strategies are student-centered and inquiry-based, which cause students to gradually become more autonomous, creating an environment of self-regulated learning.",
+    "mentions": [
+     "student-centered-learning"
+    ]
+   },
+   {
+    "s": "According to Dweck and Master, \"Students' use of learning strategies – and their continued use of them in the face of difficulty – is based on the beliefs that these strategies are necessary for learning, and that they are effective ways of overcoming obstacles.",
+    "mentions": [
+     "p-carol-s-dweck"
+    ]
+   },
+   {
+    "s": "Pajares lists several practices of successful students that Zimmerman and his colleagues developed in his chapter of Motivation and Self-Regulated Learning: Theory, Research, and Applications.",
+    "mentions": [
+     "p-barry-zimmerman"
+    ]
+   },
+   {
+    "s": "Reciprocal teaching: the learner teaches new material to fellow learners.",
+    "mentions": [
+     "reciprocal-teaching"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "social-cognitive-theory",
+  "title": "Social cognitive theory",
+  "source_article": "Social cognitive theory",
+  "section_level": false,
+  "lane": "motivation",
+  "type": "theory",
+  "desc": "Theory in psychology",
+  "zh_candidates": {
+   "zhwiki_title": "社会认知理论",
+   "wikidata_labels": {
+    "zh": "社会认知论",
+    "zh-hans": "社会认知论"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Social cognitive theory (SCT), used in psychology, education, and communication, holds that portions of an individual's knowledge acquisition can be directly related to observing others within the context of social interactions, experiences, and outside media influences. This theory was advanced by Albert Bandura as an extension of his social learning theory. The theory states that when people observe a model performing a behavior and the consequences of that behavior, they remember the sequence of events and use this information to guide subsequent behaviors. Observing a model can also prompt the viewer to engage in behavior they already learned. Depending on whether people are rewarded or punished for their behavior and the outcome of the behavior, the observer may choose to replicate behavior modeled. Media provides models for a vast array of people in many different environmental settings.",
+  "sentences": [
+   {
+    "s": "This theory was advanced by Albert Bandura as an extension of his social learning theory.",
+    "mentions": [
+     "observational-learning",
+     "p-albert-bandura",
+     "social-learning-theory"
+    ]
+   },
+   {
+    "s": "He was inspired by the work done by Miller and Dollard to explore this further.",
+    "mentions": [
+     "p-george-armitage-miller"
+    ]
+   },
+   {
+    "s": "In Bandura's 1977 article, he claimed that Social Learning Theory shows a direct correlation between a person's perceived self-efficacy and behavioral change.",
+    "mentions": [
+     "observational-learning",
+     "p-albert-bandura",
+     "self-efficacy",
+     "social-learning-theory"
+    ]
+   },
+   {
+    "s": "In 1986, Bandura published his second book, Social Foundations of Thought and Action: A Social Cognitive Theory which introduced the triadic causation model.",
+    "mentions": [
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "In this book, Bandura argued that human behavior is caused by personal, behavioral, and environmental influences.",
+    "mentions": [
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "In 2001, Bandura brought SCT to mass communication in his journal article that stated the theory could be used to analyze how \"symbolic communication influences human thought, affect and action\".",
+    "mentions": [
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "In 2011, Bandura published a book chapter The Social and Policy Impact of Social Cognitive Theory to extend SCT's application in health promotion and urgent global issues, which provides insight into addressing global problems through a macro social lens, aiming at improving equality of individuals' lives under the umbrellas of SCT.",
+    "mentions": [
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "Born in 1925, Bandura spent his life influencing the world with expansions of SCT.",
+    "mentions": [
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "Social cognitive theory, developed by Albert Bandura, is a learning theory based on the assumption that the environment one grows up in contributes to behavior, and the individual person (and therefore cognition) is just as important.",
+    "mentions": [
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "Personal: an individual's internal factors that influence their behavior, such as their beliefs, attitudes, and self-efficacy",
+    "mentions": [
+     "self-efficacy"
+    ]
+   },
+   {
+    "s": "Bandura and other researchers have found an individual's self-efficacy plays a major role in how goals, tasks, and challenges are approached.",
+    "mentions": [
+     "p-albert-bandura",
+     "self-efficacy"
+    ]
+   },
+   {
+    "s": "Individuals with high self-efficacy are more likely to believe they can master challenging problems and they can recover quickly from setbacks and disappointments.",
+    "mentions": [
+     "self-efficacy"
+    ]
+   },
+   {
+    "s": "Individuals with low self-efficacy tend to be less confident and don't believe they can perform well, which leads them to avoid challenging tasks.",
+    "mentions": [
+     "self-efficacy"
+    ]
+   },
+   {
+    "s": "There are several ways to develop a strong sense of self-efficacy, including mastering challenges, social modeling, improving physical and emotional stated, and verbal persuasion.",
+    "mentions": [
+     "self-efficacy"
+    ]
+   },
+   {
+    "s": "Self-efficacy can be developed or increased by:",
+    "mentions": [
+     "self-efficacy"
+    ]
+   },
+   {
+    "s": "Bandura's research has also suggested that behavior is influenced by the consequences of that behavior, such as rewards or punishments.",
+    "mentions": [
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "Albert Bandura defines perceived self-efficacy as \"people's beliefs about their capabilities to produce designated levels of performance that exercise influence over events that affect their lives.",
+    "mentions": [
+     "p-albert-bandura",
+     "self-efficacy"
+    ]
+   },
+   {
+    "s": "Self-efficacy is just one of six constructs that SCT is based on; the other five include reciprocal determinism, behavioral capability, observational learning, reinforcements, and expectations.",
+    "mentions": [
+     "observational-learning",
+     "reciprocal-determinism",
+     "self-efficacy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "social-learning-theory",
+  "title": "Social learning theory",
+  "source_article": "Social learning theory",
+  "section_level": false,
+  "lane": "motivation",
+  "type": "theory",
+  "desc": "Theory of learning and behaviour",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "社會學習理論",
+    "zh-hans": "社会学习理论"
+   },
+   "wikidata_aliases": [
+    "社会学习理论"
+   ]
+  },
+  "lead": "Social learning theory is a psychological theory of social behavior that explains how people acquire new behaviors, attitudes, and emotional reactions through observing and imitating others. It states that learning is a cognitive process that occurs within a social context and can occur purely through observation or direct instruction, even without physical practice or direct reinforcement. In addition to the observation of behavior, learning also occurs through the observation of rewards and punishments, a process known as vicarious reinforcement. When a particular behavior is consistently rewarded, it will most likely persist; conversely, if a particular behavior is constantly punished, it will most likely desist. The theory expands on traditional behavioral theories, in which behavior is governed solely by reinforcements, by placing emphasis on the important roles of various internal processes in the learning individual. Albert Bandura is widely recognized for developing and studying it.",
+  "sentences": [
+   {
+    "s": "In them, he proposed the use of stimulus-response theories to describe language use and development, and that all verbal behavior was underpinned by operant conditioning.",
+    "mentions": [
+     "classical-conditioning",
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "While he denied that there was any \"instinct or faculty of imitation\", Skinner's behaviorist theories formed a basis for redevelopment into Social Learning Theory.",
+    "mentions": [
+     "behaviorism",
+     "observational-learning",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "At around the same time, Clark Leonard Hull, an American psychologist, was a strong proponent of behaviorist stimulus-response theories, and headed a group at Yale University's Institute of Human Relations.",
+    "mentions": [
+     "behaviorism",
+     "classical-conditioning",
+     "p-clark-l-hull"
+    ]
+   },
+   {
+    "s": "This was the first extended statement of a comprehensive social learning theory.",
+    "mentions": [
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "While his theory used vocabulary common to that of behaviorism, the focus on internal functioning and traits differentiated his theories, and can be seen as a precursor to more cognitive approaches to learning.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "In 1959, Noam Chomsky published his criticism of Skinner's book Verbal Behavior, an extension of Skinner's initial lectures.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Within this context, Albert Bandura studied learning processes that occurred in interpersonal contexts and were not, in his view, adequately explained either by theories of operant conditioning or by existing models of social learning.",
+    "mentions": [
+     "observational-learning",
+     "operant-conditioning",
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "In their 1963 book Social Learning and Personality Development, Bandura and Richard Walters argued that \"the weaknesses of learning approaches that discount the influence of social variables are nowhere more clearly revealed than in their treatment of the acquisition of novel responses.",
+    "mentions": [
+     "observational-learning",
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "Cognition, environment, and behavior all mutually influence each other (reciprocal determinism).",
+    "mentions": [
+     "reciprocal-determinism"
+    ]
+   },
+   {
+    "s": "Reproduction – By reproduction, Bandura refers not to the propagation of the model but the implementation of it.",
+    "mentions": [
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "Bandura's description of motivation is also fundamentally based on environmental and thus social factors, since motivational factors are driven by the functional value of different behaviors in a given environment.",
+    "mentions": [
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "Social Learning Theory has more recently applied alongside and been used to justify the theory of cultural intelligence.",
+    "mentions": [
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "The theory builds on extant social theory by suggesting that social learning abilities, like Bandura's cognitive processes required for modeling, correlate with other forms of intelligence and learning.",
+    "mentions": [
+     "observational-learning",
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "Even though social learning theory comes from psychology, this theory can also be applied to the study of social work.",
+    "mentions": [
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "Social learning provides a useful framework for social workers to help their clients make positive changes by leveraging the power of social influence and modeling.",
+    "mentions": [
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "Addiction is related to the social learning theory as it emphasizes the role of social influences and reinforces the development and maintenance of addictive behaviors.",
+    "mentions": [
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "He credits Albert Bandura's social learning theory, the drama theory of Eric Bentley, Carl Jung's theory of archetypes, MacLean's triune brain theory and Sabido's own soap opera theory for influencing his method.",
+    "mentions": [
+     "observational-learning",
+     "p-albert-bandura"
+    ]
+   },
+   {
+    "s": "This algorithm is based on the social cognitive theory, simulating the process of individual learning of a set of agents with their own memory and their social learning with the knowledge in the social sharing library.",
+    "mentions": [
+     "observational-learning",
+     "social-cognitive-theory"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "addie-model",
+  "title": "ADDIE model",
+  "source_article": "ADDIE model",
+  "section_level": false,
+  "lane": "instructional",
+  "type": "theory",
+  "desc": "Instructional systems design framework",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "The ADDIE model is an instructional systems design (ISD) framework that many instructional designers and training developers use to develop courses. The name is an acronym for the five phases it defines for building training and performance support tools: analysis, design, development, implementation, and evaluation. Most current ISD models are variations of the ADDIE process. Other models include the Dick and Carey and Kemp ISD models. Rapid prototyping is another common alternative. Instructional theories are important in instructional materials design. These include behaviorism, constructivism, social learning, and cognitivism.",
+  "sentences": [
+   {
+    "s": "The ADDIE model is an instructional systems design (ISD) framework that many instructional designers and training developers use to develop courses.",
+    "mentions": [
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "The name is an acronym for the five phases it defines for building training and performance support tools: analysis, design, development, implementation, and evaluation.",
+    "mentions": []
+   },
+   {
+    "s": "Other models include the Dick and Carey and Kemp ISD models.",
+    "mentions": []
+   },
+   {
+    "s": "Instructional theories are important in instructional materials design.",
+    "mentions": [
+     "instructional-theory"
+    ]
+   },
+   {
+    "s": "These include behaviorism, constructivism, social learning, and cognitivism.",
+    "mentions": [
+     "behaviorism",
+     "cognitivism-psychology",
+     "constructivism-philosophy-of-education",
+     "observational-learning",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Florida State University initially developed the ADDIE framework in 1975 to explain, “...the processes involved in the formulation of an instructional systems development (ISD) program for military interservice training that will adequately train individuals to do a particular job and which can also be applied to any interservice curriculum development activity.",
+    "mentions": []
+   },
+   {
+    "s": "The model originally contained several steps under its five original phases (analyze, design, develop, implement, and evaluate).",
+    "mentions": []
+   },
+   {
+    "s": "The origin of the label itself is obscure, but the underlying ISD concepts come from a model developed for the U.S. armed forces in the mid 1970s.",
+    "mentions": []
+   },
+   {
+    "s": "As Branson (1978) recounts, the Center for Educational Technology at Florida State University worked with a branch of the U.S.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Branson provides a graphic overview of the IPISD, which shows five top-level headings: analyze, design, develop, implement, and control.",
+    "mentions": []
+   },
+   {
+    "s": "Questions the analysis phase addresses include:",
+    "mentions": []
+   },
+   {
+    "s": "The process of asking these questions is often part of a needs analysis.",
+    "mentions": []
+   },
+   {
+    "s": "Specific means the team must execute each element of the instructional design plan with attention to detail.",
+    "mentions": [
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "The implementation phase develops procedures for training facilitators and learners.",
+    "mentions": []
+   },
+   {
+    "s": "Preparation for learners includes training them on new tools (software or hardware) and student registration.",
+    "mentions": []
+   },
+   {
+    "s": "Implementation includes evaluation of the design.",
+    "mentions": []
+   },
+   {
+    "s": "The evaluation phase consists of two aspects: formative and summative.",
+    "mentions": []
+   },
+   {
+    "s": "Formative evaluation is present in each stage of the ADDIE process, while summative evaluation is conducted on finished instructional programs or products.",
+    "mentions": [
+     "formative-assessment"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "active-learning",
+  "title": "Active learning",
+  "source_article": "Active learning",
+  "section_level": false,
+  "lane": "instructional",
+  "type": "pedagogy",
+  "desc": "Educational technique",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "主動學習",
+    "zh-hk": "主動學習",
+    "zh-hant": "主動學習"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Active learning is \"a method of learning in which students are actively or experientially involved in the learning process and where there are different levels of active learning, depending on student involvement.\" Bonwell & Eison (1991) states that \"students participate [in active learning] when they are doing something besides passively listening.\" According to Hanson and Moser (2003) using active teaching techniques in the classroom can create better academic outcomes for students. Scheyvens, Griffin, Jocoy, Liu, & Bradford (2008) further noted that \"by utilizing learning strategies that can include small-group work, role-play and simulations, data collection and analysis, active learning is purported to increase student interest and motivation and to build students ‘critical thinking, problem-solving and social skills\". In a report from the Association for the Study of Higher Education, authors discuss a variety of methodologies for promoting active learning. They cite literature that indicates students must do more than just listen in order to learn. They must read, write, discuss, and be engaged in solving problems. This process relates to the three learning domains referred to as knowledge, skills and attitudes (KSA). This taxonomy of learning behaviors can be thought of as \"the goals of the learning process.\" In particular, students must engage in such higher-order thinking tasks as analysis, synthesis, and evaluation.",
+  "sentences": [
+   {
+    "s": "Creating atmosphere suitable for collaborative learning for building knowledgeable learning communities.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "According to Bloom's Cognitive Taxonomy, a higher-order question will allow students to go beyond their basic knowledge, opening the door for their thinking to dive into new topics, and make connections related to real life.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Active learning coordinates with the principles of constructivism which are, cognitive, meta-cognitive, evolving and effective in nature.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Learning through meaningful reception, influenced by David Ausubel, who emphasizes the previous knowledge the learner possesses and considers it a key factor in learning.",
+    "mentions": [
+     "p-david-ausubel"
+    ]
+   },
+   {
+    "s": "Learning through discovery, influenced by Jerome Bruner, where students learn through discovery of ideas with the help of situations provided by the teacher.",
+    "mentions": [
+     "p-jerome-bruner"
+    ]
+   },
+   {
+    "s": "Conceptual change: misconceptions takes place as students discover knowledge without any guidance; teachers provide knowledge keeping in mind the common misconceptions about the content and keep an evaluatory check on the knowledge constructed by the students.",
+    "mentions": [
+     "conceptual-change"
+    ]
+   },
+   {
+    "s": "Constructivism, influenced by researchers such as Lev Vygotsky, suggests collaborative group work within the framework of cognitive strategies like questioning, clarifying, predicting and summarizing.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "p-lev-vygotsky",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "The maxim also incorporates the concept of desirable difficulty, whereby learning activities should be sufficiently challenging to promote cognitive effort without becoming overwhelming.",
+    "mentions": [
+     "desirable-difficulty"
+    ]
+   },
+   {
+    "s": "The principle further stresses the importance of deliberate practice, in which learners focus on identifying and correcting errors through sustained and purposeful repetition.",
+    "mentions": [
+     "deliberate-practice"
+    ]
+   },
+   {
+    "s": "Promoting chunking: collecting information into organized units (Brown, Roediger, & McDaniel, 2014; Mayer & Moreno, 2003)",
+    "mentions": [
+     "chunking-psychology",
+     "p-ann-brown",
+     "p-john-seely-brown",
+     "p-richard-e-mayer"
+    ]
+   },
+   {
+    "s": "Building on prior associations: connecting new information to previously stored information (Bransford, Brown, & Cocking, 2000; Glenberg & Robertson, 1999; Mayer, 2001)",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-d-bransford",
+     "p-john-seely-brown",
+     "p-richard-e-mayer"
+    ]
+   },
+   {
+    "s": "Presenting foundational material first: providing basic information as a structural \"spine\" onto which new information can be attached (Bransford, Brown, & Cocking, 2000; Wandersee, Mintzes, & Novak, 1994)",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-d-bransford",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "Relying on principles, not rote: explicitly characterizing the dimensions, factors or mechanisms that underlie a phenomenon (Kozma & Russell, 1997; Bransford, Brown, & Cocking, 2000)",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-d-bransford",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "Using spaced practice: spreading learning out over time (Brown, Roediger, & McDaniel, 2014; Cepeda et al., 2006, 2008; Cull, 2000)",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "Some of the benefits of using discussion as a method of learning are that it helps students explore a diversity of perspectives, it increases intellectual agility, it shows respect for students' voices and experiences, it develops habits of collaborative learning, it helps students develop skills of synthesis and integration (Brookfield 2005).",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "A collaborative learning group is a successful way to learn different material for different classes.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "This concept was developed based on the zone of proximal development theory by Lev Vygotsky (1978).",
+    "mentions": [
+     "flow-psychology",
+     "p-lev-vygotsky",
+     "zone-of-proximal-development"
+    ]
+   },
+   {
+    "s": "This idea was first introduced by Hermann Ebbinghaus (1913) in his book: Memory: A Contribution to Experimental Psychology.",
+    "mentions": [
+     "p-hermann-ebbinghaus"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bloom-s-2-sigma-problem",
+  "title": "Bloom's 2 sigma problem",
+  "source_article": "Bloom's 2 sigma problem",
+  "section_level": false,
+  "lane": "instructional",
+  "type": "concept",
+  "desc": "Educational phenomenon of greatly improved performance by tutored learners",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "Bloom's 2 sigma problem refers to the educational phenomenon that the average student tutored one-to-one using mastery learning techniques performed two standard deviations better than students educated in a classroom environment. It was originally observed by educational psychologist Benjamin Bloom and reported in 1984 in the journal Educational Researcher. Bloom's paper analyzed the dissertation results of University of Chicago PhD students Joanne Anania and Joseph Arthur Burke. Bloom reported that \"the average tutored student was above 98% of the students in the control class\". Additionally, the variation of the students' achievement changed: \"about 90% of the tutored students ... attained the level of summative achievement reached by only the highest 20%\" of the control class. The phenomenon's associated problem, as described by Bloom, was to \"find methods of group instruction as effective as one-to-one tutoring\". The phenomenon has also been used to illustrate that factors outside of a teacher's control influence student education outcomes, and it has motivated research in alternative teaching methods, some of which has reported larger standard deviation improvements than those predicted by the phenomenon. The phenomenon has also motivated developments in human-computer interaction for education, including cognitive tutors and learning management systems.",
+  "sentences": [
+   {
+    "s": "Bloom's 2 sigma problem refers to the educational phenomenon that the average student tutored one-to-one using mastery learning techniques performed two standard deviations better than students educated in a classroom environment.",
+    "mentions": [
+     "mastery-learning",
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "It was originally observed by educational psychologist Benjamin Bloom and reported in 1984 in the journal Educational Researcher.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Bloom's paper analyzed the dissertation results of University of Chicago PhD students Joanne Anania and Joseph Arthur Burke.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Bloom reported that \"the average tutored student was above 98% of the students in the control class\".",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "The phenomenon's associated problem, as described by Bloom, was to \"find methods of group instruction as effective as one-to-one tutoring\".",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "The phenomenon has also been used to illustrate that factors outside of a teacher's control influence student education outcomes, and it has motivated research in alternative teaching methods, some of which has reported larger standard deviation improvements than those predicted by the phenomenon.",
+    "mentions": []
+   },
+   {
+    "s": "Mastery learning is an educational philosophy first proposed by Bloom in 1968.",
+    "mentions": [
+     "mastery-learning",
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "It is based on the premise that students must achieve a level of mastery (e.g., 90% on a knowledge test) in prerequisite knowledge before moving forward to learn subsequent information on a topic.",
+    "mentions": []
+   },
+   {
+    "s": "Another key element of mastery learning is that it requires attention to individual students as opposed to assessing group performance.",
+    "mentions": [
+     "mastery-learning"
+    ]
+   },
+   {
+    "s": "Evidence suggests that mastery learning is effective in improving student educational outcomes.",
+    "mentions": [
+     "mastery-learning"
+    ]
+   },
+   {
+    "s": "Two of the three groups in the original study by Bloom used mastery learning, while the third, a control group, did not.",
+    "mentions": [
+     "mastery-learning",
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Though Bloom concluded that one-to-one tutoring is \"too costly for most societies to bear on a large scale\", he conjectured that a combination of two or three altered variables may result in a similar performance improvement.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Bloom thus challenged researchers and teachers to \"find methods of group instruction as effective as one-to-one tutoring\".",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Bloom's graduate students Joanne Anania and Arthur J.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Burke conducted studies of the effect at different grade levels and in different schools, observing students with \"great differences in cognitive achievement, attitudes, and academic self-concept\".",
+    "mentions": [
+     "self-concept"
+    ]
+   },
+   {
+    "s": "Bloom classified alterable variables that may have, in combination, a 2 sigma effect as the following \"objects of change process\":",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Bloom and his graduate students considered and tested various combinations of these variables, focusing only on those variables that individually had a 0.5 or higher effect size.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bloom-s-taxonomy",
+  "title": "Bloom's taxonomy",
+  "source_article": "Bloom's taxonomy",
+  "section_level": false,
+  "lane": "instructional",
+  "type": "theory",
+  "desc": "Classification system in education",
+  "zh_candidates": {
+   "zhwiki_title": "布鲁姆分类学",
+   "wikidata_labels": {
+    "zh-hans": "布鲁姆分类学",
+    "zh-hant": "布魯姆分類學",
+    "zh-hk": "布魯姆分類學",
+    "zh": "布鲁姆分类学"
+   },
+   "wikidata_aliases": [
+    "布卢姆分类学"
+   ]
+  },
+  "lead": "Bloom's taxonomy is a framework for categorizing educational goals, developed by a committee of educators chaired by Benjamin Bloom in 1956. It was first introduced in the publication Taxonomy of Educational Objectives: The Classification of Educational Goals. The taxonomy divides learning objectives into three broad domains: cognitive (knowledge-based), affective (emotion-based), and psychomotor (action-based), each with a hierarchy of skills and abilities. These domains are used by educators to structure curricula, assessments, and teaching methods to foster different types of learning. The cognitive domain, the most widely recognized component of the taxonomy, was originally divided into six levels: Knowledge, Comprehension, Application, Analysis, Synthesis, and Evaluation. In 2001, this taxonomy was revised, renaming and reordering the levels as Remember, Understand, Apply, Analyze, Evaluate, and Create. This domain focuses on intellectual skills and the development of critical thinking and problem-solving abilities. The affective domain addresses attitudes, emotions, and feelings, moving from basic awareness and responsiveness to more complex values and beliefs. This domain outlines five levels: Receiving, Responding, Valuing, Organizing, and Characterizing. The psychomotor domain, less elaborated by Bloom's original team, pertains to physical skills and the use of motor functions. Subsequent educators, such as Elizabeth Simpson, further developed this domain, outlining levels of skill acquisition from simple perceptions to the origination of new movements. Bloom's taxonomy has become a widely adopted tool in education, influencing instructional design, assessment strategies, and learning outcomes …",
+  "sentences": [
+   {
+    "s": "Bloom's taxonomy is a framework for categorizing educational goals, developed by a committee of educators chaired by Benjamin Bloom in 1956.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "It was first introduced in the publication Taxonomy of Educational Objectives: The Classification of Educational Goals.",
+    "mentions": []
+   },
+   {
+    "s": "The cognitive domain, the most widely recognized component of the taxonomy, was originally divided into six levels: Knowledge, Comprehension, Application, Analysis, Synthesis, and Evaluation.",
+    "mentions": []
+   },
+   {
+    "s": "The psychomotor domain, less elaborated by Bloom's original team, pertains to physical skills and the use of motor functions.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Subsequent educators, such as Elizabeth Simpson, further developed this domain, outlining levels of skill acquisition from simple perceptions to the origination of new movements.",
+    "mentions": []
+   },
+   {
+    "s": "Bloom's taxonomy has become a widely adopted tool in education, influencing instructional design, assessment strategies, and learning outcomes across various disciplines.",
+    "mentions": [
+     "instructional-design",
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Despite its broad application, the taxonomy has also faced criticism, particularly regarding the hierarchical structure of cognitive skills and its implications for teaching and assessment practices.",
+    "mentions": []
+   },
+   {
+    "s": "The models were named after Benjamin Bloom, who chaired the committee of educators that devised the taxonomy.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "In the 2001 revised edition of Bloom's taxonomy, the levels were renamed, and the top two reordered: Remember, Understand, Apply, Analyze, Evaluate, and Create.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Application: Using acquired knowledge to solve problems in new or unfamiliar situations.",
+    "mentions": []
+   },
+   {
+    "s": "Evaluation: Making judgments about information, based on set criteria or standards.",
+    "mentions": []
+   },
+   {
+    "s": "Although Bloom and his colleagues did not create subcategories for the psychomotor domain, later educators, such as Elizabeth Simpson, proposed a taxonomy for psychomotor skills.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Simpson’s taxonomy, introduced in 1972, categorizes psychomotor learning into seven levels, each describing progressively complex physical skills and behaviors.",
+    "mentions": []
+   },
+   {
+    "s": "Instructional scaffolding from lower-level to higher-level skills is an application of Vygotskian constructivism.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "instructional-scaffolding",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "While some consider the three lower levels hierarchically ordered and the three higher levels parallel, others argue that it can be beneficial to move to application before introducing concepts, particularly in problem-based learning environments where real-world contexts precede theoretical understanding.",
+    "mentions": [
+     "problem-based-learning"
+    ]
+   },
+   {
+    "s": "Bloom's taxonomy serves as the backbone of many teaching philosophies, in particular, those that lean more towards skills rather than content.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Bloom's taxonomy can be used as a teaching tool to help balance evaluative and assessment-based questions in assignments, texts, and class engagements to ensure that all orders of thinking are exercised in students' learning, including aspects of information searching.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Bloom's taxonomy is a source of inspiration for educational philosophy and for developing new teaching strategies, particularly in light of trends in developing global focus on multiple literacies and modalities in learning and the emerging field of integrated disciplines.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "component-display-theory",
+  "title": "Component Display Theory",
+  "source_article": "M. David Merrill",
+  "section_level": true,
+  "lane": "instructional",
+  "type": "theory",
+  "desc": null,
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "The Component Display Theory (CDT) classifies learning into two dimensions: content and performance. Merrill developed a performance/content matrix which can be used to ascertain the levels of performance that is required for an area of content. The dimension of content consist of four areas: facts, procedures, concepts and principles; while the performance dimension consists of remembering, using and finding. The component display theory can be used to design instruction for any level of the cognitive domain and it provides a basis for lesson design in computer-based learning systems. In 1994, Merrill revised the original component display theory and the focus shifted towards a more macro perspective. The emphasis shifted from lesson towards general course structure and from forms to instructional transactions.",
+  "sentences": [
+   {
+    "s": "Merrill's research has helped lead to the development of three important theories that underpin the discipline of Instructional Design and Technology today: The Component Display Theory, Instructional Transaction Theory and the First Principles of Instruction.",
+    "mentions": [
+     "first-principles-of-instruction",
+     "instructional-design",
+     "p-m-david-merrill"
+    ]
+   },
+   {
+    "s": "The Component Display Theory (CDT) classifies learning into two dimensions: content and performance.",
+    "mentions": []
+   },
+   {
+    "s": "Merrill developed a performance/content matrix which can be used to ascertain the levels of performance that is required for an area of content.",
+    "mentions": [
+     "p-m-david-merrill"
+    ]
+   },
+   {
+    "s": "The dimension of content consist of four areas: facts, procedures, concepts and principles; while the performance dimension consists of remembering, using and finding.",
+    "mentions": []
+   },
+   {
+    "s": "The component display theory can be used to design instruction for any level of the cognitive domain and it provides a basis for lesson design in computer-based learning systems.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "In 1994, Merrill revised the original component display theory and the focus shifted towards a more macro perspective.",
+    "mentions": [
+     "p-m-david-merrill"
+    ]
+   },
+   {
+    "s": "The emphasis shifted from lesson towards general course structure and from forms to instructional transactions.",
+    "mentions": []
+   },
+   {
+    "s": "This theory was designed in an attempt to extend Gagne's condition of learning and Merrill's component display theory to form a design which had the capacity for automated instruction.",
+    "mentions": [
+     "p-m-david-merrill"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conditions-of-learning",
+  "title": "Conditions of Learning",
+  "source_article": "Conditions of Learning",
+  "section_level": false,
+  "lane": "instructional",
+  "type": "theory",
+  "desc": "1965 book by Robert M. Gagné",
+  "zh_candidates": {
+   "zhwiki_title": "学习的条件",
+   "wikidata_labels": {
+    "zh": "学习的条件"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Conditions of Learning, by Robert M. Gagné, was originally published in 1965 by Holt, Rinehart and Winston and describes eight kinds of learning and nine events of instruction. This theory of learning involved two steps. The theory stipulates that there are several different types or levels of learning. The significance of these classifications is that each different type requires different types of instruction. Gagné identifies five major categories of learning: verbal information, intellectual skills, cognitive strategies, motor skills and attitudes. Different internal and external conditions are necessary for each type of learning. For example, for cognitive strategies to be learned, there must be a chance to practice developing new solutions to problems; to learn attitudes, the learner must be exposed to a credible role model or persuasive arguments. Gagné suggests that learning tasks for intellectual skills can be organized in a hierarchy according to complexity: stimulus recognition, response generation, procedure following, use of terminology, discrimination, concept formation, rule application, and problem solving. The primary significance of the hierarchy is to identify prerequisites that should be completed to facilitate learning at each level. Prerequisites are identified by doing a task analysis of a learning/training task. Learning hierarchies provide a basis for the sequencing of instruction. In addition, the theory outlines nine instructional events and corresponding cognitive processes: Gaining attention (reception) Informing learners of the objective (expectancy) Stimulating recall of prior learning …",
+  "sentences": [
+   {
+    "s": "Gagné, was originally published in 1965 by Holt, Rinehart and Winston and describes eight kinds of learning and nine events of instruction.",
+    "mentions": [
+     "p-robert-m-gagne"
+    ]
+   },
+   {
+    "s": "Gagné identifies five major categories of learning: verbal information, intellectual skills, cognitive strategies, motor skills and attitudes.",
+    "mentions": [
+     "p-robert-m-gagne"
+    ]
+   },
+   {
+    "s": "Different internal and external conditions are necessary for each type of learning.",
+    "mentions": []
+   },
+   {
+    "s": "Gagné suggests that learning tasks for intellectual skills can be organized in a hierarchy according to complexity: stimulus recognition, response generation, procedure following, use of terminology, discrimination, concept formation, rule application, and problem solving.",
+    "mentions": [
+     "p-robert-m-gagne"
+    ]
+   },
+   {
+    "s": "These events should satisfy or provide the necessary conditions for learning and serve as the basis for designing instruction and selecting appropriate media (Gagné, Briggs & Wager, 1992).",
+    "mentions": [
+     "p-robert-m-gagne"
+    ]
+   },
+   {
+    "s": "While Gagné's theoretical framework covers all aspects of learning, the focus of the theory is on intellectual skills.",
+    "mentions": [
+     "p-robert-m-gagne"
+    ]
+   },
+   {
+    "s": "The theory has been applied to the design of instruction in all domains (Gagné & Driscoll, 1988).",
+    "mentions": [
+     "p-robert-m-gagne"
+    ]
+   },
+   {
+    "s": "In its original formulation (Gagné, 1 962), special attention was given to military training settings.",
+    "mentions": [
+     "p-robert-m-gagne"
+    ]
+   },
+   {
+    "s": "Gagné (1987) addresses the role of instructional technology in learning.",
+    "mentions": [
+     "educational-technology",
+     "p-robert-m-gagne"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "constructive-alignment",
+  "title": "Constructive alignment",
+  "source_article": "Constructive alignment",
+  "section_level": false,
+  "lane": "instructional",
+  "type": "theory",
+  "desc": "Principle in teaching",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "Constructive alignment is a principle used for devising teaching and learning activities, and assessment tasks, that directly address the intended learning outcomes (ILOs) in a way not typically achieved in traditional lectures, tutorial classes and examinations. Constructive alignment was devised by Professor John B. Biggs, and represents a marriage between a constructivist understanding of the nature of learning, and an aligned design for outcomes-based teaching education. It builds on the ideas proposed by Ralph W. Tyler in his best-selling 1949 book, Basic Principles of Curriculum and Instruction. Constructive alignment is the underpinning concept behind the current requirements for programme specification, declarations of learning outcomes (LOs) and assessment criteria, and the use of criterion based assessment. There are two basic concepts behind constructive alignment: Learners construct meaning from what they do to learn. This concept derives from cognitive psychology and constructivist theory, and recognizes the importance of linking new material to concepts and experiences in the learner's memory, and extrapolation to possible future scenarios via the abstraction of basic principles through reflection. The teacher makes a deliberate alignment between the planned learning activities and the learning outcomes. This is a conscious effort to provide the learner with a clearly specified goal, a well designed learning activity or activities that are appropriate for the task, and well designed assessment criteria for giving feedback to the learner. A branch of educational evaluation theory …",
+  "sentences": [
+   {
+    "s": "It builds on the ideas proposed by Ralph W.",
+    "mentions": []
+   },
+   {
+    "s": "Tyler in his best-selling 1949 book, Basic Principles of Curriculum and Instruction.",
+    "mentions": []
+   },
+   {
+    "s": "This concept derives from cognitive psychology and constructivist theory, and recognizes the importance of linking new material to concepts and experiences in the learner's memory, and extrapolation to possible future scenarios via the abstraction of basic principles through reflection.",
+    "mentions": [
+     "constructivism-philosophy-of-education"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "differentiated-instruction",
+  "title": "Differentiated instruction",
+  "source_article": "Differentiated instruction",
+  "section_level": false,
+  "lane": "instructional",
+  "type": "pedagogy",
+  "desc": "Framework or philosophy for effective teaching",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "個別化指導"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Differentiated instruction and assessment, also known as differentiated learning or, in education, simply differentiation, is a framework or philosophy for effective teaching that involves providing students different avenues for understanding new information in terms of acquiring content, processing, constructing, or making sense of ideas, and developing teaching materials and assessment measures so that students can learn effectively regardless of differences in their ability. Differentiated instruction means using different tools, content, and due process in order to successfully reach all individuals. According to Carol Ann Tomlinson, it is the process of \"ensuring that what a student learns, how he or she learns it, and how the student demonstrates what he or she has learned is a match for that student's readiness level, interests, and preferred mode of learning.\" According to Boelens et al., differentiation can be on two different levels; the administration level and the classroom level. The administration level takes the socioeconomic status and gender of students into consideration. At the classroom level, differentiation revolves around content, processing, product, and effects. On the content level, teachers adapt what they are teaching to meet the needs of students, which can mean making content more challenging or simplified for students based on their levels. The process of learning can be differentiated as well. Teachers may choose to teach one student at a time, or assign problems to small groups, partners or the …",
+  "sentences": [
+   {
+    "s": "According to Carol Ann Tomlinson, it is the process of \"ensuring that what a student learns, how he or she learns it, and how the student demonstrates what he or she has learned is a match for that student's readiness level, interests, and preferred mode of learning.\"",
+    "mentions": [
+     "p-carol-ann-tomlinson"
+    ]
+   },
+   {
+    "s": "Gardner's Multiple Intelligence test, or Visual, Auditory, or Kinesthetic learner)",
+    "mentions": [
+     "p-howard-gardner",
+     "theory-of-multiple-intelligences"
+    ]
+   },
+   {
+    "s": "Both of these types of pre-assessment are used to design student tasks, particularly when a student might require support, enrichment, or have different learning styles, intelligence, or interests.",
+    "mentions": [
+     "learning-styles"
+    ]
+   },
+   {
+    "s": "This information can be gathered through diagnostic (pre-assessments), formative, and summative assessments, as well as Individual Education Plans, Ontario Student Records, student interest surveys, and multiple intelligence or learning style inventories.",
+    "mentions": [
+     "learning-styles",
+     "theory-of-multiple-intelligences"
+    ]
+   },
+   {
+    "s": "Assessment for learning includes diagnostic (or pre-assessment) measures and formative assessment.",
+    "mentions": [
+     "formative-assessment"
+    ]
+   },
+   {
+    "s": "Formative assessments are used during a unit to provide understanding about what the student is learning, and continually guide instructional decisions.",
+    "mentions": [
+     "formative-assessment"
+    ]
+   },
+   {
+    "s": "Earl (2003) says this is the process in metacognition, and \"occurs when students personally monitor what they are learning and use feedback . . . to make adjustments, adaptations, and . . . changes in what they understand.\"",
+    "mentions": [
+     "metacognition"
+    ]
+   },
+   {
+    "s": "The teacher may differentiate the content by designing activities for groups of students that cover different areas of Bloom's taxonomy.",
+    "mentions": [
+     "bloom-s-taxonomy",
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "For example, students who are unfamiliar with the concepts may be required to complete tasks on the lower levels of Bloom's taxonomy: knowledge, comprehension, and application.",
+    "mentions": [
+     "bloom-s-taxonomy",
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Understanding by Design (UbD), which was developed by Grant Wiggins, is an educational strategy that may be used to inform content in a differentiated classroom.",
+    "mentions": [
+     "understanding-by-design"
+    ]
+   },
+   {
+    "s": "This model was further refined by Carol Ann Tomlinson and Jay McTighe, who maintained that UbD and differentiated instruction form an essential partnership.",
+    "mentions": [
+     "p-carol-ann-tomlinson"
+    ]
+   },
+   {
+    "s": "In contrast, differentiation is individually student-centered and focused on appropriate, fair, flexible and challenging instructional and assessment tools that meaningfully engage students in the curriculum.",
+    "mentions": [
+     "student-centered-learning"
+    ]
+   },
+   {
+    "s": "The process of learning may be differentiated for students based on their learning styles, accounting for standards of performance that are required for the age level.",
+    "mentions": [
+     "learning-styles"
+    ]
+   },
+   {
+    "s": "How teachers plan to deliver instructions is based on assessment results that show the needs, learning styles, interests, and levels of prior knowledge.",
+    "mentions": [
+     "learning-styles"
+    ]
+   },
+   {
+    "s": "Students could also be grouped based on their learning styles.",
+    "mentions": [
+     "learning-styles"
+    ]
+   },
+   {
+    "s": "Tomlinson, \"Environment will support or deter the student's quest for affirmation, contribution, power, purpose, and challenge in the classroom\".",
+    "mentions": [
+     "p-carol-ann-tomlinson"
+    ]
+   },
+   {
+    "s": "Education critics on theories of different learning styles have used this as an avenue to criticize differentiated instruction.",
+    "mentions": [
+     "learning-styles"
+    ]
+   },
+   {
+    "s": "In Educational Research, John Geake states, \"the evidence consistently shows that modifying a teaching approach to cater for differences in learning styles does not result in any improvement in learning outcomes,\" and that implementing learning styles, citing VAK specifically, does \"not reflect how our brains actually learn, nor the individual differences we observe in classrooms.\"",
+    "mentions": [
+     "learning-styles"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "direct-instruction",
+  "title": "Direct instruction",
+  "source_article": "Direct instruction",
+  "section_level": false,
+  "lane": "instructional",
+  "type": "pedagogy",
+  "desc": "Teaching by lecture or demonstration",
+  "zh_candidates": {
+   "zhwiki_title": "直接教學法",
+   "wikidata_labels": {
+    "zh": "直接教學法"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Direct instruction (DI) is the explicit teaching of a skill set using lectures or demonstrations of the material to students. A particular subset, denoted by capitalization as Direct Instruction, refers to the approach developed by Siegfried Engelmann and Wesley C. Becker that was first implemented in the 1960s. DI teaches by explicit instruction, in contrast to exploratory models such as inquiry-based learning. DI includes tutorials, participatory laboratory classes, discussions, recitation, seminars, workshops, observation, and active learning. DI relies on a systematic, scripted curriculum delivered by trained instructors. The Language for Learning curriculum, for example, uses choral responding, a type of active student response strategy. It is based on the premise that all students can learn and all teachers can teach successfully if given effective training in specific techniques. Teachers may be evaluated based on measurable student learning. In some special education programs, teachers use direct instruction in resource rooms to assist with homework completion and academic remediation.",
+  "sentences": [
+   {
+    "s": "A particular subset, denoted by capitalization as Direct Instruction, refers to the approach developed by Siegfried Engelmann and Wesley C.",
+    "mentions": [
+     "p-siegfried-engelmann"
+    ]
+   },
+   {
+    "s": "Becker that was first implemented in the 1960s.",
+    "mentions": []
+   },
+   {
+    "s": "DI teaches by explicit instruction, in contrast to exploratory models such as inquiry-based learning.",
+    "mentions": [
+     "inquiry-based-learning"
+    ]
+   },
+   {
+    "s": "DI includes tutorials, participatory laboratory classes, discussions, recitation, seminars, workshops, observation, and  active learning.",
+    "mentions": [
+     "active-learning"
+    ]
+   },
+   {
+    "s": "The Language for Learning curriculum, for example, uses choral responding, a type of active student response strategy.",
+    "mentions": []
+   },
+   {
+    "s": "It is based on the premise that all students can learn and all teachers can teach successfully if given effective training in specific techniques.",
+    "mentions": []
+   },
+   {
+    "s": "Teachers may be evaluated based on measurable student learning.",
+    "mentions": []
+   },
+   {
+    "s": "Siegfried Engelmann and Wesley C.",
+    "mentions": [
+     "p-siegfried-engelmann"
+    ]
+   },
+   {
+    "s": "Becker developed the teaching method in the 1960s.",
+    "mentions": []
+   },
+   {
+    "s": "Researchers first implemented Direct Instruction formally in a preschool program for children from impoverished backgrounds at the University of Illinois in the mid-1960s.",
+    "mentions": []
+   },
+   {
+    "s": "The team implementing DI consisted of Siegfried Engelmann, Carl Bereiter, and Jean Osborn.",
+    "mentions": [
+     "p-carl-bereiter",
+     "p-siegfried-engelmann"
+    ]
+   },
+   {
+    "s": "The team applied the same principles to create a formal instructional program covering language, reading, and math, which they called DISTAR, for Direct Instruction System for Teaching Arithmetic and Reading.",
+    "mentions": []
+   },
+   {
+    "s": "The study was a large, government-funded project implemented over multiple years.",
+    "mentions": []
+   },
+   {
+    "s": "DI was implemented at 19 sites with varied demographic and geographic characteristics.",
+    "mentions": []
+   },
+   {
+    "s": "Jonathan Kozol criticised the program in his book The Shame of the Nation as excessively dogmatic, utilitarian, and authoritarian.",
+    "mentions": []
+   },
+   {
+    "s": "Students are grouped based on their skill levels, which are determined by assessments administered before commencing the Direct Instruction program.",
+    "mentions": []
+   },
+   {
+    "s": "Some teachers oppose Direct Instruction, arguing that its strict, scripted procedures limit both student and teacher creativity in the classroom.",
+    "mentions": []
+   },
+   {
+    "s": "In Australia, where DI has been used in schools in several remote Indigenous Australian communities in Queensland, it has been criticized for its high cost relative to modest improvements in literacy and numeracy levels, and for its US-centric content, which critics say is unsuited to Indigenous Australian cultures.",
+    "mentions": []
+   }
+  ]
+ },
+ {
+  "id": "elaboration-theory",
+  "title": "Elaboration theory",
+  "source_article": "Charles Reigeluth",
+  "section_level": true,
+  "lane": "instructional",
+  "type": "theory",
+  "desc": null,
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "Charles M. Reigeluth is an American educational theorist. Reigeluth is an educational theorist who focuses on instructional design theories. He has a B.A. in economics from Harvard University, and a Ph.D in instructional psychology from Brigham Young University. He is a professor at the Instructional Systems Technology Department at Indiana University, and is a former chairman of the department. Reigeluth is the creator of an instructional design system called Elaboration Theory, in which information to be learned is arranged so that simpler concepts build up to narrower and more detailed elaborations, thereby placing the content in a meaningful context. In 1999, Reigeluth edited \"Instructional-Design Theories and Models, Volume II: A New Paradigm of Instructional Design (Mahwah, New Jersey: Lawrence Erlbaum Associates). Reigeluth asserted that the primary goal of instructional design is enhancing human education (1999, p. ix). In 2001 he received a distinguished service award from the Association for Educational Communications and Technology. Textbooks he has written include: Instructional Design Theories and Models, Volumes I, II and III Instructional Theories in Action; Instructional Design Strategies and Tactics, and Systemic Change in Education Comprehensive Systems Design: A New Educational Technology",
+  "sentences": [
+   {
+    "s": "Reigeluth is the creator of an instructional design system called Elaboration Theory, in which information to be learned is arranged so that simpler concepts build up to narrower and more detailed elaborations, thereby placing the content in a meaningful context.",
+    "mentions": [
+     "instructional-design",
+     "p-charles-reigeluth"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "first-principles-of-instruction",
+  "title": "First Principles of Instruction",
+  "source_article": "First Principles of Instruction",
+  "section_level": false,
+  "lane": "instructional",
+  "type": "theory",
+  "desc": "Instructional theory created by M. David Merrill",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "First Principles of Instruction, created by M. David Merrill, Professor Emeritus at Utah State University, is an instructional theory based on a broad review of many instructional models and theories. First Principles of Instruction are created with the goal of establishing a set of principles upon which all instructional theories and models are in general agreement, and several authors acknowledge the fundamental nature of these principles. These principles can be used to assist teachers, trainers and instructional designers in developing research-based instructional materials in a manner that is likely to produce positive student learning gains.",
+  "sentences": [
+   {
+    "s": "David Merrill, Professor Emeritus at Utah State University, is an instructional theory based on a broad review of many instructional models and theories.",
+    "mentions": [
+     "instructional-theory",
+     "p-m-david-merrill"
+    ]
+   },
+   {
+    "s": "First Principles of Instruction are created with the goal of establishing a set of principles upon which all instructional theories and models are in general agreement, and several authors acknowledge the fundamental nature of these principles.",
+    "mentions": [
+     "instructional-theory"
+    ]
+   },
+   {
+    "s": "First Principles of Instruction are described as a set of interrelated principles which, when properly applied in an instructional product or setting, will increase student learning.",
+    "mentions": []
+   },
+   {
+    "s": "These principles include the following:",
+    "mentions": []
+   },
+   {
+    "s": "This activation can also include a foundational learning experience upon which new learning can be based.",
+    "mentions": []
+   },
+   {
+    "s": "Demonstration – Students learn more when new knowledge is demonstrated to them in the context of real-world tasks or problems.",
+    "mentions": [
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "Demonstration is enhanced when it adheres to research-based principles of e-learning.",
+    "mentions": [
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "Application – Students learn more when they perform real-world tasks or solve real-world problems and receive feedback and appropriate guidance during that application.",
+    "mentions": []
+   },
+   {
+    "s": "These principles can be used in a Task or Problem-Centered cycle of instruction beginning with Activation and continuing through Demonstration, Application, and Integration.",
+    "mentions": [
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "First Principles of Instruction is similar to other task-centered instructional theories (e.g.",
+    "mentions": [
+     "instructional-theory"
+    ]
+   },
+   {
+    "s": "Van Merriënboer's Four Component Instructional Design Model) in that it uses a real-world problem or task as a vehicle for instruction.",
+    "mentions": [
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "Students view demonstrations of real-world problem solving examples, are given opportunities to solve real-world problems and are given feedback on their application.",
+    "mentions": []
+   },
+   {
+    "s": "First Principles is different than problem-based-learning, however, in that it provides more guidance and demonstration to students which is reduced as students gain expertise.",
+    "mentions": [
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "There is a growing body of research support for Merrill's First Principles of Instruction.",
+    "mentions": [
+     "p-m-david-merrill"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "formative-assessment",
+  "title": "Formative assessment",
+  "source_article": "Formative assessment",
+  "section_level": false,
+  "lane": "instructional",
+  "type": "concept",
+  "desc": "Method in education",
+  "zh_candidates": {
+   "zhwiki_title": "評估中學習",
+   "wikidata_labels": {
+    "zh-hant": "形成性評量",
+    "zh-hans": "形成性评量",
+    "zh": "形成性评量"
+   },
+   "wikidata_aliases": [
+    "形成性评估"
+   ]
+  },
+  "lead": "Formative assessment, formative evaluation, formative feedback, or assessment for learning, including diagnostic testing, is a range of formal and informal assessment procedures conducted by teachers during the learning process in order to modify teaching and learning activities to improve student attainment. The goal of a formative assessment is to monitor student learning to provide ongoing feedback that can help students identify their strengths and weaknesses and target areas that need work. It also helps faculty recognize where students are struggling and address problems immediately. It typically involves qualitative feedback (rather than scores) for both student and teacher that focuses on the details of content and performance. It is commonly contrasted with summative assessment, which seeks to monitor educational outcomes, often for purposes of external accountability.",
+  "sentences": [
+   {
+    "s": "It is commonly contrasted with summative assessment, which seeks to monitor educational outcomes, often for purposes of external accountability.",
+    "mentions": []
+   },
+   {
+    "s": "Examples of formative assessments include asking students to draw a concept map in class to represent their understanding of a topic, submit one or two sentences identifying the main point of a lecture, or turn in a research proposal for early feedback.",
+    "mentions": []
+   },
+   {
+    "s": "Michael Scriven coined the terms formative and summative evaluation in 1967, and emphasized their differences both in terms of the goals of the information they seek and how the information is used.",
+    "mentions": []
+   },
+   {
+    "s": "Benjamin Bloom took up the term in 1968 in the book Learning for Mastery to consider formative assessment as a tool for improving the teaching-learning process for students.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "For both Scriven and Bloom, an assessment, whatever its other uses, is only formative if it is used to alter subsequent educational decisions.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "The type of assessment that people may be more familiar with is summative assessment.",
+    "mentions": []
+   },
+   {
+    "s": "Recognition of the profound influence assessment has on the motivation and self-esteem of pupils, both of which are critical influences on learning.",
+    "mentions": []
+   },
+   {
+    "s": "to move focus away from achieving grades and onto learning processes, in order to increase self efficacy and reduce the negative impact of extrinsic motivation;",
+    "mentions": [
+     "self-efficacy"
+    ]
+   },
+   {
+    "s": "to improve students' metacognitive awareness of how they learn.",
+    "mentions": [
+     "metacognition"
+    ]
+   },
+   {
+    "s": "is essentially positive in intent, in that it is directed towards promoting learning; it is therefore part of teaching;",
+    "mentions": []
+   },
+   {
+    "s": "Recall the finding from Black and Wiliam's (1998) synthesis of more than 250 studies that formative assessments, as opposed to summative ones, produce the more powerful effect on student learning.",
+    "mentions": []
+   },
+   {
+    "s": "In past decades, teachers would design a unit of study that would typically include objectives, teaching strategies, and resources.",
+    "mentions": []
+   },
+   {
+    "s": "Their work developed into several important research projects on Assessment for Learning by the King's College team including Kings-Medway-Oxfordshire Formative Assessment Project (KMOFAP), Assessment is For learning (Scotland), Jersey-Actioning-Formative assessment (Channel Islands), and smaller projects in England, Wales, Peru, and the USA.",
+    "mentions": []
+   },
+   {
+    "s": "Feedback is often given in the form of some numerical or letter grade and that perpetuates students being compared to their peers.",
+    "mentions": []
+   },
+   {
+    "s": "Others developed strategies computer-supported collaborative learning environments.",
+    "mentions": [
+     "collaborative-learning",
+     "computer-supported-collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "By focusing on student-centered activities, a student is able to relate the material to his life and experiences.",
+    "mentions": [
+     "student-centered-learning"
+    ]
+   },
+   {
+    "s": "The Working Group on 14–19 Reform led by Sir Mike Tomlinson, recommended that assessment of learners be refocused to be more teacher-led and less reliant on external assessment, putting learners at the heart of the assessment process.",
+    "mentions": [
+     "p-carol-ann-tomlinson"
+    ]
+   },
+   {
+    "s": "Tomlinson and McTighe wrote, \"Although not a new idea, we have found that the deliberate use of backwards design for planning courses, units, and individual lessons results in more clearly defined goals, more appropriate assessments, and more purposeful teaching.",
+    "mentions": [
+     "p-carol-ann-tomlinson"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "icap-framework",
+  "title": "ICAP framework",
+  "source_article": "Michelene Chi",
+  "section_level": true,
+  "lane": "instructional",
+  "type": "theory",
+  "desc": null,
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "Chi's research focuses on active learning and student engagement in STEM subjects. Her research team has explored numerous factors associated with student learning, including benefits of self-explanations, human tutoring, and watching videos of student-teacher dialogues. Chi and her colleagues have proposed that children have difficulties learning scientific concepts due to a lack of reference to these concepts within their daily lives. Scientific material is hard to grasp because the material learned in the classroom does not normally relate to the daily events, phenomena, and environments children use to understand causality. Chi developed a theoretical framework for active learning called ICAP which defines and categorizes student engagement behaviors towards educational material into four modes: Interactive, generative / Constructive, manipulative / Active, attentive / Passive. According to this framework, as students' engagement with learning materials moves from passive to active to constructive to interactive, their learning will also increase. Chi's paper Why students learn more from dialogue- than monologue-videos: Analyses of peer interactions (written with co-authors Seokmin Kang and David Yaghmourian) was awarded Best Paper published in Journal of the Learning Sciences Award by International Society of the Learning Sciences in 2017. This paper used the ICAP framework as means of understanding why students learn more from watching tutorial dialogue-videos than lecture-style monologue-videos. Chi has co-edited several books including The Nature of Expertise (with Robert Glaser and Marshall Farr), Trends in Memory …",
+  "sentences": [
+   {
+    "s": "Chi developed a theoretical framework for active learning called ICAP which defines and categorizes student engagement behaviors towards educational material into four modes: Interactive, generative / Constructive, manipulative / Active, attentive / Passive.",
+    "mentions": [
+     "active-learning"
+    ]
+   },
+   {
+    "s": "This paper used the ICAP framework as means of understanding why students learn more from watching tutorial dialogue-videos than lecture-style monologue-videos.",
+    "mentions": []
+   },
+   {
+    "s": "The ICAP framework: Linking cognitive engagement to active learning outcomes.",
+    "mentions": [
+     "active-learning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "instructional-design",
+  "title": "Instructional design",
+  "source_article": "Instructional design",
+  "section_level": false,
+  "lane": "instructional",
+  "type": "pedagogy",
+  "desc": "Process for design and development of learning resources",
+  "zh_candidates": {
+   "zhwiki_title": "教学设计",
+   "wikidata_labels": {
+    "zh": "教学设计"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Instructional design (ID), also known as instructional systems design and originally known as instructional systems development (ISD), is the practice of systematically designing, developing and delivering instructional materials and experiences, both digital and physical, in a consistent and reliable fashion toward an efficient, effective, appealing, engaging and inspiring acquisition of knowledge. The process consists broadly of determining the state and needs of the learner, defining the end goal of instruction, and creating some \"intervention\" to assist in the transition. The outcome of this instruction may be directly observable and scientifically measured or completely hidden and assumed. Learning theories also play an important role in the design of instructional materials. Theories such as behaviorism, constructivism, social learning, and cognitivism help shape and define the outcome of instructional materials. There are numerous instructional design models, but many are based on the ADDIE model with its five phases: analysis, design, development, implementation, and evaluation.",
+  "sentences": [
+   {
+    "s": "Theories such as behaviorism, constructivism, social learning, and cognitivism help shape and define the outcome of instructional materials.",
+    "mentions": [
+     "behaviorism",
+     "cognitivism-psychology",
+     "constructivism-philosophy-of-education",
+     "observational-learning",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "There are numerous instructional design models, but many are based on the ADDIE model with its five phases: analysis, design, development, implementation, and evaluation.",
+    "mentions": [
+     "addie-model"
+    ]
+   },
+   {
+    "s": "As a field, instructional design is historically and traditionally rooted in cognitive and behavioral psychology, though recently constructivism has influenced thinking in the field.",
+    "mentions": [
+     "behaviorism",
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Skinner suggested that effective instructional materials, called programmed instructional materials, should include small steps, frequent questions, and immediate feedback; and should allow self-pacing.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Bloom's taxonomy still influences the design of instruction.",
+    "mentions": [
+     "bloom-s-taxonomy",
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "In 1965, Robert Gagné described three domains of learning outcomes (cognitive, affective, psychomotor), five types of learning (verbal information, intellectual skills, cognitive strategy, attitude, motor skills), and nine events of instruction in the conditions of learning, which remain foundations of instructional design practices.",
+    "mentions": [
+     "conditions-of-learning",
+     "p-robert-m-gagne"
+    ]
+   },
+   {
+    "s": "David Merrill for instance developed Component Display Theory (CDT), which concentrates on the means of presenting instructional materials (presentation techniques).",
+    "mentions": [
+     "component-display-theory",
+     "p-m-david-merrill"
+    ]
+   },
+   {
+    "s": "The rise of the Internet introduced new tools for online learning, which were seen as effective for supporting learning.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "It reflected the idea that designers and instructors should choose an appropriate blend of behaviorist and constructivist strategies for their online courses.",
+    "mentions": [
+     "behaviorism",
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "The ADDIE model was initially developed by Florida State University to explain \"the processes involved in the formulation of an instructional systems development (ISD) program for military interservice training that will adequately train individuals to do a particular job, and which can also be applied to any interservice curriculum development activity.",
+    "mentions": [
+     "addie-model"
+    ]
+   },
+   {
+    "s": "Bloom's taxonomy is a framework developed by Benjamin Bloom and colleagues in 1956, with the levels revised in 2001.",
+    "mentions": [
+     "bloom-s-taxonomy",
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Although Keller's ARCS model currently dominates instructional design with respect to learner motivation, in 2006 Hardré and Miller proposed a need for a new design model that includes current research in human motivation, a comprehensive treatment of motivation, integrates various fields of psychology and provides designers the flexibility to be applied to a myriad of situations.",
+    "mentions": [
+     "p-fred-s-keller",
+     "p-george-armitage-miller"
+    ]
+   },
+   {
+    "s": "Bruner, Jerome – Constructivism - 1950s-1990s",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "p-jerome-bruner",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Gagné, Robert M. – The Conditions of Learning has had a great influence on the discipline.",
+    "mentions": [
+     "conditions-of-learning",
+     "p-robert-m-gagne"
+    ]
+   },
+   {
+    "s": "Mayer, Richard E. - Multimedia Learning - 2000s",
+    "mentions": [
+     "e-learning-theory",
+     "educational-technology",
+     "p-richard-e-mayer"
+    ]
+   },
+   {
+    "s": "David – Component Display Theory / Knowledge Objects / First Principles of Instruction",
+    "mentions": [
+     "component-display-theory",
+     "first-principles-of-instruction"
+    ]
+   },
+   {
+    "s": "Papert, Seymour – Constructionism, LOGO – 1970s-1980s",
+    "mentions": [
+     "constructionism-learning-theory",
+     "p-seymour-papert"
+    ]
+   },
+   {
+    "s": "Skinner, B.F. – Radical Behaviorism, Programed Instruction - 1950s-1970s",
+    "mentions": [
+     "behaviorism",
+     "p-b-f-skinner",
+     "radical-behaviorism"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "instructional-theory",
+  "title": "Instructional theory",
+  "source_article": "Instructional theory",
+  "section_level": false,
+  "lane": "instructional",
+  "type": "paradigm",
+  "desc": "Theory that offers explicit guidance on how to better help people learn and develop",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "An instructional theory is \"a theory that offers explicit guidance on how to better help people learn and develop.\" It provides insights about what is likely to happen and why with respect to different kinds of teaching and learning activities while helping indicate approaches for their evaluation. Instructional designers focus on how to best structure material and instructional behavior to facilitate learning.",
+  "sentences": [
+   {
+    "s": "Originating in the United States in the late 1970s, instructional theory is influenced by three basic theories in educational thought: behaviorism, the theory that helps us understand how people conform to predetermined standards; cognitivism, the theory that learning occurs through mental associations; and constructivism, the theory explores the value of human activity as a critical function of gaining knowledge.",
+    "mentions": [
+     "behaviorism",
+     "cognitivism-psychology",
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Instructional theory is heavily influenced by the 1956 work of Benjamin Bloom, a University of Chicago professor, and the results of his  Taxonomy of Education Objectives—one of the first modern codifications of the learning process.",
+    "mentions": [
+     "bloom-s-taxonomy",
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Gagne, who in 1965 published Conditions of Learning for the Florida State University's Department of Educational Research.",
+    "mentions": [
+     "conditions-of-learning"
+    ]
+   },
+   {
+    "s": "Learning theories often inform instructional theory, and three general theoretical stances take part in this influence: behaviorism (learning as response acquisition), cognitivism (learning as knowledge acquisition), and constructivism (learning as knowledge construction).",
+    "mentions": [
+     "behaviorism",
+     "cognitivism-psychology",
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Instructional theories are adapted based on the educational content and more importantly the learning style of the students.",
+    "mentions": [
+     "learning-styles"
+    ]
+   },
+   {
+    "s": "David Merrill's First Principles of Instruction discusses universal methods of instruction, situational methods and core ideas of the post-industrial paradigm of instruction.",
+    "mentions": [
+     "first-principles-of-instruction",
+     "p-m-david-merrill"
+    ]
+   },
+   {
+    "s": "Demonstration Principle - instruction should guide learners through a skill and engage peer discussion/demonstration.",
+    "mentions": [
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "Application Principle - instruction should provide intrinsic or corrective feedback and engage peer-collaboration.",
+    "mentions": []
+   },
+   {
+    "s": "based on different approaches to instruction",
+    "mentions": []
+   },
+   {
+    "s": "Learner centered vs. teacher centered instruction – with respect to the focus, instruction can be based on the capability and style of the learner or the teacher.",
+    "mentions": []
+   },
+   {
+    "s": "Learning by doing vs. teacher presenting – Students often learn more by doing rather than simply listening to instructions given by the teacher.",
+    "mentions": [
+     "learning-by-doing"
+    ]
+   },
+   {
+    "s": "Attainment based vs. time based progress – The instruction can either be based on the focus on the mastery of the concept or the time spent on learning the concept.",
+    "mentions": []
+   },
+   {
+    "s": "Paulo Freire's work appears to critique instructional approaches that adhere to the knowledge acquisition stance, and his work Pedagogy of the Oppressed has had a broad influence over a generation of American educators with his critique of various \"banking\" models of education and analysis of the teacher-student relationship.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Freire explains, \"Narration (with the teacher as narrator) leads the students to memorize mechanically the narrated content.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Freire explains that this system that diminishes creativity and knowledge suffers.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Knowledge, according to Freire, comes about only through the learner by inquiry and pursuing the subjects in the world and through interpersonal interaction.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Freire further states, \"In the banking concept of education, knowledge is a gift bestowed by those who consider themselves knowledgeable upon those whom they consider to know nothing.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Freire then offered an alternative stance and wrote, \"The raison d'etre of libertarian education, on the other hand, lies in its drive towards reconciliation.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "keller-plan",
+  "title": "Keller Plan",
+  "source_article": "Keller Plan",
+  "section_level": false,
+  "lane": "instructional",
+  "type": "pedagogy",
+  "desc": "Method of instruction based on behavioral theories of Skinner",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "The Keller Plan, also called the Personalized System of Instruction (PSI), was developed by Fred S. Keller with J. Gilmour Sherman, Carolina Bori, and Rodolpho Azzi in the middle 1960s as an innovative method of instruction for the then-new University of Brasília. PSI was conceived of as an application of Skinner's theories of learning, grounded in operant conditioning strategies of behaviorism.",
+  "sentences": [
+   {
+    "s": "The Keller Plan, also called the Personalized System of Instruction (PSI), was developed by Fred S.",
+    "mentions": [
+     "p-fred-s-keller"
+    ]
+   },
+   {
+    "s": "PSI was conceived of as an application of Skinner's theories of learning, grounded in operant conditioning strategies of behaviorism.",
+    "mentions": [
+     "behaviorism",
+     "operant-conditioning",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Keller argued that effective instruction should incorporate five principles, the essential elements of the Keller Plan:",
+    "mentions": [
+     "p-fred-s-keller"
+    ]
+   },
+   {
+    "s": "Given the forms of media available at the time when the Keller Plan was developed (e.g., lectures, movies, audio records, television, radio, paper-based text, etc.), paper-based texts gave students the greatest freedom; books and texts are portable, can be read at one's own pace, can be started and stopped at any time, can be easily reviewed, and can be marked by the reader.",
+    "mentions": [
+     "p-fred-s-keller"
+    ]
+   },
+   {
+    "s": "As an application of behaviorism, the Keller Plan was meant to maximize the number of operant behaviors that could be reinforced; this could best be done with written materials rather than have the learner be a passive observer of other media.",
+    "mentions": [
+     "behaviorism",
+     "operant-conditioning",
+     "p-fred-s-keller"
+    ]
+   },
+   {
+    "s": "Presumably, unintended consequences might arise if incorporated into a contemporary implementation of PSI, due to many additional operant behaviors that cannot be controlled by the student or teacher.",
+    "mentions": [
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "Typically, a unit in PSI would have more than one equivalent form of assessment—for example, three quizzes of equal difficulty or three primary sources or data sets to be analyzed.",
+    "mentions": []
+   },
+   {
+    "s": "If the student does not reach the threshold, they are redirected to unit materials (or supplements if provided) and then take an equivalent form of the unit assessment.",
+    "mentions": []
+   },
+   {
+    "s": "From the point of view of behaviorism, demonstrating mastery and being allowed to continue to a subsequent unit was presumed to be reinforcing",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "Proctors—Human proctors are an important part of the Keller Plan.",
+    "mentions": [
+     "p-fred-s-keller"
+    ]
+   },
+   {
+    "s": "Behaviorists were always concerned about bringing conditioned behaviors under the control of \"natural\" reinforcers; interactions with the proctors were presumed to provide natural social reinforcers that encouraged learning behaviors and perseverance in the course.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "The Keller Plan has mainly been used in higher education, particularly as a more personalized form of instruction in large classes, but there is nothing inherent in Keller's formulation to restrict its application to particular grade levels, content, or types of courses; for instance the papers  and  report on usage in elementary school and junior high school, respectively.",
+    "mentions": [
+     "p-fred-s-keller"
+    ]
+   },
+   {
+    "s": "Other explanations include conflicts within the PSI movement and the challenge that PSI demands more teaching effort.",
+    "mentions": []
+   },
+   {
+    "s": "However, it has been speculated that PSI might see a revival with modern educational technology, as information technology could gradually alleviate teacher burdens related to frequent testing and feedback, as well as mitigate the increased administrative complexity that courses with student self-pacing have over those with instructor-set pace.",
+    "mentions": [
+     "educational-technology"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mastery-learning",
+  "title": "Mastery learning",
+  "source_article": "Mastery learning",
+  "section_level": false,
+  "lane": "instructional",
+  "type": "pedagogy",
+  "desc": "Instructional strategy and educational philosophy",
+  "zh_candidates": {
+   "zhwiki_title": "掌握学习",
+   "wikidata_labels": {
+    "zh-hans": "掌握学习",
+    "zh-hant": "掌握學習",
+    "zh-hk": "掌握學習",
+    "zh": "掌握学习"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Mastery learning is an instructional strategy and educational philosophy that emphasizes the importance of students achieving a high level of competence (e.g., 90% accuracy) in prerequisite knowledge before moving on to new material. This approach involves providing students with individualized support and repeated opportunities to demonstrate mastery through assessments. If a student does not initially achieve mastery, they receive additional instruction and support until they do. Mastery learning is based on the idea that all students can learn effectively with appropriate instruction and sufficient time, and it contrasts with traditional teaching methods that often focus on covering a set amount of material within a fixed timeframe, regardless of individual student needs.",
+  "sentences": [
+   {
+    "s": "Mastery learning (or, as it was initially called, \"learning for mastery\"; also known as \"mastery-based learning\") is an instructional strategy and educational philosophy, first formally proposed by Benjamin Bloom in 1968.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "In a self-paced online learning environment, students study the material and take assessments.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "This learner-centered approach also aligns with andragogy principles as well, recognizing that adult learners benefit from tailored instruction and assessments that are inclusive and supportive, fostering a fair and non-oppressive learning experience.",
+    "mentions": [
+     "andragogy"
+    ]
+   },
+   {
+    "s": "Bloom pointed out that, if students are normally distributed with respect to aptitude for a subject and if they are provided uniform instruction (in terms of quality and learning time), then achievement level at completion of the subject is also expected to be normally distributed.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Bloom was critical of this usage, condemning it because it creates expectation by the teachers that some students will naturally be successful while others will not.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Bloom proposed Mastery Learning as a way to address this.",
+    "mentions": [
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Bloom's 2 Sigma Problem is an educational phenomenon observed where the average student tutored one-to-one (using mastery learning techniques) performed two standard deviations better than students who learn via conventional instructional methods.",
+    "mentions": [
+     "bloom-s-2-sigma-problem",
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "At the core of programmed instruction was Skinner's belief that even the most complex behaviors could be taught by breaking them into smaller, manageable components, each learned sequentially with guided reinforcement.",
+    "mentions": [
+     "p-b-f-skinner",
+     "programmed-learning"
+    ]
+   },
+   {
+    "s": "Keller's strategies were based on the ideas of reinforcement as seen in operant conditioning theories.",
+    "mentions": [
+     "operant-conditioning",
+     "p-fred-s-keller"
+    ]
+   },
+   {
+    "s": "Keller formally introduced his teaching method, Personalized System of Instruction (PSI) - sometimes referred to as Keller Plan), in his 1967 paper, \"Engineering personalized instruction in the classroom\".",
+    "mentions": [
+     "keller-plan",
+     "p-fred-s-keller"
+    ]
+   },
+   {
+    "s": "From the late 1960s to the early 1980s, there was a surge of research on both Keller's and Bloom's instruction methods.",
+    "mentions": [
+     "p-benjamin-bloom",
+     "p-fred-s-keller"
+    ]
+   },
+   {
+    "s": "Mastery learning strategies are best represented by Bloom's Learning For Mastery (LFM) and Keller's Personalized System of Instruction (PSI).",
+    "mentions": [
+     "keller-plan",
+     "p-benjamin-bloom",
+     "p-fred-s-keller"
+    ]
+   },
+   {
+    "s": "Bloom's approach was focused in the schoolroom, whereas Keller developed his system for higher education.",
+    "mentions": [
+     "p-benjamin-bloom",
+     "p-fred-s-keller"
+    ]
+   },
+   {
+    "s": "Bloom insists that the diagnostic process has to be followed by a prescription and the result of formative assessment is better to express in not-grade format since the use of grades on repeated progress evaluations prepare students for accepting a level of learning less than mastery.",
+    "mentions": [
+     "formative-assessment",
+     "p-benjamin-bloom"
+    ]
+   },
+   {
+    "s": "Personalized System of Instruction, also known as the Keller Plan, was developed in the mid 1960s by Fred Keller and colleagues.",
+    "mentions": [
+     "keller-plan",
+     "p-fred-s-keller"
+    ]
+   },
+   {
+    "s": "Keller gives the following description to a group of psychology students enrolled in his course developed using mastery learning theory: \"This is a course through which you may move, from start to finish, at your own pace.",
+    "mentions": [
+     "p-fred-s-keller"
+    ]
+   },
+   {
+    "s": "This contradicts many of today's modern learning approaches which focus less on direct assessment of knowledge, and more on creating meaningful applications and interpretations of the obtained knowledge (see Constructivism (philosophy of education))",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "However, the central tenets of mastery learning are still found in today's teaching strategies such as differentiated instruction and understanding by design.",
+    "mentions": [
+     "differentiated-instruction",
+     "understanding-by-design"
+    ]
+   }
+  ]
+ }
+]

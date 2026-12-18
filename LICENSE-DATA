@@ -1,0 +1,21 @@
+The data in data/ and site/data/ are licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+They are derived from these sources:
+
+- English Wikipedia (https://en.wikipedia.org), text licensed under CC BY-SA 4.0
+  by Wikipedia contributors. This covers article titles, the sentences in
+  data/dossiers/ and the opening words of the sentences quoted as evidence.
+  Each piece of evidence links to its article.
+- Wikidata (https://www.wikidata.org), released under CC0 1.0.
+- Bibliographic metadata of the cited papers from Crossref and OpenAlex.
+  The papers' abstracts are not included. Evidence quoted from an abstract is
+  limited to the opening words of the supporting sentence, with the paper's DOI.
+
+The definitions and link notes were written by a large language model from these
+sources. Experts have not reviewed them yet.
+
+When you reuse the data, credit "Learning Theory Map", link to this repository and
+to the license, say whether you changed anything, and share your version under
+CC BY-SA 4.0.

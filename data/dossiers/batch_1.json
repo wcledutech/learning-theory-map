@@ -1,0 +1,2714 @@
+[
+ {
+  "id": "behaviorism",
+  "title": "Behaviorism",
+  "source_article": "Behaviorism",
+  "section_level": false,
+  "lane": "behaviorism",
+  "type": "paradigm",
+  "desc": "Systematic approach to understanding the behavior of humans and other animals",
+  "zh_candidates": {
+   "zhwiki_title": "行为主义 (心理学)",
+   "wikidata_labels": {
+    "zh-hans": "行为主义",
+    "zh-hant": "行為主義",
+    "zh-hk": "行為主義",
+    "zh-cn": "行为主义",
+    "zh-tw": "行為主義",
+    "zh": "行为主义"
+   },
+   "wikidata_aliases": [
+    "行为主义心理学",
+    "行为主义心理学派",
+    "行为心理学",
+    "行為主義",
+    "行為學派"
+   ]
+  },
+  "lead": "Behaviorism is a systematic approach to understanding the behavior of humans and other animals. It assumes that behavior is either a reflex elicited by the pairing of certain antecedent stimuli in the environment, or a consequence of that individual's history, including especially reinforcement and punishment contingencies, together with the individual's current motivational state and controlling stimuli. Although behaviorists generally accept the important role of heredity in determining behavior, deriving from Skinner's two levels of selection (phylogeny and ontogeny), they focus primarily on environmental events. The cognitive revolution of the late 20th century largely replaced behaviorism as an explanatory theory with cognitive psychology, which, unlike behaviorism, views internal mental states as explanations for observable behavior. Behaviorism emerged in the early 1900s as a reaction to depth psychology and other traditional forms of psychology, which often had difficulty making predictions that could be tested experimentally. It was derived from earlier research in the late nineteenth century, such as when Edward Thorndike pioneered the law of effect, a procedure that involved the use of consequences to strengthen or weaken behavior. With a 1924 publication, John B. Watson devised methodological behaviorism, which rejected introspective methods and sought to understand behavior by only measuring observable behaviors and events. It was not until 1945 that B. F. Skinner proposed that covert behavior—including cognition and emotions—are subject to the same controlling variables as observable behavior, which became …",
+  "sentences": [
+   {
+    "s": "It was derived from earlier research in the late nineteenth century, such as when Edward Thorndike pioneered the law of effect, a procedure that involved the use of consequences to strengthen or weaken behavior.",
+    "mentions": [
+     "law-of-effect",
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "Watson devised methodological behaviorism, which rejected introspective methods and sought to understand behavior by only measuring observable behaviors and events.",
+    "mentions": [
+     "p-john-b-watson"
+    ]
+   },
+   {
+    "s": "Skinner proposed that covert behavior—including cognition and emotions—are subject to the same controlling variables as observable behavior, which became the basis for his philosophy called radical behaviorism.",
+    "mentions": [
+     "p-b-f-skinner",
+     "radical-behaviorism"
+    ]
+   },
+   {
+    "s": "While Watson and Ivan Pavlov investigated how (conditioned) neutral stimuli elicit reflexes in respondent conditioning, Skinner assessed the reinforcement histories of the discriminative (antecedent) stimuli that emit behavior; the process became known as operant conditioning.",
+    "mentions": [
+     "classical-conditioning",
+     "operant-conditioning",
+     "p-b-f-skinner",
+     "p-ivan-pavlov",
+     "p-john-b-watson"
+    ]
+   },
+   {
+    "s": "The application of radical behaviorism—known as applied behavior analysis—is used in a variety of contexts, including applied animal behavior and organizational behavior management, to the treatment of developmental differences, such as autism or issues such as substance abuse.",
+    "mentions": [
+     "radical-behaviorism"
+    ]
+   },
+   {
+    "s": "Staats, unlike the previous behaviorisms of Skinner, Hull, and Tolman, was based upon a program of human research involving various types of human behavior.",
+    "mentions": [
+     "p-b-f-skinner",
+     "p-clark-l-hull",
+     "p-edward-c-tolman"
+    ]
+   },
+   {
+    "s": "Radical behaviorism: Skinner's philosophy is an extension of Watson's form of behaviorism by theorizing that processes within the organism—particularly, private events, such as thoughts and feelings—are also part of the science of behavior, and suggests that environmental variables control these internal events just as they control observable behaviors.",
+    "mentions": [
+     "p-b-f-skinner",
+     "p-john-b-watson",
+     "radical-behaviorism"
+    ]
+   },
+   {
+    "s": "Skinner described behavior as the name for the part of the functioning of the organism that consists of its interacting or having commerce with its surrounding environment.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Theoretical behaviorism is a logical extension of Skinner's class-based (generic) definition of the operant.",
+    "mentions": [
+     "operant-conditioning",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Skinner proposed radical behaviorism as the conceptual underpinning of the experimental analysis of behavior.",
+    "mentions": [
+     "p-b-f-skinner",
+     "radical-behaviorism"
+    ]
+   },
+   {
+    "s": "Watson mainly emphasized his position of methodological behaviorism throughout his career, Watson and Rosalie Rayner conducted the infamous Little Albert experiment (1920), a study in which Ivan Pavlov's theory to respondent conditioning was first applied to eliciting a fearful reflex of crying in a human infant, and this became the launching point for understanding covert behavior (or private events) in radical behaviorism; however, Skinner felt that aversive stimuli should only …",
+    "mentions": [
+     "classical-conditioning",
+     "p-b-f-skinner",
+     "p-ivan-pavlov",
+     "p-john-b-watson",
+     "radical-behaviorism"
+    ]
+   },
+   {
+    "s": "These historical consequential contingencies subsequently lead to (antecedent) stimulus control, but in contrast to respondent conditioning where antecedent stimuli elicit reflexive behavior, operant behavior is only emitted and therefore does not force its occurrence.",
+    "mentions": [
+     "classical-conditioning",
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "Therefore, salivation was elicited as a conditioned response (the response was the same as the unconditioned response), paired with meat—the conditioned stimulus) Although Pavlov proposed some tentative physiological processes that might be involved in classical conditioning, these have not been confirmed.",
+    "mentions": [
+     "classical-conditioning",
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "Daniel Dennett likewise acknowledges himself to be a type of behaviorist, though he offers extensive criticism of radical behaviorism and refutes Skinner's rejection of the value of intentional idioms and the possibility of free will.",
+    "mentions": [
+     "p-b-f-skinner",
+     "radical-behaviorism"
+    ]
+   },
+   {
+    "s": "Nevertheless, Skinner's operant conditioning was heavily influenced by the Law of Effect's principle of reinforcement.",
+    "mentions": [
+     "law-of-effect",
+     "operant-conditioning",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Skinner's radical behaviorism, it is a respondent conditioning technique based on Ivan Pavlov's concept of a \"memory trace\" in which the observer recalls the conditioned stimulus (CS), with the memory or recall being the unconditioned response (UR).",
+    "mentions": [
+     "classical-conditioning",
+     "p-b-f-skinner",
+     "p-ivan-pavlov",
+     "radical-behaviorism"
+    ]
+   },
+   {
+    "s": "Ivan Pavlov's classical conditioning, as well as counterconditioning, are the basis for much of clinical behavior therapy, but also includes other techniques, including operant conditioning (or contingency management) and modeling (sometimes called observational learning).",
+    "mentions": [
+     "classical-conditioning",
+     "observational-learning",
+     "operant-conditioning",
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "Discrete trial training—also called early intensive behavioral intervention—is the traditional EBI technique implemented for thirty to forty hours per week that instructs a child to sit in a chair, imitate fine and gross motor behaviors, as well as learn eye contact and speech, which are taught through shaping, modeling, and prompting, with such prompting being phased out as the child begins mastering each skill.",
+    "mentions": [
+     "operant-conditioning",
+     "shaping-psychology"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "classical-conditioning",
+  "title": "Classical conditioning",
+  "source_article": "Classical conditioning",
+  "section_level": false,
+  "lane": "behaviorism",
+  "type": "theory",
+  "desc": "Aspect of learning procedure",
+  "zh_candidates": {
+   "zhwiki_title": "古典制約",
+   "wikidata_labels": {
+    "zh-hans": "经典条件反射",
+    "zh-hant": "古典制約",
+    "zh-hk": "經典條件反射",
+    "zh-cn": "经典条件反射",
+    "zh-tw": "古典制約",
+    "zh": "古典制約"
+   },
+   "wikidata_aliases": [
+    "制約反射",
+    "古典制約學習",
+    "古典制約理論",
+    "巴普洛夫条件反射",
+    "巴普洛夫條件反射",
+    "巴浦洛夫条件反射",
+    "巴甫洛夫条件反射",
+    "条件反射",
+    "经典条件反射"
+   ]
+  },
+  "lead": "Classical conditioning (also respondent conditioning and Pavlovian conditioning) is a behavioral procedure in which a biologically potent stimulus (e.g. food, a puff of air on the eye) is paired with a neutral stimulus (e.g. the sound of a musical triangle). The term classical conditioning refers to the process of an automatic, conditioned response that is paired with a specific stimulus. It is essentially equivalent to a signal. Russian physiologist Ivan Pavlov studied classical conditioning with detailed experiments with dogs, and published the experimental results in 1897. In the study of digestion, Pavlov observed that the experimental dogs salivated when fed red meat. Pavlovian conditioning is distinct from operant conditioning (instrumental conditioning), through which the strength of a voluntary behavior is modified, either by reinforcement or by punishment. However, classical conditioning can affect operant conditioning; classically conditioned stimuli can reinforce operant responses. Classical conditioning is a basic behavioral mechanism, and its neural substrates are now beginning to be understood. Though it is sometimes hard to distinguish classical conditioning from other forms of associative learning (e.g., instrumental learning and human associative memory); a number of observations differentiate them, especially the contingencies whereby learning occurs. Together with operant conditioning, classical conditioning became the foundation of behaviorism, a school of psychology which was dominant in the mid-20th century and is still an important influence on the practice of psychological therapy and the study of …",
+  "sentences": [
+   {
+    "s": "Russian physiologist Ivan Pavlov studied classical conditioning with detailed experiments with dogs, and published the experimental results in 1897.",
+    "mentions": [
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "In the study of digestion, Pavlov observed that the experimental dogs salivated when fed red meat.",
+    "mentions": [
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "Pavlovian conditioning is distinct from operant conditioning (instrumental conditioning), through which the strength of a voluntary behavior is modified, either by reinforcement or by punishment.",
+    "mentions": [
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "However, classical conditioning can affect operant conditioning; classically conditioned stimuli can reinforce operant responses.",
+    "mentions": [
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "Though it is sometimes hard to distinguish classical conditioning from other forms of associative learning (e.g., instrumental learning and human associative memory); a number of observations differentiate them, especially the contingencies whereby learning occurs.",
+    "mentions": [
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "Together with operant conditioning, classical conditioning became the foundation of behaviorism, a school of psychology which was dominant in the mid-20th century and is still an important influence on the practice of psychological therapy and the study of animal behavior.",
+    "mentions": [
+     "behaviorism",
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "Classical conditioning differs from operant or instrumental conditioning: in classical conditioning, behaviors are modified through the association of stimuli as described above, whereas in operant conditioning behaviors are modified by the effect they produce (i.e., reward or punishment).",
+    "mentions": [
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "The best-known and most thorough early work on classical conditioning was done by Ivan Pavlov, although Edwin Twitmyer published some related findings a year earlier.",
+    "mentions": [
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "During his research on the physiology of digestion in dogs, Pavlov developed a procedure that enabled him to study the digestive processes of animals over long periods of time.",
+    "mentions": [
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "Pavlov noticed that his dogs began to salivate in the presence of the technician who normally fed them, rather than simply salivating in the presence of food.",
+    "mentions": [
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "Pavlov called the dogs' anticipatory salivation \"psychic secretion\".",
+    "mentions": [
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "Putting these informal observations to an experimental test, Pavlov presented a stimulus (e.g. the sound of a metronome) and then gave the dog food; after a few repetitions, the dogs started to salivate in response to the stimulus.",
+    "mentions": [
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "Pavlov concluded that if a particular stimulus in the dog's surroundings was present when the dog was given food then that stimulus could become associated with food and cause salivation on its own.",
+    "mentions": [
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "In Pavlov's experiments the unconditioned stimulus (US) was the food because its effects did not depend on previous experience.",
+    "mentions": [
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "Pavlov reported many basic facts about conditioning; for example, he found that learning occurred most rapidly when the interval between the CS and the appearance of the US was relatively short.",
+    "mentions": [
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "Most relevant experiments have used the classical conditioning procedure, although instrumental (operant) conditioning experiments have also been used, and the strength of classical conditioning is often measured through its operant effects, as in conditioned suppression (see Phenomena section above) and autoshaping.",
+    "mentions": [
+     "operant-conditioning",
+     "shaping-psychology"
+    ]
+   },
+   {
+    "s": "Pavlov proposed that conditioning involved a connection between brain centers for conditioned and unconditioned stimuli.",
+    "mentions": [
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "Recent research has expanded upon Pavlov's early work by examining how latent inhibition influences the rate of conditioning.",
+    "mentions": [
+     "p-ivan-pavlov"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "latent-learning",
+  "title": "Latent learning",
+  "source_article": "Latent learning",
+  "section_level": false,
+  "lane": "behaviorism",
+  "type": "concept",
+  "desc": "Subconscious retention of information without reinforcement",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "潜伏学习",
+    "zh-cn": "潜伏学习"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Latent learning is the subconscious retention of information without reinforcement or motivation. In latent learning, one changes behavior only when there is sufficient motivation later than when they subconsciously retained the information. Latent learning is when the observation of something, rather than experiencing something directly, can affect later behavior. Observational learning can be many things. A human observes a behavior, and later repeats that behavior at another time (not direct imitation) even though no one is rewarding them to do that behavior. In the social learning theory, humans observe others receiving rewards or punishments, which invokes feelings in the observer and motivates them to change their behavior. In latent learning particularly, there is no observation of a reward or punishment. Latent learning is simply animals observing their surroundings with no particular motivation to learn the geography of it; however, at a later date, they are able to exploit this knowledge when there is motivation - such as the biological need to find food or escape trouble. The lack of reinforcement, associations, or motivation with a stimulus is what differentiates this type of learning from the other learning theories such as operant conditioning or classical conditioning.",
+  "sentences": [
+   {
+    "s": "Observational learning can be many things.",
+    "mentions": [
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "In the social learning theory, humans observe others receiving rewards or punishments, which invokes feelings in the observer and motivates them to change their behavior.",
+    "mentions": [
+     "observational-learning",
+     "social-learning-theory"
+    ]
+   },
+   {
+    "s": "The lack of reinforcement, associations, or motivation with a stimulus is what differentiates this type of learning from the other learning theories such as operant conditioning or classical conditioning.",
+    "mentions": [
+     "classical-conditioning",
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "Classical conditioning is when an animal eventually subconsciously anticipates a biological stimulus such as food when they experience a seemingly random stimulus, due to a repeated experience of their association.",
+    "mentions": [
+     "classical-conditioning"
+    ]
+   },
+   {
+    "s": "One significant example of classical conditioning is Ivan Pavlov's experiment in which dogs showed a conditioned response to a bell the experimenters had purposely tried to associate with feeding time.",
+    "mentions": [
+     "classical-conditioning",
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "After the dogs had been conditioned, the dogs no longer only salivated for the food, which was a biological need and therefore an unconditioned stimulus.",
+    "mentions": [
+     "classical-conditioning"
+    ]
+   },
+   {
+    "s": "The dogs began to salivate at the sound of a bell, the bell being a conditioned stimulus and the salivating now being a conditioned response to it.",
+    "mentions": [
+     "classical-conditioning"
+    ]
+   },
+   {
+    "s": "These rats already knew the map of the maze, even though there was no motivation to learn the maze before the food was introduced.",
+    "mentions": []
+   },
+   {
+    "s": "Operant Conditioning is the ability to tailor an animals behavior using rewards and punishments.",
+    "mentions": [
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "Latent Learning is tailoring an animals behavior by giving them time to create a mental map before a stimulus is introduced.",
+    "mentions": []
+   },
+   {
+    "s": "Social learning theory suggests that behaviors can be learned through observation, but actively cognizant observation.",
+    "mentions": [
+     "observational-learning",
+     "social-learning-theory"
+    ]
+   },
+   {
+    "s": "Tolman, three groups of rats were placed in mazes and their behavior observed each day for more than two weeks.",
+    "mentions": [
+     "p-edward-c-tolman"
+    ]
+   },
+   {
+    "s": "Group 3 acted the same as the Group 2 rats until food was introduced on Day 11; then they quickly learned to run to the end of the maze and did as well as the Group 1 rats by the next day.",
+    "mentions": []
+   },
+   {
+    "s": "Among other early studies, it was also found that animals allowed to explore the maze and then detained for one minute in the empty goal box learned the maze much more rapidly than groups not given such goal orientation.",
+    "mentions": [
+     "goal-orientation"
+    ]
+   },
+   {
+    "s": "In 1949, John Seward conducted studies in which rats were placed in a T-maze with one arm coloured white and the other black.",
+    "mentions": []
+   },
+   {
+    "s": "Similar results were obtained by Bendig in 1952 where rats were trained to escape from water in a modified T-maze with food present while satiated for food, then tested while hungry.",
+    "mentions": []
+   },
+   {
+    "s": "Some zebra-fish were exposed to alcohol before exploring a maze, then continued to be exposed to alcohol when the maze had a reward introduced.",
+    "mentions": []
+   },
+   {
+    "s": "Zebra-fish that performed the worst were those who had been exposed to alcohol for a long period, then had it removed before the reward was introduced.",
+    "mentions": []
+   }
+  ]
+ },
+ {
+  "id": "law-of-effect",
+  "title": "Law of effect",
+  "source_article": "Law of effect",
+  "section_level": false,
+  "lane": "behaviorism",
+  "type": "concept",
+  "desc": "Psychological principle; champions trial and error as root of learning",
+  "zh_candidates": {
+   "zhwiki_title": "效果律",
+   "wikidata_labels": {
+    "zh-hans": "效果律",
+    "zh-hant": "效果律",
+    "zh-hk": "效果律",
+    "zh": "效果律"
+   },
+   "wikidata_aliases": [
+    "效率律"
+   ]
+  },
+  "lead": "The law of effect, or Thorndike's law, is a psychology principle advanced by Edward Thorndike in 1898 on the matter of behavioral conditioning (not then formulated as such) which states that \"responses that produce a satisfying effect in a particular situation become more likely to occur again in that situation, and responses that produce a discomforting effect become less likely to occur again in that situation.\" This notion is very similar to that of evolutionary theory, if a certain character trait provides an advantage for reproduction then that trait will persist. The terms \"satisfying\" and \"dissatisfying\" appearing in the definition of the law of effect were eventually replaced by the terms \"reinforcing\" and \"punishing,\" when operant conditioning became known. 'Satisfying’ and ‘dissatisfying’ conditions are determined through behavior and cannot be reliably predicted, as each animal may interpret these conditions differently. The new terms, \"reinforcing\" and \"punishing\" are used differently in psychology than they are colloquially. Something that reinforces a behavior makes it more likely that that behavior will occur again, and something that punishes a behavior makes it less likely that behavior will occur again. Thorndike's law of effect refutes the ideas of George Romanes' book Animal Intelligence, stating that anecdotal evidence is weak and is typically not useful. The book stated that animals, like humans, think things through when dealing with a new environment or situation. Instead, Thorndike hypothesized …",
+  "sentences": [
+   {
+    "s": "The law of effect, or Thorndike's law, is a psychology principle advanced by Edward Thorndike in 1898 on the matter of behavioral conditioning (not then formulated as such) which states that \"responses that produce a satisfying effect in a particular situation become more likely to occur again in that situation, and responses that produce a discomforting effect become less likely to occur again in that",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "The terms \"satisfying\" and \"dissatisfying\" appearing in the definition of the law of effect were eventually replaced by the terms \"reinforcing\" and \"punishing,\" when operant conditioning became known. 'Satisfying’ and ‘dissatisfying’ conditions are determined through behavior and cannot be reliably predicted, as each animal may interpret these conditions differently.",
+    "mentions": [
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "Thorndike's law of effect refutes the ideas of George Romanes' book Animal Intelligence, stating that anecdotal evidence is weak and is typically not useful.",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "Instead, Thorndike hypothesized that animals, to understand their physical environment, must physically interact with it using trial and error, until a successful result is obtained.",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "This principle, discussed early on by Lloyd Morgan, is usually associated with the connectionism of Edward Thorndike, who said that if an association is followed by a \"satisfying state of affairs\" it will be strengthened and if it is followed by an \"annoying state of affairs\" it will be weakened.",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "The modern version of the law of effect is conveyed by the notion of reinforcement as it is found in operant conditioning.",
+    "mentions": [
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "The essential idea is that behavior can be modified by its consequences, as Thorndike found in his famous experiments with hungry cats in puzzle boxes.",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "Thorndike noted the amount of time it took the cat to free itself on successive trials in the box.",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "Published by Edward Thorndike in 1905, it states that when an S-R association is established in instrumental conditioning between the instrumental response and the contextual stimuli that are present, the response is reinforced and the S-R association holds the sole responsibility for the occurrence of that behavior.",
+    "mentions": [
+     "operant-conditioning",
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "Thorndike emphasized the importance of the situation in eliciting a response; the cat would not go about making the lever-pressing movement if it was not in the puzzle box but was merely in a place where the response had never been reinforced.",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "Herrnstein (1970) proposed a quantitative relationship between response rate (B) and reinforcement rate (Rf):",
+    "mentions": []
+   },
+   {
+    "s": "Herrnstein proposed that this formula, which he derived from the matching law he had observed in studies of concurrent schedules of reinforcement, should be regarded as a quantification of the law of effect.",
+    "mentions": []
+   },
+   {
+    "s": "Thorndike's law of effect can be compared to Darwin's theory of natural selection in which successful organisms are more likely to prosper and survive to pass on their genes to the next generation, while the weaker, unsuccessful organisms are gradually replaced and \"stamped out\".",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "In an experiment that Thorndike conducted, he placed a hungry cat inside a \"puzzle box\", where the animal could only escape and reach the food once it could operate the latch of the door.",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "Skinner almost half a century later on the principles of operant conditioning, \"a learning process by which the effect, or consequence, of a response influences the future rate of production of that response.",
+    "mentions": [
+     "operant-conditioning",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Skinner would later use an updated version of Thorndike's puzzle box, called the operant chamber, or Skinner box, which has contributed immensely to our perception and understanding of the law of effect in modern society and how it relates to operant conditioning.",
+    "mentions": [
+     "operant-conditioning",
+     "p-b-f-skinner",
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "An example of Thorndike's law of effect in a child's behavior could be the child receiving praise and a star sticker for tidying up their toys.",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "operant-conditioning",
+  "title": "Operant conditioning",
+  "source_article": "Operant conditioning",
+  "section_level": false,
+  "lane": "behaviorism",
+  "type": "theory",
+  "desc": "Type of associative learning process for behavioral modification",
+  "zh_candidates": {
+   "zhwiki_title": "操作制約",
+   "wikidata_labels": {
+    "zh-hans": "操作性条件反射",
+    "zh-hant": "操作制約",
+    "zh-hk": "操作性條件反射",
+    "zh": "操作制約",
+    "zh-cn": "操作性条件反射"
+   },
+   "wikidata_aliases": [
+    "工具性制約",
+    "工具性制约",
+    "操作制約學習",
+    "操作式条件反射",
+    "操作性条件反射",
+    "操作条件反射"
+   ]
+  },
+  "lead": "Operant conditioning, also called instrumental conditioning, is a learning process in which voluntary behaviors are modified by association with the addition (or removal) of reward or aversive stimuli. The frequency or duration of the behavior may increase through reinforcement or decrease through punishment or extinction.",
+  "sentences": [
+   {
+    "s": "Operant conditioning originated with Edward Thorndike, whose law of effect theorised that behaviors arise as a result of consequences as satisfying or discomforting.",
+    "mentions": [
+     "law-of-effect",
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "Operant conditioning differs from classical conditioning in both mechanism and outcome.",
+    "mentions": [
+     "classical-conditioning"
+    ]
+   },
+   {
+    "s": "While classical conditioning pairs stimuli to produce involuntary, reflexive behaviors (like salivating at food), operant conditioning shapes voluntary behaviors through their consequences.",
+    "mentions": [
+     "classical-conditioning"
+    ]
+   },
+   {
+    "s": "Thorndike (1874–1949), who observed the behavior of cats trying to escape from home-made puzzle boxes.",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "Thorndike generalized this finding in his law of effect, which states that behaviors followed by satisfying consequences tend to be repeated and those that produce unpleasant consequences are less likely to be repeated.",
+    "mentions": [
+     "law-of-effect",
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "Following the ideas of Ernst Mach, Skinner rejected Thorndike's reference to unobservable mental states such as satisfaction, building his analysis on observable behavior and its equally observable consequences.",
+    "mentions": [
+     "p-b-f-skinner",
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "Skinner believed that classical conditioning was too simplistic to be used to describe something as complex as human behavior.",
+    "mentions": [
+     "classical-conditioning",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "To implement his empirical approach, Skinner invented the operant conditioning chamber, or \"Skinner Box\", in which subjects such as pigeons and rats were isolated and could be exposed to carefully controlled stimuli.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Unlike Thorndike's puzzle box, this arrangement allowed the subject to make one or two simple, repeatable responses, and the rate of such responses became Skinner's primary behavioral measure.",
+    "mentions": [
+     "p-b-f-skinner",
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "The effects of schedules became, in turn, the basic findings from which Skinner developed his account of operant conditioning.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Many of Skinner's writings are devoted to the application of operant conditioning to human behavior.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "In 1957, Skinner published Verbal Behavior, which extended the principles of operant conditioning to language, a form of human behavior that had previously been analyzed quite differently by linguists and others.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Skinner defined new functional relationships such as \"mands\" and \"tacts\" to capture some essentials of language, but he introduced no new principles, treating verbal behavior like any other behavior controlled by its consequences, which included the reactions of the speaker's audience.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "The theory assumes that this pairing creates an association between the CS and the US through classical conditioning and, because of the aversive nature of the US, the CS comes to elicit a conditioned emotional reaction (CER) – \"fear.\" b) Reinforcement of the operant response by fear-reduction.",
+    "mentions": [
+     "classical-conditioning"
+    ]
+   },
+   {
+    "s": "A more general view is that autoshaping is an instance of classical conditioning; the autoshaping procedure has, in fact, become one of the most common ways to measure classical conditioning.",
+    "mentions": [
+     "classical-conditioning",
+     "shaping-psychology"
+    ]
+   },
+   {
+    "s": "Modern military training conditions mid-brain response to combat pressure by closely simulating actual combat, using mainly Pavlovian classical conditioning and Skinnerian operant conditioning (both forms of behaviorism).Modern marksmanship training is such an excellent example of behaviorism that it has been used for years in the introductory psychology course taught to all cadets at the US Military Academy at West Point as a classic example of operant conditioning.",
+    "mentions": [
+     "behaviorism",
+     "classical-conditioning"
+    ]
+   },
+   {
+    "s": "Skinner identified modern military marksmanship training as a near-perfect application of operant conditioning.Lt.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Nudge theory (or nudge) is a concept in behavioural science, political theory and economics which argues that indirect suggestions to try to achieve non-forced compliance can influence the motives, incentives and decision making of groups and individuals, at least as effectively – if not more effectively – than direct instruction, legislation, or enforcement.",
+    "mentions": [
+     "direct-instruction"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "programmed-learning",
+  "title": "Programmed learning",
+  "source_article": "Programmed learning",
+  "section_level": false,
+  "lane": "behaviorism",
+  "type": "pedagogy",
+  "desc": "Use of programmed texts or teaching machines",
+  "zh_candidates": {
+   "zhwiki_title": "編序教學法",
+   "wikidata_labels": {
+    "zh": "編序教學法"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Programmed learning (or programmed instruction) is a research-based system which helps learners work successfully. The method is guided by research done by a variety of applied psychologists and educators. The learning material is in a kind of textbook or teaching machine or computer. The medium presents the material in a logical and tested sequence. The text is in small steps or larger chunks. After each step, learners are given a question to test their comprehension. Then immediately the correct answer is shown. This means the learner at all stages makes responses, and is given immediate knowledge of results. Anticipating programmed learning, Edward L. Thorndike wrote in 1912: If, by a miracle of mechanical ingenuity, a book could be so arranged that only to him who had done what was directed on page one would page two become visible, and so on, much that now requires personal instruction could be managed by print. Thorndike, however, did nothing with his idea. The first such system was devised by Sidney L. Pressey in 1926. \"The first... [teaching machine] was developed by Sidney L. Pressey... While originally developed as a self-scoring machine... [it] demonstrated its ability to actually teach.\"",
+  "sentences": [
+   {
+    "s": "The method is guided by research done by a variety of applied psychologists and educators.",
+    "mentions": []
+   },
+   {
+    "s": "The learning material is in a kind of textbook or teaching machine or computer.",
+    "mentions": [
+     "teaching-machine"
+    ]
+   },
+   {
+    "s": "Thorndike, however, did nothing with his idea.",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "\"The first... [teaching machine] was developed by Sidney L.",
+    "mentions": [
+     "teaching-machine"
+    ]
+   },
+   {
+    "s": "While originally developed as a self-scoring machine... [it] demonstrated its ability to actually teach.\"",
+    "mentions": []
+   },
+   {
+    "s": "What was learnt influenced education and training after the war.",
+    "mentions": []
+   },
+   {
+    "s": "The connections between this experiment and those of Pressey were obvious.",
+    "mentions": [
+     "p-sidney-l-pressey"
+    ]
+   },
+   {
+    "s": "Pressey's work had been half forgotten, but it was now recognised as significant.",
+    "mentions": [
+     "p-sidney-l-pressey"
+    ]
+   },
+   {
+    "s": "Also, in programmed learning, a complete system was proposed which included these stages:",
+    "mentions": []
+   },
+   {
+    "s": "Although there were three or four other systems proposed, we discuss here the two best-known methods.",
+    "mentions": []
+   },
+   {
+    "s": "Much better known was the other style of programmed learning, as proposed by the behaviourist B.F.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "Skinner made some very effective criticisms of traditional teaching methods.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "His scheme of programmed instruction was to present the material as part of a \"schedule of reinforcement\" in typical behaviourist manner.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "The programmed text of Skinner's theory of behaviorism is the most complete example of his ideas in action.",
+    "mentions": [
+     "behaviorism",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Skinner's system was generally called \"linear programming\" because its activities were placed in otherwise continuous text.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Skinner was a wonderful publicist for his own ideas, as can be seen from this passage:",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Both systems were to an extent student centered.",
+    "mentions": [
+     "student-centered-learning"
+    ]
+   },
+   {
+    "s": "Many of these ideas were picked up and used in other educational fields, such as open learning (see the Open University) and computer-assisted learning.",
+    "mentions": [
+     "educational-technology"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "radical-behaviorism",
+  "title": "Radical behaviorism",
+  "source_article": "Radical behaviorism",
+  "section_level": false,
+  "lane": "behaviorism",
+  "type": "theory",
+  "desc": "Term pioneered by B.F. Skinner",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh-hant": "激進行為主義",
+    "zh-cn": "激进行为主义",
+    "zh": "激進行為主義",
+    "zh-hans": "激进行为主义"
+   },
+   "wikidata_aliases": [
+    "激进行为主义",
+    "激进行為主义"
+   ]
+  },
+  "lead": "Radical behaviorism is a \"philosophy of the science of behavior\" developed by B. F. Skinner. It refers to the philosophy behind behavior analysis, and is to be distinguished from methodological behaviorism—which has an intense emphasis on observable behaviors—by its inclusion of thinking, feeling, and other private events in the analysis of human and animal psychology. The research in behavior analysis is called the experimental analysis of behavior and the application of the field is called applied behavior analysis (ABA), which was originally termed \"behavior modification.\"",
+  "sentences": [
+   {
+    "s": "Radical behaviorism is a \"philosophy of the science of behavior\" developed by B.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "It refers to the philosophy behind behavior analysis, and is to be distinguished from methodological behaviorism—which has an intense emphasis on observable behaviors—by its inclusion of thinking, feeling, and other private events in the analysis of human and animal psychology.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "Skinner believed that classical conditioning did not account for the behavior that many people are interested in, such as riding a bike or writing a book.",
+    "mentions": [
+     "classical-conditioning",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Skinner pioneered the free operant technique, where organisms could respond at any time during a protracted experimental session.",
+    "mentions": [
+     "operant-conditioning",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Skinner rejected this position, conceding the importance of thinking, feelings and \"inner behavior\" in his analysis.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Skinner did not hold to truth by agreement, as Watson did, so he was not limited by observation.",
+    "mentions": [
+     "p-b-f-skinner",
+     "p-john-b-watson"
+    ]
+   },
+   {
+    "s": "In Watson's days (and in Skinner's early days), it was held that psychology was at a disadvantage as a science because behavioral explanations should take physiology into account.",
+    "mentions": [
+     "p-b-f-skinner",
+     "p-john-b-watson"
+    ]
+   },
+   {
+    "s": "Skinner, however, redefined behavior to include \"everything that an organism does,\" including thinking, feeling and speaking, and argued that these phenomena were valid scientific subject matters.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Skinner proposed environmental factors as proper causes of behavior because environmental factors are at a different logical level than behavior and actions, and one can manipulate behavior by manipulating the environment.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Skinner considers physiology useful, interesting, valid, etc., but not necessary for operant behavioral theory and research.",
+    "mentions": [
+     "behaviorism",
+     "operant-conditioning",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Skinner's philosophical views have left their mark in principles adopted by a small handful of utopian communities, such as Los Horcones and Twin Oaks, and in ongoing challenges to aversive techniques in control of human and animal behavior.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Examples of these include molar approaches associated with Richard Herrnstein and William Baum, Howard Rachlin's teleological behaviorism, William Timberlake's behavior systems approach, and John Staddon's theoretical behaviorism.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "Skinner's theories on verbal behavior have seen widespread application in therapies for autistic children that are based on applied behavior analysis (ABA).",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Critics such as Noam Chomsky label Skinnerian or radical behaviorism as S–R (stimulus–response, or to use Skinner's term, \"respondent\"), or Pavlovian psychology, and argue that this limits the approach.",
+    "mentions": [
+     "behaviorism",
+     "classical-conditioning",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Chomsky has further argued Skinner's experimental results could not be extended to humans.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Contemporary psychology rejects many of Skinner's conclusions, although some scholars find his work into operant conditioning, which emphasizes the importance of consequences in modifying discriminative responses, useful when combined with current understandings about the uniqueness of evolved human thought compared to other animals.",
+    "mentions": [
+     "operant-conditioning",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Some argue that radical behaviorism maintains the position that animals (including humans) are passive receivers of conditioning, although others have countered that operant behavior is titled operant because it operates on the environment, it is emitted, not elicited, and that the consequence of a behavior can itself be a stimulus; one needs not present anything for shaping to take place.",
+    "mentions": [
+     "behaviorism",
+     "operant-conditioning",
+     "shaping-psychology"
+    ]
+   },
+   {
+    "s": "Radical behaviorism is sometimes described as a form of logical positivism,.",
+    "mentions": [
+     "behaviorism"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "shaping-psychology",
+  "title": "Shaping (psychology)",
+  "source_article": "Shaping (psychology)",
+  "section_level": false,
+  "lane": "behaviorism",
+  "type": "concept",
+  "desc": "Psychological paradigm for behavior analysis",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "Shaping is a conditioning paradigm used primarily in the experimental analysis of behavior. The method used is differential reinforcement of successive approximations. It was introduced by B. F. Skinner with pigeons and extended to dogs, dolphins, humans and other species. In shaping, the form of an existing response is gradually changed across successive trials towards a desired target behavior by reinforcing exact segments of behavior. Skinner's explanation of shaping was this: We first give the bird food when it turns slightly in the direction of the spot from any part of the cage. This increases the frequency of such behavior. We then withhold reinforcement until a slight movement is made toward the spot. This again alters the general distribution of behavior without producing a new unit. We continue by reinforcing positions successively closer to the spot, then by reinforcing only when the head is moved slightly forward, and finally only when the beak actually makes contact with the spot. ... The original probability of the response in its final form is very low; in some cases it may even be zero. In this way we can build complicated operants which would never appear in the repertoire of the organism otherwise. By reinforcing a series of successive approximations, we bring a rare response to a very high probability in a short time. ... The total act of turning toward the spot …",
+  "sentences": [
+   {
+    "s": "Shaping is a conditioning paradigm used primarily in the experimental analysis of behavior.",
+    "mentions": [
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "Skinner with pigeons and extended to dogs, dolphins, humans and other species.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "In shaping, the form of an existing response is gradually changed across successive trials towards a desired target behavior by reinforcing exact segments of behavior.",
+    "mentions": [
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "Skinner's explanation of shaping was this:",
+    "mentions": [
+     "operant-conditioning",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "An oft-cited example is an attempt by Marian and Keller Breland (students of B.F.",
+    "mentions": [
+     "p-fred-s-keller"
+    ]
+   },
+   {
+    "s": "Skinner) to shape a pig and a raccoon to deposit a coin in a piggy bank, using food as the reinforcer.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Shaping is used in  training operant responses in lab animals, and in applied behavior analysis to change human or animal behaviors considered to be maladaptive or dysfunctional.",
+    "mentions": [
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "Shaping assists in \"discrimination\", which is the ability to tell the difference between stimuli that are and are not reinforced, and in \"generalization\", which is the application of a response learned in one situation to a different but similar situation.",
+    "mentions": [
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "Shaping can also be used in a rehabilitation center.",
+    "mentions": [
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "Or shaping can teach patients how to increase the time between bathroom visits.",
+    "mentions": [
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "Autoshaping (sometimes called sign tracking) is any of a variety of experimental procedures used to study classical conditioning.",
+    "mentions": [
+     "classical-conditioning"
+    ]
+   },
+   {
+    "s": "In autoshaping, in contrast to shaping, the reward comes irrespective of the behavior of the animal.",
+    "mentions": [
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "In its simplest form, autoshaping is very similar to Pavlov's salivary conditioning procedure using dogs.",
+    "mentions": [
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "In Pavlov's best-known procedure, a short audible tone reliably preceded the presentation of food to dogs.",
+    "mentions": [
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "The dogs naturally, unconditionally, salivated (unconditioned response) to the food (unconditioned stimulus) given to them, but through learning, conditionally, came to salivate (conditioned response) to the tone (conditioned stimulus) that predicted food.",
+    "mentions": [
+     "classical-conditioning"
+    ]
+   },
+   {
+    "s": "The animals naturally, unconditionally, display consummatory reactions to the food given them, but through learning, conditionally, came to perform those same consummatory actions directed at the conditioned stimulus that predicts food.",
+    "mentions": [
+     "classical-conditioning"
+    ]
+   },
+   {
+    "s": "Skinner's assertion that one must employ shaping as a method for teaching a pigeon to peck a key.",
+    "mentions": [
+     "operant-conditioning",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "But, animals persist in attempting to consume the conditioned stimulus for thousands of trials (a phenomenon known as negative automaintenance), unable to cease their behavioral response to the conditioned stimulus even when it prevents them from obtaining a reward.",
+    "mentions": [
+     "classical-conditioning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "teaching-machine",
+  "title": "Teaching machine",
+  "source_article": "Teaching machine",
+  "section_level": false,
+  "lane": "behaviorism",
+  "type": "pedagogy",
+  "desc": "Educational mechanical device",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "Teaching machines were originally mechanical devices that presented educational materials and taught students. They were first invented by Sidney L. Pressey in the mid-1920s. His machine originally administered multiple-choice questions. The machine could be set so it moved on only when the student got the right answer. Tests showed that learning had taken place. This was an example of how knowledge of results causes learning. Much later, Norman Crowder developed the Pressey idea further. B. F. Skinner was responsible for a different type of machine which used his ideas on how learning should be directed with positive reinforcement. Skinner advocated the use of teaching machines for a broad range of students (e.g., preschool aged to adult) and instructional purposes (e.g., reading and music). The instructional potential of the teaching machine stemmed from several factors: it provided automatic, immediate and regular reinforcement without the use of aversive control; the material presented was coherent, yet varied and novel; the pace of learning could be adjusted to suit the individual. As a result, students were interested, attentive, and learned efficiently by producing the desired behavior, \"learning by doing\". There is extensive experience that both methods worked well, and so did programmed learning in other forms, such as books. The ideas of teaching machines and programmed learning provided the basis for later ideas such as open learning and computer-assisted instruction. Illustrations of early teaching …",
+  "sentences": [
+   {
+    "s": "Teaching machines were originally mechanical devices that presented educational materials and taught students.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Much later, Norman Crowder developed the Pressey idea further.",
+    "mentions": [
+     "p-sidney-l-pressey"
+    ]
+   },
+   {
+    "s": "Skinner was responsible for a different type of machine which used his ideas on how learning should be directed with positive reinforcement.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "Skinner advocated the use of teaching machines for a broad range of students (e.g., preschool aged to adult) and instructional purposes (e.g., reading and music).",
+    "mentions": [
+     "educational-technology",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "As a result, students were interested, attentive, and learned efficiently by producing the desired behavior, \"learning by doing\".",
+    "mentions": [
+     "learning-by-doing"
+    ]
+   },
+   {
+    "s": "There is extensive experience that both methods worked well, and so did programmed learning in other forms, such as books.",
+    "mentions": [
+     "programmed-learning"
+    ]
+   },
+   {
+    "s": "The ideas of teaching machines and programmed learning provided the basis for later ideas such as open learning and computer-assisted instruction.",
+    "mentions": [
+     "educational-technology",
+     "programmed-learning"
+    ]
+   },
+   {
+    "s": "Illustrations of early teaching machines can be found in the 1960 sourcebook, Teaching Machines and Programmed Learning.",
+    "mentions": [
+     "educational-technology",
+     "programmed-learning"
+    ]
+   },
+   {
+    "s": "An \"Autotutor\" was demonstrated at the 1964 World's Fair.",
+    "mentions": []
+   },
+   {
+    "s": "Thorndike in 1912: \"If, by a miracle of mechanical ingenuity, a book could be so arranged that only to him who had done what was directed on page one would page two become visible, and so on, much that now requires personal instruction could be managed by print\".",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "Pressey in 1932: \"Education was the one major activity in this country which has thus far not systematically applied ingenuity to the solution of its problems\" (p.",
+    "mentions": [
+     "p-sidney-l-pressey"
+    ]
+   },
+   {
+    "s": "He thought the machine he developed would lead to an \"Industrial Revolution in Education\" (p.",
+    "mentions": []
+   }
+  ]
+ },
+ {
+  "id": "atkinsonshiffrin-memory-model",
+  "title": "Atkinson–Shiffrin memory model",
+  "source_article": "Atkinson–Shiffrin memory model",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "theory",
+  "desc": "Model of human memory",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "多重儲存模型",
+    "zh-hant": "多重記憶模型",
+    "zh-hans": "多重记忆模型"
+   },
+   "wikidata_aliases": [
+    "多重记忆模型"
+   ]
+  },
+  "lead": "The Atkinson–Shiffrin model (also known as the multi-store model or modal model) is a model of memory proposed in 1968 by Richard Atkinson and Richard Shiffrin. The model asserts that human memory has three separate components: a sensory register, where sensory information enters memory, a short-term store, also called working memory or short-term memory, which receives and holds input from both the sensory register and the long-term store, and a long-term store, where information which has been rehearsed (explained below) in the short-term store is held indefinitely.",
+  "sentences": [
+   {
+    "s": "The Atkinson–Shiffrin model (also known as the multi-store model or modal model) is a model of memory proposed in 1968 by Richard Atkinson and Richard Shiffrin.",
+    "mentions": [
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "a short-term store, also called working memory or short-term memory, which receives and holds input from both the sensory register and the long-term store, and",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "The three-part, multi-store model was first described by Atkinson and Shiffrin in 1968, though the vague idea of distinct memory stores was by no means a new idea at the time.",
+    "mentions": [
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "Additionally, Atkinson and Shiffrin included a sensory register alongside the previously theorized primary and secondary memory, as well as a variety of control processes which regulate the transfer of memory.",
+    "mentions": [
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "Additionally, alternative frameworks have been proposed, such as procedural reinstatement, a distinctiveness model, and Baddeley and Hitch's model of working memory, among others.",
+    "mentions": [
+     "p-alan-baddeley",
+     "working-memory"
+    ]
+   },
+   {
+    "s": "When an environmental stimulus is detected by the senses, it is briefly available in what Atkinson and Shiffrin called the sensory registers (also sensory buffers or sensory memory).",
+    "mentions": [
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "For this reason Atkinson and Shiffrin also called the registers \"buffers\", as they prevent immense amounts of information from overwhelming higher-level cognitive processes.",
+    "mentions": [
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "The information that is attended is transferred to the short-term store (also short-term memory, working memory; note that while these terms are often used interchangeably they were not originally intended to be used as such).",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Fortunately, the information can be held in the short-term store for much longer through what Atkinson and Shiffrin called rehearsal.",
+    "mentions": [
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "Atkinson and Shiffrin discussed this at length for auditory and visual information but did not give much attention to the rehearsal/storage of other modalities due to the experimental difficulties of studying those modalities.",
+    "mentions": [
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "According to Atkinson and Shiffrin model, transfer from the short-term store to the long-term store is occurring for as long as the information is being attended to in the short-term store.",
+    "mentions": [
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "Atkinson and Shiffrin cite evidence for this transfer mechanism in studies by Hebb (1961) and Melton (1963) which show that repeated rote repetition enhances long-term memory.",
+    "mentions": [
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "Atkinson and Shiffrin cite hippocampal lesion studies as compelling evidence for a separation of the two stores.",
+    "mentions": [
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "One of the early and central criticisms to the Atkinson–Shiffrin model was the inclusion of the sensory registers as part of memory.",
+    "mentions": [
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "Thus the model of working memory given by Baddeley and Hitch should be viewed as a refinement of the original model.",
+    "mentions": [
+     "p-alan-baddeley",
+     "working-memory"
+    ]
+   },
+   {
+    "s": "This criticism is somewhat unfounded as Atkinson and Shiffrin clearly state a difference between rehearsal and coding, where coding is akin to elaborative processes which levels-of-processing would call deep-processing.",
+    "mentions": [
+     "levels-of-processing-model",
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "In this light, the levels-of-processing framework could be seen as more of an extension of the Atkinson-Shiffrin model rather than a refutation.",
+    "mentions": [
+     "levels-of-processing-model"
+    ]
+   },
+   {
+    "s": "Unlike the original Atkinson–Shiffrin model, there is no sensory store in the SAM model.",
+    "mentions": [
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chunking-psychology",
+  "title": "Chunking (psychology)",
+  "source_article": "Chunking (psychology)",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "concept",
+  "desc": "Cognitive psychology process",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh-hant": "組塊",
+    "zh-cn": "组块",
+    "zh": "組塊化",
+    "zh-hans": "组块"
+   },
+   "wikidata_aliases": [
+    "组块"
+   ]
+  },
+  "lead": "In cognitive psychology, chunking is a process by which small individual pieces of a set of information are bound together to create a meaningful whole later on in memory. The chunks, by which the information is grouped, are meant to improve short-term retention of the material, thus bypassing the limited capacity of working memory and allowing the working memory to be more efficient. A chunk is a collection of basic units that are strongly associated with one another, and have been grouped together and stored in a person's memory. These chunks can be retrieved easily due to their coherent grouping. It is believed that individuals create higher-order cognitive representations of the items within the chunk. The items are more easily remembered as a group than as the individual items themselves. These chunks can be highly subjective because they rely on an individual's perceptions and past experiences, which are linked to the information set. The size of the chunks generally ranges from two to six items but often differs based on language and culture. According to Johnson (1970), there are four main concepts associated with the memory process of chunking: chunk, memory code, decode and recode. The chunk, as mentioned prior, is a sequence of to-be-remembered information that can be composed of adjacent terms. These items or information sets are to be stored in the same memory code. The process of …",
+  "sentences": [
+   {
+    "s": "The chunks, by which the information is grouped, are meant to improve short-term retention of the material, thus bypassing the limited capacity of working memory and allowing the working memory to be more efficient.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Similarly, another illustration of the limited capacity of working memory as suggested by George Miller can be seen from the following example: While recalling a mobile phone number such as 9849523450, this might be broken down into 98 495 234 50.",
+    "mentions": [
+     "p-george-armitage-miller",
+     "working-memory"
+    ]
+   },
+   {
+    "s": "An entire chunk can also be remembered simply by storing the beginnings of a chunk in the working memory, resulting in the long-term memory recovering the remainder of the chunk.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "A modality effect is present in chunking.",
+    "mentions": [
+     "modality-effect"
+    ]
+   },
+   {
+    "s": "Previous literature, such as George Miller's \"The Magical Number Seven, Plus or Minus Two: Some Limits on our Capacity for Processing Information\" (1956) has shown that the probability of recall of information is greater when the chunking strategy is used.",
+    "mentions": [
+     "p-george-armitage-miller"
+    ]
+   },
+   {
+    "s": "Such systems existed before Miller's paper, but there was no convenient term to describe the general strategy and no substantive and reliable research.",
+    "mentions": [
+     "p-george-armitage-miller"
+    ]
+   },
+   {
+    "s": "As an illustration, patients with Alzheimer's disease typically experience working memory deficits; chunking is an effective method to improve patients' verbal working memory performance.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Patients with schizophrenia also experience working memory deficits which influence executive function; memory training procedures positively influence cognitive and rehabilitative outcomes.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Chunking has been proven to decrease the load on the working memory in many ways.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "As well as remembering chunked information easier, a person can also recall other non-chunked memories easier due to the benefits chunking has on the working memory.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Miller, \"The Magical Number Seven, Plus or Minus Two: Some Limits on Our Capacity for Processing Information\".",
+    "mentions": [
+     "p-george-armitage-miller"
+    ]
+   },
+   {
+    "s": "At a time when information theory was beginning to be applied in psychology, Miller observed that some human cognitive tasks fit the model of a channel capacity characterized by a roughly constant capacity in bits, but short-term memory did not.",
+    "mentions": [
+     "p-george-armitage-miller"
+    ]
+   },
+   {
+    "s": "Miller wrote, \"With binary items, the span is about nine and, although it drops to about five with monosyllabic English words, the difference is far less than the hypothesis of constant information would require (see also, memory span).",
+    "mentions": [
+     "p-george-armitage-miller"
+    ]
+   },
+   {
+    "s": "This means that chunking can occur even before the working memory capacity has completely developed.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "In infants, whose working memory capacity is not completely developed, it can be even more helpful to chunk memories.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "This usage derives from Miller's (1956) idea of chunking as grouping, but the emphasis is now on long-term memory rather than only on short-term memory.",
+    "mentions": [
+     "p-george-armitage-miller"
+    ]
+   },
+   {
+    "s": "Based on these contradictions, Ericsson et al.",
+    "mentions": [
+     "p-k-anders-ericsson"
+    ]
+   },
+   {
+    "s": "This study was based on how chunking was used to improve working memory in normal young people.",
+    "mentions": [
+     "working-memory"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cognitive-load",
+  "title": "Cognitive load",
+  "source_article": "Cognitive load",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "theory",
+  "desc": "Effort being used in the working memory",
+  "zh_candidates": {
+   "zhwiki_title": "認知負荷",
+   "wikidata_labels": {
+    "zh": "認知負荷"
+   },
+   "wikidata_aliases": [
+    "认知负荷"
+   ]
+  },
+  "lead": "In cognitive psychology, cognitive load is the effort being used in the working memory. According to work conducted in the field of instructional design and pedagogy, broadly, there are three types of cognitive load: Intrinsic cognitive load is the effort associated with a specific topic. Germane cognitive load refers to the work put into creating a permanent store of knowledge (a schema). Extraneous cognitive load refers to the way information or tasks are presented to a learner. Cognitive load theory was developed in the late 1980s out of a study of problem solving by John Sweller. Sweller argued that instructional design can be used to reduce cognitive load in learners. Much later, other researchers developed a way to measure perceived mental effort which is indicative of cognitive load. Task-invoked pupillary response is a reliable and sensitive measurement of cognitive load that is directly related to working memory. Much information, such as Declarative knowledge, may only be stored in long-term memory after first being attended to, and processed by, working memory. This was originally thought to be true for all long-term memory under the classic \"gateway\" model of the Atkinson–Shiffrin memory model. However, modern research has shown that some long-term memory can be encoded while bypassing, or working in parallel with, working memory. Working memory, however, is extremely limited in both capacity and duration. These limitations will, under some conditions, impede …",
+  "sentences": [
+   {
+    "s": "In cognitive psychology, cognitive load is the effort being used in the working memory.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "According to work conducted in the field of instructional design and pedagogy, broadly, there are three types of cognitive load:",
+    "mentions": [
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "Cognitive load theory was developed  in the late 1980s out of a study of problem solving by John Sweller.",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "Sweller argued that instructional design can be used to reduce cognitive load in learners.",
+    "mentions": [
+     "instructional-design",
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "Task-invoked pupillary response is a reliable and sensitive measurement of cognitive load that is directly related to working memory.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Much information, such as Declarative knowledge, may only be stored in long-term memory after first being attended to, and processed by, working memory.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "This was originally thought to be true for all long-term memory under the classic \"gateway\" model of the Atkinson–Shiffrin memory model.",
+    "mentions": [
+     "atkinsonshiffrin-memory-model",
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "However, modern research has shown that some long-term memory can be encoded while bypassing, or working in parallel with, working memory.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "The fundamental tenet of cognitive load theory is that the quality of instructional design will be raised if greater consideration is given to the role and limitations of working memory.",
+    "mentions": [
+     "instructional-design",
+     "working-memory"
+    ]
+   },
+   {
+    "s": "In the late 1980s, educational psychologist John Sweller developed cognitive load theory out of a study of problem solving, in order \"to provide guidelines intended to assist in the presentation of information in a manner that encourages learner activities that optimize intellectual performance\".",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "Sweller's theory employs aspects of information processing theory to emphasize the inherent limitations of concurrent working memory load on learning during instruction.",
+    "mentions": [
+     "information-processing-theory",
+     "p-john-sweller",
+     "working-memory"
+    ]
+   },
+   {
+    "s": "In the late 1980s Sweller developed cognitive load theory (CLT) while studying problem solving.",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "The empirical results from these studies led to the demonstration of several learning effects: the completion-problem effect; modality effect; split-attention effect; worked-example effect; and expertise reversal effect.",
+    "mentions": [
+     "modality-effect",
+     "observational-learning",
+     "split-attention-effect",
+     "worked-example-effect"
+    ]
+   },
+   {
+    "s": "Chandler and Sweller proposed that all instructions have an inherent difficulty associated with them (e.g., the calculation of 2 + 2, versus solving a differential equation).",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "It does not represent an independent source of working memory load; rather, it is influenced by the relationship between intrinsic and extraneous load.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Chandler and Sweller introduced the concept of extraneous cognitive load.",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "Stereotyping is an extension of the fundamental attribution error, which also increases in frequency with heavier cognitive load.",
+    "mentions": [
+     "attribution-psychology"
+    ]
+   },
+   {
+    "s": "In 2004, British psychologists, Alan Baddeley and Graham Hitch proposed that the components of working memory are in place at six years of age.",
+    "mentions": [
+     "p-alan-baddeley",
+     "working-memory"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cognitivism-psychology",
+  "title": "Cognitivism (psychology)",
+  "source_article": "Cognitivism (psychology)",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "paradigm",
+  "desc": "Theoretical framework for understanding the mind",
+  "zh_candidates": {
+   "zhwiki_title": "認知主義",
+   "wikidata_labels": {
+    "zh": "認知主義",
+    "zh-cn": "認知主義",
+    "zh-hans": "認知主義",
+    "zh-hant": "認知主義"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "In psychology, cognitivism is a theoretical framework for understanding the mind that gained credence in the 1950s. The movement was a response to behaviorism, which cognitivists said neglected to explain cognition. Cognitive psychology derives its name from the Latin cognoscere, referring to knowing and information; thus, cognitive psychology is an information-processing psychology derived in part from earlier traditions of the investigation of thought and problem solving. Behaviorists acknowledged the existence of thinking but identified it as a behavior. Cognitivists argued that the way people think impacts their behavior and therefore cannot be a behavior in and of itself. Cognitivists later claimed that thinking is so essential to psychology that the study of thinking should become its own field. However, cognitivists typically presuppose a specific form of mental activity, of the kind advanced by computationalism. Cognitivism has more recently been challenged by postcognitivism.",
+  "sentences": [
+   {
+    "s": "The movement was a response to behaviorism, which cognitivists said neglected to explain cognition.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "Cognitive psychology derives its name from the Latin cognoscere, referring to knowing and information; thus, cognitive psychology is an information-processing psychology derived in part from earlier traditions of the investigation of thought and problem solving.",
+    "mentions": []
+   },
+   {
+    "s": "Behaviorists acknowledged the existence of thinking but identified it as a behavior.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "However, cognitivists typically presuppose a specific form of mental activity, of the kind advanced by computationalism.",
+    "mentions": []
+   },
+   {
+    "s": "Cognitivism has more recently been challenged by postcognitivism.",
+    "mentions": []
+   },
+   {
+    "s": "Attention is the first part of cognitive development.",
+    "mentions": []
+   },
+   {
+    "s": "A theory of cognitive development called information processing holds that memory and attention are the foundation of cognition.",
+    "mentions": [
+     "piaget-s-theory-of-cognitive-development"
+    ]
+   },
+   {
+    "s": "It is suggested that children's attention is initially selective and is based on situations that are important to their goals.",
+    "mentions": []
+   },
+   {
+    "s": "Cognitive theory mainly stresses the acquisition of knowledge and growth of the mental structure.",
+    "mentions": [
+     "schema-psychology"
+    ]
+   },
+   {
+    "s": "The learning process includes learner's thoughts, beliefs, and attitude values.",
+    "mentions": []
+   },
+   {
+    "s": "There is a correlation with the behaviorist model of the knowledge transfer environment.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "A behaviorist uses feedback (reinforcement) to change the behavior in the desired direction, while the cognitivist uses the feedback for guiding and supporting the accurate mental connections.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "For different reasons learners' task analyzers are critical to both cognitivists and behaviorists.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "In contrast, the behaviorists look to determine where the lesson should begin (i.e., at what level the learners are performing successfully?) and what are the most effective reinforcements (i.e., What are the consequences that are most desired by the learner?).",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "There are some specific assumptions or principles that direct the instructional design: active involvement of the learner in the learning process, learner control, metacognitive training (e.g., self-planning, monitoring, and revising techniques), the use of hierarchical analyses to identify and illustrate prerequisite relationships (cognitive task analysis procedure), facilitating optimal processing of structuring, organizing and sequencing information (use of cognitive strategies such as outlining, summaries, synthesizers, advance organizers etc.), encouraging the students …",
+    "mentions": [
+     "instructional-design",
+     "metacognition"
+    ]
+   },
+   {
+    "s": "Cognitivism became the dominant force in psychology in the late-20th century, replacing behaviorism as the most popular paradigm for understanding mental function.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "Cognitive psychology is not a wholesale refutation of behaviorism, but rather an expansion that accepts that mental states exist.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "Some of these new approaches, often influenced by phenomenological and postmodern philosophy, include situated cognition, distributed cognition, dynamicism and embodied cognition.",
+    "mentions": [
+     "distributed-cognition",
+     "embodied-cognition",
+     "situated-cognition"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deliberate-practice",
+  "title": "Deliberate practice",
+  "source_article": "Practice (learning method)",
+  "section_level": true,
+  "lane": "cognitivism",
+  "type": "concept",
+  "desc": null,
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "Psychologist K. Anders Ericsson, a professor of Psychology at Florida State University, was a pioneer in researching deliberate practice and what it means. According to Ericsson: People believe that because expert performance is qualitatively different from a normal performance the expert performer must be endowed with characteristics qualitatively different from those of normal adults. [...] We agree that expert performance is qualitatively different from normal performance and even that expert performers have characteristics and abilities that are qualitatively different from or at least outside the range of those of normal adults. However, we deny that these differences are immutable, that is, due to innate talent. Only a few exceptions, most notably height, are genetically prescribed. Instead, we argue that the differences between expert performers and normal adults reflect a life-long period of deliberate effort to improve performance in a specific domain. One of Ericsson's core findings was that how expert one becomes at a skill has more to do with how one practices than with merely performing a skill a large number of times. An expert breaks down the skills that are required to be expert and focuses on improving those skill chunks during practice or day-to-day activities, often paired with immediate coaching feedback. Another important feature of deliberate practice lies in continually practicing a skill at more challenging levels with the intention of mastering it. Deliberate practice is also …",
+  "sentences": [
+   {
+    "s": "Anders Ericsson, a professor of Psychology at Florida State University, was a pioneer in researching deliberate practice and what it means.",
+    "mentions": [
+     "p-k-anders-ericsson"
+    ]
+   },
+   {
+    "s": "One of Ericsson's core findings was that how expert one becomes at a skill has more to do with how one practices than with merely performing a skill a large number of times.",
+    "mentions": [
+     "p-k-anders-ericsson"
+    ]
+   },
+   {
+    "s": "Another important feature of deliberate practice lies in continually practicing a skill at more challenging levels with the intention of mastering it.",
+    "mentions": []
+   },
+   {
+    "s": "Ericsson also believes that some anatomical characteristics were believed to be fixed traits in the past.",
+    "mentions": [
+     "p-k-anders-ericsson"
+    ]
+   },
+   {
+    "s": "However, his study has proven that the characteristics have the ability to change and adapt in response to intense practice over multiple years.",
+    "mentions": []
+   },
+   {
+    "s": "Ericsson's statements on practice also support the 10 year rule.",
+    "mentions": [
+     "p-k-anders-ericsson"
+    ]
+   },
+   {
+    "s": "Ericsson believes that elite performance is the product of maximal effort over at least a decade.",
+    "mentions": [
+     "p-k-anders-ericsson"
+    ]
+   },
+   {
+    "s": "Two recent articles in Current Directions in Psychological Science criticize deliberate practice and argue that, while it is necessary for reaching high levels of performance, it is not sufficient, with other factors such as talent being important as well.",
+    "mentions": []
+   },
+   {
+    "s": "In addition, Malcolm Gladwell's point-of-view about deliberate practice is different from Ericsson's view: in a May 2016 Freakonomics podcast interview, he said, \"He's [Ericsson] a hard practice guy, and I'm a soft practice guy.",
+    "mentions": [
+     "p-k-anders-ericsson"
+    ]
+   },
+   {
+    "s": "It is not all about methodical effort as Ericsson claims.",
+    "mentions": [
+     "p-k-anders-ericsson"
+    ]
+   },
+   {
+    "s": "According to Ericsson, a practice session needs to follow these criteria in order to be considered \"deliberate\":",
+    "mentions": [
+     "p-k-anders-ericsson"
+    ]
+   },
+   {
+    "s": "If the practice session follows all the criteria except for the last one, then, according to Ericsson, should be called \"purposeful practice\".",
+    "mentions": [
+     "p-k-anders-ericsson"
+    ]
+   },
+   {
+    "s": "Ericsson wants to pursue a more detail oriented approach on how deliberate practice is measured and how it is different from other types of training.",
+    "mentions": [
+     "p-k-anders-ericsson"
+    ]
+   },
+   {
+    "s": "Behavioral theory would argue that deliberate practice is facilitated by feedback from an expert that allows for successful approximation of the target performance.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "Behavioral theory does not require delivery of rewards for accurate performance; the expert feedback in combination with the accurate performance serve as the consequences that establish and maintain the new performance.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "The Better Results model, developed by Scott Miller, Mark Hubble, and Daryl Chow, leverages data from Feedback Informed Treatment to steer deliberate practice efforts.",
+    "mentions": [
+     "p-george-armitage-miller"
+    ]
+   },
+   {
+    "s": "Ericsson states \"it is now quite clear that the number of hours of merely engaging in activities, such as playing music, chess and soccer, or engaging in professional work activities has a much lower benefit for improving performance than deliberate practice\".",
+    "mentions": [
+     "p-k-anders-ericsson"
+    ]
+   },
+   {
+    "s": "The lack of inherent reward or enjoyment in practice as distinct from the enjoyment of the result (improvement) is consistent with the fact that individuals in a domain rarely initiate practice spontaneously.The motivational constraint, mentioned above, is important to consider as it is an important premise of Ericsson's theoretical framework for deliberate practice.",
+    "mentions": [
+     "p-k-anders-ericsson"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "desirable-difficulty",
+  "title": "Desirable difficulty",
+  "source_article": "Desirable difficulty",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "concept",
+  "desc": "Concept that some difficulty can assist learning",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "A desirable difficulty, in the context of learning, refers to conditions or aspects of learning that require more effort, but which ultimately improve long-term performance. Although there are many ways to introduce difficulties in learning, only some of these difficulties will be desirable for enhancing learning, comprehension, and future performance. Research suggests that while some approaches to learning may feel slow and difficult, the long-term benefits are greater than with easy tasks.",
+  "sentences": [
+   {
+    "s": "This is a desirable difficulty; although the task is more challenging and requires more effort, it is forcing student to do more complex processing that enhances future performance.",
+    "mentions": []
+   },
+   {
+    "s": "The term was first coined by Robert A.",
+    "mentions": []
+   },
+   {
+    "s": "The UCLA psychologist introduced the concept as an experience that makes learning more difficult, allowing students to form stronger connections.",
+    "mentions": []
+   },
+   {
+    "s": "The idea is that, as the task difficulty increases, learning also increases due to the way it challenges the learner to achieve their optimum performance.",
+    "mentions": []
+   },
+   {
+    "s": "The concept grew out of Bjork's work with members of the Bjork Learning and Forgetting Lab.",
+    "mentions": [
+     "p-robert-a-bjork"
+    ]
+   },
+   {
+    "s": "A model called the challenge point framework can also be used.",
+    "mentions": []
+   },
+   {
+    "s": "It is based on the relationship between task difficulty and the ability or the knowledge and skills of the learner.",
+    "mentions": []
+   },
+   {
+    "s": "This framework identifies the so-called optimal challenge point (OCP), where the learner obtains the greatest potential for learning.",
+    "mentions": []
+   },
+   {
+    "s": "A common theme between the methods that have proven to be most beneficial is that they all present difficulties and challenges to the learner.",
+    "mentions": []
+   },
+   {
+    "s": "Also known as the testing effect, retrieval practice uses testing as a training tactic.",
+    "mentions": [
+     "testing-effect"
+    ]
+   },
+   {
+    "s": "An example of this is flashcards, where a student will try to answer what is on the back of a card based on what is written on the front of a card (i.e. a word on the front and its definition on the back).",
+    "mentions": []
+   },
+   {
+    "s": "To improve, students need to receive feedback on their work; feedback could consist of the correct answers, a grade, comments, etc.",
+    "mentions": []
+   },
+   {
+    "s": "The spacing effect consists of repetitive studying while ensuring that there is a delay between repetitions.",
+    "mentions": [
+     "spacing-effect"
+    ]
+   },
+   {
+    "s": "One study found that early elementary school students performed better through distributed learning over time, as opposed to those who were taught using clumped, or massed studying schedules .",
+    "mentions": []
+   },
+   {
+    "s": "For example, instead of just rereading the material, testing oneself with flashcards will harness the testing effect.",
+    "mentions": [
+     "testing-effect"
+    ]
+   },
+   {
+    "s": "Students can also use the spacing effect and interleaving while studying.",
+    "mentions": [
+     "spacing-effect"
+    ]
+   },
+   {
+    "s": "They can also utilize the test-a-day method to enforce the testing effect, by requiring students to consistently recall information.",
+    "mentions": [
+     "testing-effect"
+    ]
+   },
+   {
+    "s": "Bahrick found that spaced post-study sessions promoted permastore for Spanish vocabulary, and likewise, Landauer and Ainslie found that the testing effect increased scores on the information over a year later.",
+    "mentions": [
+     "testing-effect"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dual-coding-theory",
+  "title": "Dual-coding theory",
+  "source_article": "Dual-coding theory",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "theory",
+  "desc": "Theory of cognition",
+  "zh_candidates": {
+   "zhwiki_title": "雙碼理論",
+   "wikidata_labels": {
+    "zh": "雙重編碼學說"
+   },
+   "wikidata_aliases": [
+    "雙碼理論",
+    "雙重編碼理論"
+   ]
+  },
+  "lead": "Dual coding theory is a theory of cognition that suggests that the mind processes information along two different channels; verbal and nonverbal. It was first hypothesized by Allan Paivio of the University of Western Ontario in the late 1960s. In developing this theory, Paivio used the idea that the formation of mental imagery aids learning through the picture superiority effect. According to Paivio, there are two ways a person could expand on learned material: verbal associations and imagery. Dual coding theory postulates that both sensory imagery and verbal information is used to represent information. Imagery and verbal information are processed differently and along distinct channels in the human mind, creating separate representations for information processed in each channel. The mental codes corresponding to these representations are used to organize incoming information that can be acted upon, stored, and retrieved for subsequent use. Both imagery and verbal codes can be used when recalling information. For example, say a person has stored the stimulus concept \"dog\" as both the word 'dog' and as the image (appearance, sound, smell, and other sensory information) of a dog. When asked to recall the stimulus, the person can retrieve either the word or the image individually, or both simultaneously. If the word is recalled, the image of the dog is not lost and can still be retrieved at a later point in time. The ability to …",
+  "sentences": [
+   {
+    "s": "It was first hypothesized by Allan Paivio of the University of Western Ontario in the late 1960s.",
+    "mentions": [
+     "p-allan-paivio"
+    ]
+   },
+   {
+    "s": "In developing this theory, Paivio used the idea that the formation of mental imagery aids learning through the picture superiority effect.",
+    "mentions": [
+     "p-allan-paivio"
+    ]
+   },
+   {
+    "s": "According to Paivio, there are two ways a person could expand on learned material: verbal associations and imagery.",
+    "mentions": [
+     "p-allan-paivio"
+    ]
+   },
+   {
+    "s": "Not enough research has been done to determine if words and images are the only way we remember items, and the theory would not hold true if another form of codes were discovered.",
+    "mentions": []
+   },
+   {
+    "s": "They represent something conceptually, and sometimes, arbitrarily, as opposed to perceptually.",
+    "mentions": []
+   },
+   {
+    "s": "Similar to the way a watch may represent information in the form of numbers to display the time, symbolic codes represent information in our mind in the form of arbitrary symbols, like words and combinations of words, to represent several ideas.",
+    "mentions": []
+   },
+   {
+    "s": "Only when we use it to represent this deeper concept does the letter \"x\" carry this type of meaning.",
+    "mentions": []
+   },
+   {
+    "s": "This theory has been applied to the use of multimedia presentations.",
+    "mentions": []
+   },
+   {
+    "s": "Because multimedia presentations require both spatial and verbal working memory, individuals dual code information presented and are more likely to recall the information when tested at a later date.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Paivio found that participants when shown a rapid sequence of pictures as well as a rapid sequence of words and later asked to recall the words and pictures, in any order, were better at recalling images.",
+    "mentions": [
+     "p-allan-paivio"
+    ]
+   },
+   {
+    "s": "These results supported Paivio's hypothesis that verbal information is processed differently from visual information and that verbal information was superior to visual information when sequential order was also required for the memory task.",
+    "mentions": [
+     "p-allan-paivio"
+    ]
+   },
+   {
+    "s": "Working memory as proposed by Alan Baddeley includes a two-part processing system with a visuospatial sketchpad and a phonological loop which essentially maps to Paivio's theory.",
+    "mentions": [
+     "p-alan-baddeley",
+     "p-allan-paivio",
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Paivio's work has implications for literacy, visual mnemonics, idea generation, HPT, human factors, interface design, as well as the development of educational materials among others.",
+    "mentions": [
+     "p-allan-paivio"
+    ]
+   },
+   {
+    "s": "It also has implications for, and counterparts in, cognitive sciences and computational cognitive modeling (in the form of dual process cognitive models and so on).",
+    "mentions": []
+   },
+   {
+    "s": "First, functional magnetic resonance imaging (fMRI) is used to measure cerebral blood flow, which allows researchers to identify the amount of glucose and oxygen being consumed by a specific part of the brain, with an increase in blood flow providing a measure of brain activity.",
+    "mentions": []
+   },
+   {
+    "s": "John Anderson and Gordon Bower proposed an alternative method – the propositional theory – of how knowledge is mentally represented.",
+    "mentions": []
+   },
+   {
+    "s": "This theory states that images occur as a result of other cognitive processes because knowledge is not represented in the form of images, words, or symbols.",
+    "mentions": []
+   },
+   {
+    "s": "This type of model allows for both feed forward and its reverse.",
+    "mentions": []
+   }
+  ]
+ },
+ {
+  "id": "e-learning-theory",
+  "title": "E-learning (theory)",
+  "source_article": "E-learning (theory)",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "theory",
+  "desc": "Cognitive science principles of effective multimedia learning",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "E-learning theory describes the cognitive science principles of effective multimedia learning using electronic educational technology.",
+  "sentences": [
+   {
+    "s": "E-learning theory describes the cognitive science principles of effective multimedia learning using electronic educational technology.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "In recent applications, digital learning platforms have leveraged multimedia instructional design principles to facilitate effective online learning.",
+    "mentions": [
+     "educational-technology",
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "A prime example includes e-learning platforms that offer users a balanced combination of visual and textual content, segmenting information and enabling user-paced learning.",
+    "mentions": []
+   },
+   {
+    "s": "This approach is particularly advantageous in virtual learning environments (VLEs), where well-designed multimedia tools can replicate or even enhance traditional classroom dynamics by incorporating interactive elements, such as quizzes and visual aids, to manage cognitive load and reinforce learning.",
+    "mentions": [
+     "cognitive-load",
+     "distance-education",
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "This may be unlikely given the range of learning preferences and teaching styles, the potential ways technology can be implemented, and how educational technology itself is changing.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Various pedagogical approaches or learning theories may be considered in designing and interacting with e-learning programs.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Role-playing and application to on-the-job settings.",
+    "mentions": []
+   },
+   {
+    "s": "Pask's theory that learning occurs through conversations about a subject which in turn helps to make knowledge explicit, has an obvious application to learning within a  VLE.",
+    "mentions": []
+   },
+   {
+    "s": "Salmon developed a five-stage model of e-learning and e-moderating that for some time has had a major influence where online courses and online discussion forums have been used.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Her model does not easily transfer to other contexts (she developed it with experience from an Open University distance learning course).",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "Self-regulated learning refers to several concepts that play major roles in learning and which have significant relevance in e-learning. explains that in order to develop self-regulation, learning courses should offer opportunities for students to practice strategies and skills by themselves.",
+    "mentions": [
+     "self-regulated-learning"
+    ]
+   },
+   {
+    "s": "E-learning literature identifies an ecology of concepts from a bibliometric study were identified the most used concepts associated with the use of computers in learning contexts, e.g., computer-assisted instruction (CAI), computer-assisted learning (CAL), computer-based education (CBE), e-learning, learning management systems (LMS), self-directed learning (SDL), and massive open online courses (MOOC).",
+    "mentions": [
+     "educational-technology",
+     "massive-open-online-course"
+    ]
+   },
+   {
+    "s": "These concepts are yet to be studied in scientific research and stand in contrast to MOOCs.",
+    "mentions": [
+     "massive-open-online-course"
+    ]
+   },
+   {
+    "s": "When virtual and physical environments were designed so that the same learning theories were employed by the students, (Physical Engagement, Cognitive Load, Embodied Encoding, Embodied Schemas, and Conceptual Salience), differences in post-test performance did not lie between physical vs. virtual, but instead in how the environment was designed to support the particular learning theory.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "These findings suggest that as long as virtual learning environments are well designed and able to emulate the most important aspects of the physical environment that they are intended to replicate or enhance, research that has been previously applied to physical models or environments can also be applied to virtual ones.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "These virtual learning environments – once developed – can present cost-effective solutions to learning, concerning time invested in setting up, use, and iterative use.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "The communication element, in particular, was highlighted as the least satisfactory part of the training, by which many teachers meant the use of a VLE and discussion forums to deliver online training (Leask 2002).",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Technical support for online learning, lack of access to hardware, poor monitoring of teacher progress, and a lack of support by online tutors were just some of the issues raised by the asynchronous online delivery of training (Davies 2004).",
+    "mentions": [
+     "educational-technology"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "forgetting-curve",
+  "title": "Forgetting curve",
+  "source_article": "Forgetting curve",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "concept",
+  "desc": "Decline of memory retention in time",
+  "zh_candidates": {
+   "zhwiki_title": "遗忘曲线",
+   "wikidata_labels": {
+    "zh": "遗忘曲线"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "The Ebbinghaus forgetting curve measures the decline of memory retention across time, showing how information is lost when there is no attempt to retain it. A related concept is the strength of memory that refers to the durability that memory traces in the brain. The stronger the memory, the longer period of time that a person is able to recall it. A typical graph of the forgetting curve purports to show that humans tend to halve their memory of newly learned knowledge in a matter of days or weeks unless they consciously review the learned material. The forgetting curve supports one of the seven kinds of memory failure discussed in The Seven Sins of Memory: transience, which is the process of forgetting what occurs with the passage of time.",
+  "sentences": [
+   {
+    "s": "The Ebbinghaus forgetting curve measures the decline of memory retention across time, showing how information is lost when there is no attempt to retain it.",
+    "mentions": [
+     "p-hermann-ebbinghaus"
+    ]
+   },
+   {
+    "s": "From 1880 to 1885, Hermann Ebbinghaus ran a limited, incomplete study on himself and published his hypothesis in 1885 as Über das Gedächtnis (later translated into English as Memory: A Contribution to Experimental Psychology).",
+    "mentions": [
+     "p-hermann-ebbinghaus"
+    ]
+   },
+   {
+    "s": "Ebbinghaus studied the memorisation of nonsense syllables, such as \"WID\" and \"ZOF\" (CVCs or Consonant–Vowel–Consonant) by repeatedly testing himself after various time periods and recording the results.",
+    "mentions": [
+     "p-hermann-ebbinghaus"
+    ]
+   },
+   {
+    "s": "Ebbinghaus investigated the rate of forgetting, but not the effect of spaced repetition on the increase in retrievability of memories.",
+    "mentions": [
+     "p-hermann-ebbinghaus",
+     "spaced-repetition"
+    ]
+   },
+   {
+    "s": "Ebbinghaus's publication also included an equation to approximate his forgetting curve:",
+    "mentions": [
+     "p-hermann-ebbinghaus"
+    ]
+   },
+   {
+    "s": "In 2015, an attempt to replicate the forgetting curve with one study subject has shown the experimental results similar to Ebbinghaus's original data.",
+    "mentions": [
+     "p-hermann-ebbinghaus"
+    ]
+   },
+   {
+    "s": "Ebbinghaus's experiment has significantly contributed to experimental psychology.",
+    "mentions": [
+     "p-hermann-ebbinghaus"
+    ]
+   },
+   {
+    "s": "Since his introduction of nonsense syllables, a large number of experiments in experimental psychology has been based on highly controlled artificial stimuli.",
+    "mentions": []
+   },
+   {
+    "s": "Hermann Ebbinghaus hypothesized that the speed of forgetting depends on a number of factors such as the difficulty of the learned material (e.g. how meaningful it is), its representation and other physiological factors such as stress and sleep.",
+    "mentions": [
+     "p-hermann-ebbinghaus"
+    ]
+   },
+   {
+    "s": "repetition based on active recall (especially spaced repetition).",
+    "mentions": [
+     "spaced-repetition",
+     "testing-effect"
+    ]
+   },
+   {
+    "s": "Later research also suggested that, other than the two factors Ebbinghaus proposed, higher original learning would also produce slower forgetting.",
+    "mentions": [
+     "p-hermann-ebbinghaus"
+    ]
+   },
+   {
+    "s": "Some memories remain free from the detrimental effects of interference and do not necessarily follow the typical forgetting curve as various noise and outside factors influence what information would be remembered.",
+    "mentions": []
+   },
+   {
+    "s": "Many equations have since been proposed to approximate forgetting, perhaps the simplest being an exponential curve described by the equation",
+    "mentions": []
+   }
+  ]
+ },
+ {
+  "id": "information-processing-theory",
+  "title": "Information processing theory",
+  "source_article": "Information processing theory",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "theory",
+  "desc": "Approach to the study of cognitive development",
+  "zh_candidates": {
+   "zhwiki_title": "訊息處理理論",
+   "wikidata_labels": {
+    "zh-cn": "Information processing theory",
+    "zh": "信息處理理論"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Information processing theory is the approach to the study of cognitive development evolved out of the American experimental tradition in psychology. Developmental psychologists who adopt the information processing perspective account for mental development in terms of maturational changes in basic components of a child's mind. The theory is based on the idea that humans process the information they receive, rather than merely responding to stimuli. This perspective uses an analogy to consider how the mind works like a computer. In this way, the mind functions like a biological computer responsible for analyzing information from the environment. According to the standard information-processing model for mental development, the mind's machinery includes attention mechanisms for bringing information in, working memory for actively manipulating information, and long-term memory for passively holding information so that it can be used in the future. This theory addresses how as children grow, their brains likewise mature, leading to advances in their ability to process and respond to the information they received through their senses. The theory emphasizes a continuous pattern of development, in contrast with cognitive-developmental theorists such as Jean Piaget's theory of cognitive development that thought development occurs in stages at a time.",
+  "sentences": [
+   {
+    "s": "According to the standard information-processing model for mental development, the mind's machinery includes attention mechanisms for bringing information in, working memory for actively manipulating information, and long-term memory for passively holding information so that it can be used in the future.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "The theory emphasizes a continuous pattern of development, in contrast with cognitive-developmental theorists such as Jean Piaget's theory of cognitive development that thought development occurs in stages at a time.",
+    "mentions": [
+     "p-jean-piaget",
+     "piaget-s-theory-of-cognitive-development"
+    ]
+   },
+   {
+    "s": "While in the short-term memory or working memory, the mind is able to use the information to address its surroundings.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "The central executive can pull information from the long-term memory back to the working memory for its use.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "George Armitage Miller discovered the short-term memory can only hold 7 (plus or minus two) things at once.",
+    "mentions": [
+     "p-george-armitage-miller"
+    ]
+   },
+   {
+    "s": "Another useful technique advised by George Miller is recoding.",
+    "mentions": [
+     "p-george-armitage-miller"
+    ]
+   },
+   {
+    "s": "A successful method of recoding is chunking.",
+    "mentions": [
+     "chunking-psychology"
+    ]
+   },
+   {
+    "s": "Chunking is used to group together pieces of information.",
+    "mentions": [
+     "chunking-psychology"
+    ]
+   },
+   {
+    "s": "This concept is similar to metacognition.",
+    "mentions": [
+     "metacognition"
+    ]
+   },
+   {
+    "s": "George Armitage Miller was one of the founders of the field of psychology known as cognition.",
+    "mentions": [
+     "p-george-armitage-miller"
+    ]
+   },
+   {
+    "s": "He researched the capacity of the working memory, discovering that people can only hold up to 7 plus or minus 2 items.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "He also created the term chunking when explaining how to make the most of our short-term memory.",
+    "mentions": [
+     "chunking-psychology"
+    ]
+   },
+   {
+    "s": "Atkinson and Richard Shiffrin.",
+    "mentions": [
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "The Atkinson–Shiffrin memory model was proposed in 1968 by Richard C.",
+    "mentions": [
+     "atkinsonshiffrin-memory-model",
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "Atkinson and Richard Shiffrin.",
+    "mentions": [
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "Baddeley and Hitch introduced the model of working memory in 1974.",
+    "mentions": [
+     "p-alan-baddeley",
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Later Alan Baddeley added a fourth element to the working memory model called the episodic buffer.",
+    "mentions": [
+     "p-alan-baddeley",
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Increases in the knowledge base or the ability to remember more items in working memory are examples of quantitative changes, as well as increases in the strength of connected cognitive associations (Miller, 2011).",
+    "mentions": [
+     "p-george-armitage-miller",
+     "working-memory"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "levels-of-processing-model",
+  "title": "Levels of processing model",
+  "source_article": "Levels of processing model",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "theory",
+  "desc": "Psychological model of memory",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "處理深度效應"
+   },
+   "wikidata_aliases": [
+    "處理難度效應"
+   ]
+  },
+  "lead": "The levels of processing model, created by Fergus I. M. Craik and Robert S. Lockhart in 1972, describes memory recall of stimuli as a function of the depth of mental processing, where deeper levels of processing produce more elaborate and stronger memory than more shallow levels of processing. Shallow processing (e.g., processing based on phonemic and orthographic components) leads to a fragile memory trace that is susceptible to rapid decay. Conversely, deep processing (e.g., semantic processing) results in a more durable memory trace. There are three levels of processing in this model. Structural or visual processing involves remembering only the physical quality of the word (e.g. how the word is spelled and how letters look). Phonemic processing includes remembering the word by the way it sounds (e.g. the word tall rhymes with fall). Lastly, in semantic processing, individuals encode the meaning of the word with another word that is similar or has similar meaning. Once the word is perceived, the brain allows for a deeper processing. This theory contradicts the multi-store Atkinson-Shiffrin memory model which represents memory strength as being continuously variable, the assumption being that rehearsal always improves long-term memory. They argued that rehearsal that consists simply of repeating previous analyses (maintenance rehearsal) does not enhance long-term memory. In a study from 1975 (Craik and Tulving) participants were given a list of 60 words. Each word was presented along …",
+  "sentences": [
+   {
+    "s": "Lockhart in 1972, describes memory recall of stimuli as a function of the depth of mental processing, where deeper levels of processing produce more elaborate and stronger memory than more shallow levels of processing.",
+    "mentions": []
+   },
+   {
+    "s": "Shallow processing (e.g., processing based on phonemic and orthographic components) leads to a fragile memory trace that is susceptible to rapid decay.",
+    "mentions": []
+   },
+   {
+    "s": "Phonemic processing includes remembering the word by the way it sounds (e.g. the word tall rhymes with fall).",
+    "mentions": []
+   },
+   {
+    "s": "This theory contradicts the multi-store Atkinson-Shiffrin memory model which represents memory strength as being continuously variable, the assumption being that rehearsal always improves long-term memory.",
+    "mentions": [
+     "atkinsonshiffrin-memory-model"
+    ]
+   },
+   {
+    "s": "In a study from 1975 (Craik and Tulving) participants were given a list of 60 words.",
+    "mentions": [
+     "p-fergus-i-m-craik"
+    ]
+   },
+   {
+    "s": "A stimulus will have a higher recall value if it is highly compatible with preexisting semantic structures (Craik, 1972).",
+    "mentions": [
+     "p-fergus-i-m-craik"
+    ]
+   },
+   {
+    "s": "According to semantic network theories, this is because such a stimulus will have many connections to other encoded memories, which are activated based on closeness in semantic network structure.",
+    "mentions": []
+   },
+   {
+    "s": "Levels of processing have been an integral part of learning about memory.",
+    "mentions": []
+   },
+   {
+    "s": "Implicit memory tests, in contrast with explicit memory tests, measure the recall value of a particular stimulus based on later performance on stimulus-related tasks.",
+    "mentions": []
+   },
+   {
+    "s": "Damage to the hippocampus produces an inability to form or retrieve new long-term memories, but the ability to maintain and reproduce a small subset of information over the short term is typically preserved.",
+    "mentions": []
+   },
+   {
+    "s": "Memory encoding strength derived from higher levels-of-processing appears to be conserved despite other losses in memory function with age.",
+    "mentions": []
+   },
+   {
+    "s": "Several studies show that, in older individuals, the ability to process semantically in contrast with non-semantically is improved by this disparity.",
+    "mentions": []
+   }
+  ]
+ },
+ {
+  "id": "meaningful-learning",
+  "title": "Meaningful learning",
+  "source_article": "Meaningful learning",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "theory",
+  "desc": "Learning methodology",
+  "zh_candidates": {
+   "zhwiki_title": "有意义学习",
+   "wikidata_labels": {
+    "zh-hant": "意義學習",
+    "zh-cn": "意义学习",
+    "zh-hans": "意义学习",
+    "zh": "意义学习"
+   },
+   "wikidata_aliases": [
+    "有意义学习"
+   ]
+  },
+  "lead": "Meaningful learning refers to the act of higher order thinking and development through intellectual engagement that uses pattern recognition and concept association. It can include—but is not limited to—critical and creative thinking, inquiry, problem solving, critical discourse, and metacognitive skills. The concept and theory behind meaningful learning contends that information must be completely understood to such a degree that it can be used to make connections with other previously known knowledge aiding in further understanding. Since information is stored in a network of connections, it can be accessed from multiple starting points depending on the context of recall. Meaningful learning is often contrasted with rote learning, a method in which information is memorized sometimes without elements of understanding or relation to other objects or situations. A real-world example of a concept the learner has learned is an instance of meaningful learning.",
+  "sentences": [
+   {
+    "s": "It can include—but is not limited to—critical and creative thinking, inquiry, problem solving, critical discourse, and metacognitive skills.",
+    "mentions": [
+     "metacognition"
+    ]
+   },
+   {
+    "s": "Meaningful learning is often contrasted with rote learning, a method in which information is memorized sometimes without elements of understanding or relation to other objects or situations.",
+    "mentions": []
+   },
+   {
+    "s": "It may encourage the learner to understand the information presented and will assist with active learning techniques to aid their understanding.",
+    "mentions": [
+     "active-learning"
+    ]
+   },
+   {
+    "s": "Similar types of learning include active learning, deeper learning, and integrative learning.",
+    "mentions": [
+     "active-learning"
+    ]
+   },
+   {
+    "s": "Ausubel (1967:10) focused on meaningful learning as \"a clearly articulated and precisely differentiated conscious experience that emerges when potentially meaningful signs, symbols, concepts, or propositions are related to and incorporated within a given individual's cognitive structure\" (Takač 2008, p.",
+    "mentions": [
+     "p-david-ausubel"
+    ]
+   },
+   {
+    "s": "Active: The learner must cognitively engage with the presented information using an appropriate learning style.",
+    "mentions": [
+     "learning-styles"
+    ]
+   },
+   {
+    "s": "The learner must conduct and regulate their own learning process as well as make decisions on how to organize the mental model.",
+    "mentions": [
+     "schema-psychology"
+    ]
+   },
+   {
+    "s": "Goal-Oriented: An outcome or expectation should be worked by the learner.",
+    "mentions": [
+     "goal-orientation"
+    ]
+   },
+   {
+    "s": "Provided that these principles are followed, information becomes part of a hierarchically organized system in the mind.",
+    "mentions": []
+   },
+   {
+    "s": "As a note, there are those who view it as unfair to cluster meaningful learning in with, what some view as indefensible, theories such as learning styles theories (Davis & Francis, 2023).",
+    "mentions": [
+     "learning-styles"
+    ]
+   },
+   {
+    "s": "Type of learning material: In general, pictorial and literary information is learned much quicker than numerical and nonsense information.",
+    "mentions": []
+   },
+   {
+    "s": "This is because it is much easier to continuously build on concepts the learner already understands.",
+    "mentions": []
+   },
+   {
+    "s": "If meaningful learning is occurring, then the learner is fully engaged; the brain can then organize the information based on what it relates to; this creates the associations that help us learn more and understand better by making connections.",
+    "mentions": []
+   },
+   {
+    "s": "Learners who are able to use this method of learning, as opposed to rote learning, are able to solve problems easier due to their capacity to apply their knowledge.",
+    "mentions": []
+   },
+   {
+    "s": "Ausubel criticized educators for over-relying on teacher-centered instruction, as opposed to student-centered instruction.",
+    "mentions": [
+     "p-david-ausubel",
+     "student-centered-learning"
+    ]
+   },
+   {
+    "s": "Within the cognitive theory of learning, based on the theory of human information processing, there are 3 core processes of learning: how knowledge is developed, how new knowledge is integrated into an existing cognitive system, and how knowledge becomes automatic.",
+    "mentions": []
+   },
+   {
+    "s": "Having another person challenge an idea can also aid in meaningful learning.",
+    "mentions": []
+   },
+   {
+    "s": "Online learning environments should be designed to allow for reflection, collaboration, and the contextualization of information.",
+    "mentions": [
+     "educational-technology"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "metacognition",
+  "title": "Metacognition",
+  "source_article": "Metacognition",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "concept",
+  "desc": "Self-awareness about thinking, higher-order thinking skills",
+  "zh_candidates": {
+   "zhwiki_title": "後設認知",
+   "wikidata_labels": {
+    "zh-hans": "后设认知",
+    "zh-hant": "後設認知",
+    "zh-hk": "後設認知",
+    "zh": "後設認知"
+   },
+   "wikidata_aliases": [
+    "元认知"
+   ]
+  },
+  "lead": "Metacognition is an awareness of one's thought processes and an understanding of the patterns behind them. In simple terms it is \"to think about one's own thinking\". The term comes from the root word meta, meaning \"beyond\", or \"on top of\". Metacognition can take many forms, such as reflecting on one's ways of thinking, and knowing when and how oneself and others use particular strategies for problem-solving. There are generally two components of metacognition: (1) cognitive conceptions and (2) a cognitive regulation system. Research has shown that both components of metacognition play key roles in metaconceptual knowledge and learning. Metamemory, defined as knowing about memory and mnemonic strategies, is an important aspect of metacognition. Writings on metacognition date back at least as far as two works by the Greek philosopher Aristotle (384–322 BC): On the Soul and the Parva Naturalia.",
+  "sentences": [
+   {
+    "s": "Flavell defined metacognition as knowledge about cognition and control of cognition.",
+    "mentions": [
+     "p-john-h-flavell"
+    ]
+   },
+   {
+    "s": "In the domain of experimental psychology, an influential distinction in metacognition (proposed by T.",
+    "mentions": []
+   },
+   {
+    "s": "Dunlosky, Serra, and Baker (2007) covered this distinction in a review of metamemory research that focused on how findings from this domain can be applied to other areas of applied research.",
+    "mentions": []
+   },
+   {
+    "s": "In the domain of cognitive neuroscience, metacognitive monitoring and control have been viewed as a function of the prefrontal cortex, which receives (monitors) sensory signals from other cortical regions and implements control using feedback loops (see chapters by Schwartz & Bacon and Shimamura, in Dunlosky & Bjork, 2008).",
+    "mentions": [
+     "p-robert-a-bjork"
+    ]
+   },
+   {
+    "s": "Metacognition includes at least three different types of metacognitive awareness when considering metacognitive knowledge:",
+    "mentions": []
+   },
+   {
+    "s": "Declarative knowledge: refers to knowledge about oneself as a learner and about what factors can influence one's performance.",
+    "mentions": []
+   },
+   {
+    "s": "This type of knowledge is displayed as heuristics and strategies.",
+    "mentions": []
+   },
+   {
+    "s": "These types of metacognitive knowledge also include:",
+    "mentions": []
+   },
+   {
+    "s": "Task knowledge (procedural knowledge), which is how one perceives the difficulty of a task, including the content, length, and type of assignment.",
+    "mentions": []
+   },
+   {
+    "s": "These can foster pervasive learned helplessness and impair the formation of executive functions, negatively affecting an individual's quality of life.",
+    "mentions": [
+     "learned-helplessness"
+    ]
+   },
+   {
+    "s": "However, individuals have less information about the people they are judging; therefore, judging others tends to be more inaccurate, an effect called the fundamental attribution error.",
+    "mentions": [
+     "attribution-psychology"
+    ]
+   },
+   {
+    "s": "An example of the interaction between social metacognition and self-concept can be found in examining implicit theories about the self.",
+    "mentions": [
+     "self-concept"
+    ]
+   },
+   {
+    "s": "Entity theorists are susceptible to learned helplessness because they may feel that circumstances are beyond their control (i.e., there's nothing that could have been done to make things better), and thus they may give up easily.",
+    "mentions": [
+     "learned-helplessness"
+    ]
+   },
+   {
+    "s": "That is, they were more likely to select the high-risk option if they answered correctly in the working memory task, but selected the low-risk option if they failed in the memory task.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Similarly, the monkeys were more likely to choose a high-risk confidence judgment before answering correctly in a working memory task and tended to choose the low-risk option before providing an incorrect response.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Metacognitive-like processes are especially ubiquitous when it comes to the discussion of self-regulated learning.",
+    "mentions": [
+     "self-regulated-learning"
+    ]
+   },
+   {
+    "s": "At a professional level, this has led to emphasis on the development of reflective practice, particularly in the education and health-care professions.",
+    "mentions": [
+     "reflective-practice"
+    ]
+   },
+   {
+    "s": "This new development has been much related to Flavell (1979), where the notion of metacognition is elaborated within a tripartite theoretical framework.",
+    "mentions": [
+     "p-john-h-flavell"
+    ]
+   }
+  ]
+ }
+]

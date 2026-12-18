@@ -1,0 +1,682 @@
+[
+  {
+    "id": "understanding-by-design",
+    "zh": "追求理解的教学设计",
+    "zh_alt": ["理解为先的教学设计", "理解性教学设计", "重理解的課程設計", "重視理解的課程設計"],
+    "type": "theory",
+    "lane": "instructional",
+    "year": 1998,
+    "year_basis": "text",
+    "proposers": ["new:Grant Wiggins"],
+    "def_zh": "从期望的理解结果出发，先确定评估证据再规划学习活动的逆向课程设计框架。",
+    "def_en": "A backward-design framework for curriculum planning that begins with the understandings students should reach, then defines assessment evidence, and finally plans instruction.",
+    "relations": [
+      {
+        "target": "instructional-design",
+        "type": "related",
+        "note_zh": "UbD是为课程单元、表现性评估和课堂教学而设计的课程设计理论",
+        "quote_start": "Understanding by Design, or UbD, is an educational theory",
+        "conf": "medium"
+      }
+    ],
+    "flag": "thin text (lead + 2 sentences, no node mentions); co-author Jay McTighe omitted from proposers (no confirmed enwiki article)"
+  },
+  {
+    "id": "universal-design-for-learning",
+    "zh": "通用学习设计",
+    "zh_alt": ["学习通用设计", "全方位课程设计", "全方位學習設計", "通用設計學習"],
+    "type": "pedagogy",
+    "lane": "instructional",
+    "year": null,
+    "year_basis": "knowledge",
+    "proposers": ["new:David H. Rose"],
+    "def_zh": "以多元表征、多元表达和多元参与为原则，从设计之初就满足所有学习者差异的课程框架。",
+    "def_en": "A framework for designing flexible curricula from the outset, giving learners multiple ways to engage, to take in information, and to show what they know.",
+    "relations": [
+      {
+        "target": "progressive-education",
+        "type": "builds_on",
+        "note_zh": "CAST研究者借鉴神经科学和进步主义教育理论来制定UDL原则",
+        "quote_start": "However, recognizing that the UD principles created to guide",
+        "conf": "high"
+      },
+      {
+        "target": "learning-styles",
+        "type": "related",
+        "note_zh": "UDL为照顾学生多样的学习风格和兴趣提供课程框架",
+        "quote_start": "UDL provides educators with the framework for an educational",
+        "conf": "medium"
+      }
+    ],
+    "flag": "year null: text says only 'in the 1990s' (key book Rose & Meyer 2002); enwiki title for David H. Rose unverified; Vygotsky and Bloom named as influences but no specific node"
+  },
+  {
+    "id": "adaptive-learning",
+    "zh": "自适应学习",
+    "zh_alt": ["适应性学习", "自适应教学", "自適應學習", "適性學習"],
+    "type": "pedagogy",
+    "lane": "edtech",
+    "year": null,
+    "year_basis": "knowledge",
+    "proposers": [],
+    "def_zh": "利用算法和人工智能，依据学习者的作答与表现动态调整内容和活动以实现个性化的教学方法。",
+    "def_en": "A technology-based method in which software uses learners' responses to continuously adjust content, sequence and activities, personalizing instruction for each student at scale.",
+    "relations": [
+      {
+        "target": "distance-education",
+        "type": "related",
+        "note_zh": "自适应学习系统可在互联网上实施，用于远程学习与小组协作",
+        "quote_start": "Adaptive learning systems can be implemented on the Internet",
+        "conf": "high"
+      },
+      {
+        "target": "intelligent-tutoring-system",
+        "type": "related",
+        "note_zh": "早期自适应学习系统的发展记载于《智能导学系统》一书",
+        "quote_start": "Several other adaptive learning systems followed within five years,",
+        "conf": "medium"
+      },
+      {
+        "target": "learning-styles",
+        "type": "related",
+        "note_zh": "早期系统尝试依据用户学习风格调整，但受成本与界面等限制",
+        "quote_start": "Early efforts focused on creating systems that adjusted to",
+        "conf": "medium"
+      },
+      {
+        "target": "instructional-scaffolding",
+        "type": "related",
+        "note_zh": "新一代远程学习系统借助“认知支架”按学生能力自适应调整",
+        "quote_start": "The latest generation of distance learning systems take into",
+        "conf": "medium"
+      }
+    ],
+    "flag": "year null: no clear founding date (first adaptive tutoring systems c.1970)"
+  },
+  {
+    "id": "blended-learning",
+    "zh": "混合式学习",
+    "zh_alt": ["混合学习", "混合式教学", "混成學習", "混合式學習"],
+    "type": "pedagogy",
+    "lane": "edtech",
+    "year": 1999,
+    "year_basis": "knowledge",
+    "proposers": [],
+    "def_zh": "把在线资源和线上互动与面对面课堂教学结合，并让学生对学习时间、地点或进度有一定自主权的教学方式。",
+    "def_en": "An approach that mixes online materials and interaction with in-person classroom teaching, letting students partly decide when, where, and how fast they learn.",
+    "relations": [
+      {
+        "target": "educational-technology",
+        "type": "related",
+        "note_zh": "混合式学习又称技术中介教学，结合在线资源与面授课堂",
+        "quote_start": "Blended learning or hybrid learning, also known as technology-mediated",
+        "conf": "medium"
+      },
+      {
+        "target": "collaborative-learning",
+        "type": "related",
+        "note_zh": "支持者认为混合式学习能同时促进独立学习与协作学习体验",
+        "quote_start": "Proponents of blended learning argue that incorporating the",
+        "conf": "medium"
+      }
+    ],
+    "flag": "year 1999 = earliest documented use of the term (text: concepts from the 1960s, term late 1990s); link to distance education left to the distance-education node (has_concept) to avoid a duplicate inverse edge"
+  },
+  {
+    "id": "community-of-inquiry",
+    "zh": "探究社区",
+    "zh_alt": ["探究共同体", "探究社群", "探究社區", "探究團體"],
+    "type": "theory",
+    "lane": "edtech",
+    "year": 2000,
+    "year_basis": "knowledge",
+    "proposers": [],
+    "def_zh": "源于实用主义的共同探究观；在线教育中指以社会存在、认知存在和教学存在解释深度学习的框架。",
+    "def_en": "Originally a pragmatist idea that knowledge is built through shared inquiry; in online education, a framework explaining learning through social, cognitive and teaching presence.",
+    "relations": [
+      {
+        "target": "distance-education",
+        "type": "applied_as",
+        "note_zh": "李普曼和杜威的思想被扩展应用于在线学习情境（1996年阿尔伯塔大学项目）",
+        "quote_start": "Lipman's and Dewey's ideas were expanded and applied to",
+        "conf": "high"
+      }
+    ],
+    "flag": "article is mainly the Peirce/Dewey/Lipman philosophical concept; the online CoI framework this edtech node likely means (Garrison, Anderson & Archer 2000; Alberta project from 1996 per text) is only touched on. Year = framework; proposers left empty (Peirce and Dewey originated the general concept)"
+  },
+  {
+    "id": "computer-supported-collaborative-learning",
+    "zh": "计算机支持的协作学习",
+    "zh_alt": ["计算机支持协作学习", "电脑支援协作学习", "電腦支援協作學習", "電腦支援合作學習"],
+    "type": "pedagogy",
+    "lane": "edtech",
+    "year": 1989,
+    "year_basis": "knowledge",
+    "proposers": [],
+    "def_zh": "以计算机和网络为中介，学习者通过社会互动共享信息、共同建构知识的协作学习方式。",
+    "def_en": "Group learning mediated by computers and networks, where learners co-construct knowledge through shared online spaces and tools, either in real time or asynchronously.",
+    "relations": [
+      {
+        "target": "collaborative-learning",
+        "type": "related",
+        "note_zh": "CSCL与协作学习及计算机支持的协同工作相关",
+        "quote_start": "It is related to collaborative learning and Computer",
+        "conf": "high"
+      },
+      {
+        "target": "social-constructivism",
+        "type": "builds_on",
+        "note_zh": "许多CSCL环境基于社会建构主义，强调经计算机中介互动共建知识",
+        "quote_start": "Based on social constructivist views of learning, many CSCL",
+        "conf": "high"
+      },
+      {
+        "target": "zone-of-proximal-development",
+        "type": "builds_on",
+        "note_zh": "维果茨基的最近发展区是CSCL协作认识论的关键要素之一",
+        "quote_start": "The second key element is what Vygotsky called the",
+        "conf": "medium"
+      },
+      {
+        "target": "distributed-cognition",
+        "type": "builds_on",
+        "note_zh": "分布式认知被列为CSCL的理论基础之一",
+        "quote_start": "Other learning theories that provide a foundation for CSCL",
+        "conf": "high"
+      },
+      {
+        "target": "situated-learning",
+        "type": "builds_on",
+        "note_zh": "情境学习被列为CSCL的理论基础之一",
+        "quote_start": "Other learning theories that provide a foundation for CSCL",
+        "conf": "high"
+      },
+      {
+        "target": "cognitive-apprenticeship",
+        "type": "builds_on",
+        "note_zh": "认知学徒制被列为CSCL的理论基础之一",
+        "quote_start": "Other learning theories that provide a foundation for CSCL",
+        "conf": "high"
+      },
+      {
+        "target": "problem-based-learning",
+        "type": "builds_on",
+        "note_zh": "基于问题的学习被列为CSCL的理论基础之一",
+        "quote_start": "Other learning theories that provide a foundation for CSCL",
+        "conf": "medium"
+      }
+    ],
+    "flag": "year 1989 = Maratea workshop that named the field; 'Vygotsky's social learning theory' (S5) is not Bandura's social-learning-theory node, so skipped"
+  },
+  {
+    "id": "connectivism",
+    "zh": "联通主义",
+    "zh_alt": ["关联主义", "连通主义", "聯通主義", "連結主義"],
+    "type": "theory",
+    "lane": "edtech",
+    "year": 2004,
+    "year_basis": "text",
+    "proposers": ["p-george-siemens", "p-stephen-downes"],
+    "def_zh": "认为知识分布在由人和资源构成的网络中、学习即建立并穿行于网络连接的数字时代学习理论。",
+    "def_en": "A digital-age learning theory holding that knowledge is distributed across networks of people and resources, so learning means forming, navigating and maintaining useful connections.",
+    "relations": [
+      {
+        "target": "constructivism-philosophy-of-education",
+        "type": "contrasts",
+        "note_zh": "联通主义认为学习可存在于个体之外的网络中，以此区别于建构主义",
+        "quote_start": "What sets connectivism apart from theories such as constructivism",
+        "conf": "high"
+      },
+      {
+        "target": "zone-of-proximal-development",
+        "type": "related",
+        "note_zh": "联通主义被认为与维果茨基的最近发展区有相似之处",
+        "quote_start": "Connectivism has similarities with Vygotsky's zone of proximal development",
+        "conf": "high"
+      },
+      {
+        "target": "activity-theory",
+        "type": "related",
+        "note_zh": "联通主义被认为与恩格斯托姆的活动理论有相似之处",
+        "quote_start": "Connectivism has similarities with Vygotsky's zone of proximal development",
+        "conf": "high"
+      },
+      {
+        "target": "experiential-learning",
+        "type": "is_a",
+        "note_zh": "联通主义被视为一种体验式学习，重行动与经验而非命题知识",
+        "quote_start": "At its core, connectivism is a form of experiential",
+        "conf": "high"
+      },
+      {
+        "target": "distributed-cognition",
+        "type": "related",
+        "note_zh": "批评者指出联通主义缺少与社会分布式认知等先前理论的比较",
+        "quote_start": "The lack of comparative literature reviews in Connectivism papers",
+        "conf": "medium"
+      }
+    ],
+    "flag": "关联主义 is an equally common (earlier) mainland name; MOOC link left to the MOOC node (builds_on) to avoid a duplicate inverse edge"
+  },
+  {
+    "id": "diffusion-of-innovations",
+    "zh": "创新扩散理论",
+    "zh_alt": ["創新擴散理論", "創新傳布理論", "创新的扩散", "创新扩散模型"],
+    "type": "theory",
+    "lane": "edtech",
+    "year": 1962,
+    "year_basis": "text",
+    "proposers": ["p-everett-rogers"],
+    "def_zh": "说明新观念与新技术如何在社会群体中传播，并刻画采纳者类型、采纳决策阶段及影响采纳速度的创新特征的理论。",
+    "def_en": "A theory of how new practices and technologies spread through a community, describing adopter categories, stages of the adoption decision, and innovation traits that speed or slow uptake.",
+    "relations": [],
+    "flag": "no other map nodes named in the text, so no relations (TAM/UTAUT links come from their own dossiers); p-carl-rogers mentions are false positives"
+  },
+  {
+    "id": "distance-education",
+    "zh": "远程教育",
+    "zh_alt": ["远距离教育", "远程学习", "遠距教育", "遙距教育", "遠距教學"],
+    "type": "pedagogy",
+    "lane": "edtech",
+    "year": 1840,
+    "year_basis": "knowledge",
+    "proposers": [],
+    "def_zh": "师生在时间或空间上分离，借助函授、广播电视或互联网等媒介开展教与学的教育形式。",
+    "def_en": "Education delivered when learners and teachers are separated in place and often time, historically by correspondence and broadcasting, and today mainly through online platforms.",
+    "relations": [
+      {
+        "target": "blended-learning",
+        "type": "has_concept",
+        "note_zh": "远程与校园面授相结合的教育形式被称为混合式学习",
+        "quote_start": "This type of mixed distance and campus-based education has",
+        "conf": "high"
+      },
+      {
+        "target": "universal-design-for-learning",
+        "type": "related",
+        "note_zh": "在远程课程开发中应用通用设计策略可提高课程可及性",
+        "quote_start": "Applying universal design strategies to distance learning courses",
+        "conf": "medium"
+      }
+    ],
+    "flag": "year 1840 = Isaac Pitman's shorthand correspondence course (not in text); MOOC link left to the MOOC node (is_a) to avoid a duplicate inverse edge"
+  },
+  {
+    "id": "educational-technology",
+    "zh": "教育技术",
+    "zh_alt": ["教育技术学", "教育科技", "教學科技", "教育技術學"],
+    "type": "paradigm",
+    "lane": "edtech",
+    "year": null,
+    "year_basis": "knowledge",
+    "proposers": [],
+    "def_zh": "运用技术工具、媒体与学习理论来设计、实施和改进教与学的研究与实践领域，也指相关产业。",
+    "def_en": "The study and practice of using technological tools, media and learning theory to design, deliver and improve teaching and learning; the term also names the edtech industry.",
+    "relations": [
+      {
+        "target": "distance-education",
+        "type": "has_concept",
+        "note_zh": "教育技术涵盖学习理论、计算机培训、在线学习与移动学习等领域",
+        "quote_start": "It encompasses several domains, including learning theory, computer-based",
+        "conf": "medium"
+      },
+      {
+        "target": "computer-supported-collaborative-learning",
+        "type": "has_concept",
+        "note_zh": "CSCL是教育技术中促成学生协作完成学习任务的教学方法",
+        "quote_start": "Computer-supported collaborative learning (CSCL) uses instructional methods designed",
+        "conf": "medium"
+      },
+      {
+        "target": "programmed-learning",
+        "type": "has_concept",
+        "note_zh": "斯金纳著《教学技术》，推广其程序教学系统",
+        "quote_start": "Skinner wrote extensively on improvements in teaching based on",
+        "conf": "medium"
+      },
+      {
+        "target": "behaviorism",
+        "type": "builds_on",
+        "note_zh": "行为主义作为教育技术的理论视角之一，与培训密切相关",
+        "quote_start": "Since behaviorism consists of the view of teaching people",
+        "conf": "medium"
+      },
+      {
+        "target": "cognitivism-psychology",
+        "type": "builds_on",
+        "note_zh": "认知革命后的认知主义是教育技术的理论视角之一",
+        "quote_start": "Cognitive science underwent significant change in the 1960s and",
+        "conf": "medium"
+      },
+      {
+        "target": "constructivism-philosophy-of-education",
+        "type": "builds_on",
+        "note_zh": "建构主义（个体与社会建构主义）是教育技术的理论视角之一",
+        "quote_start": "Educational psychologists distinguish between several types of",
+        "conf": "medium"
+      }
+    ],
+    "flag": "year null: field has no single founding date; links to behaviorism/cognitivism/constructivism rest on sentences from the article's theory section (medium)"
+  },
+  {
+    "id": "flipped-classroom",
+    "zh": "翻转课堂",
+    "zh_alt": ["翻转教学", "翻转学习", "翻轉教室", "颠倒课堂"],
+    "type": "pedagogy",
+    "lane": "edtech",
+    "year": 2000,
+    "year_basis": "knowledge",
+    "proposers": [],
+    "def_zh": "学生课前借助视频或阅读自学新内容，课堂时间用于讨论、练习与问题解决的混合式教学模式。",
+    "def_en": "A blended model in which students first meet new content at home, often via videos or readings, and class time is used for active problem-solving and discussion.",
+    "relations": [
+      {
+        "target": "blended-learning",
+        "type": "is_a",
+        "note_zh": "翻转课堂是一种教学策略，也是混合式学习的一种类型",
+        "quote_start": "A flipped classroom is an instructional strategy and a",
+        "conf": "high"
+      },
+      {
+        "target": "active-learning",
+        "type": "builds_on",
+        "note_zh": "研究者指出翻转课堂借鉴了主动学习等早期教学方法",
+        "quote_start": "Educational researchers have noted that the flipped classroom model",
+        "conf": "high"
+      },
+      {
+        "target": "constructivism-philosophy-of-education",
+        "type": "builds_on",
+        "note_zh": "研究者指出翻转课堂借鉴了建构主义等早期教学取向",
+        "quote_start": "Educational researchers have noted that the flipped classroom model",
+        "conf": "high"
+      },
+      {
+        "target": "student-centered-learning",
+        "type": "builds_on",
+        "note_zh": "翻转课堂有意将教学转向以学习者为中心的模式",
+        "quote_start": "The flipped classroom intentionally shifts instruction to a learner-centered",
+        "conf": "medium"
+      },
+      {
+        "target": "mastery-learning",
+        "type": "related",
+        "note_zh": "翻转课堂可与掌握学习等方法结合使用",
+        "quote_start": "Flipped classroom can be combined with peer instruction",
+        "conf": "medium"
+      },
+      {
+        "target": "adaptive-learning",
+        "type": "related",
+        "note_zh": "自适应学习减少学习用时并确保掌握，使翻转课堂更受青睐",
+        "quote_start": "Because adaptive learning reduces student time and ensures",
+        "conf": "medium"
+      },
+      {
+        "target": "direct-instruction",
+        "type": "related",
+        "note_zh": "依赖视频讲授的翻转课堂面临与直接教学相同的部分问题",
+        "quote_start": "Flipped classrooms that rely on videos to deliver instruction",
+        "conf": "medium"
+      },
+      {
+        "target": "learning-styles",
+        "type": "related",
+        "note_zh": "Lage等人认为翻转腾出的课堂时间可照顾不同学习风格",
+        "quote_start": "In their research focusing on two college economics courses,",
+        "conf": "medium"
+      }
+    ],
+    "flag": "year 2000 = Lage, Platt & Treglia's 'inverted classroom' and Baker's 'classroom flip' (popularized by Bergmann & Sams 2007); none has a confirmed enwiki article, so proposers left empty"
+  },
+  {
+    "id": "intelligent-tutoring-system",
+    "zh": "智能导学系统",
+    "zh_alt": ["智能辅导系统", "智能教学系统", "智慧輔導系統", "智慧教學系統"],
+    "type": "pedagogy",
+    "lane": "edtech",
+    "year": 1970,
+    "year_basis": "knowledge",
+    "proposers": [],
+    "def_zh": "模拟一对一辅导、借助人工智能诊断学习者状态并给出个性化提示与反馈的计算机系统。",
+    "def_en": "AI-based software that plays the role of a one-to-one tutor, diagnosing each learner's understanding and giving tailored hints and feedback without a human teacher.",
+    "relations": [
+      {
+        "target": "teaching-machine",
+        "type": "builds_on",
+        "note_zh": "智能导学思想可追溯至1924年普莱西发明的机械教学机器",
+        "quote_start": "The concept of intelligent machines for instructional use date",
+        "conf": "high"
+      },
+      {
+        "target": "programmed-learning",
+        "type": "builds_on",
+        "note_zh": "早期计算机辅助教学以程序教学为主，ITS随后兴起",
+        "quote_start": "Early implementations in education focused on programmed instruction",
+        "conf": "medium"
+      },
+      {
+        "target": "behaviorism",
+        "type": "contrasts",
+        "note_zh": "CAI基于斯金纳的行为主义，ITS则转向认知心理学与人工智能",
+        "quote_start": "Where CAI used a behaviourist perspective on learning based",
+        "conf": "high"
+      },
+      {
+        "target": "cognitivism-psychology",
+        "type": "builds_on",
+        "note_zh": "ITS借鉴认知心理学、计算机科学，尤其是人工智能的研究",
+        "quote_start": "Where CAI used a behaviourist perspective on learning based",
+        "conf": "high"
+      },
+      {
+        "target": "educational-technology",
+        "type": "is_a",
+        "note_zh": "ITS又称智能计算机辅助教学，是计算机辅助教学的新取向",
+        "quote_start": "A new perspective would emerge that focused on the",
+        "conf": "medium"
+      }
+    ],
+    "flag": "year 1970 = SCHOLAR (Carbonell), usually called the first ITS; text dates precursors to 1924"
+  },
+  {
+    "id": "massive-open-online-course",
+    "zh": "慕课",
+    "zh_alt": ["大规模开放在线课程", "大规模开放在线课堂", "磨課師", "大型開放式線上課程"],
+    "type": "pedagogy",
+    "lane": "edtech",
+    "year": 2008,
+    "year_basis": "text",
+    "proposers": ["new:Dave Cormier", "p-george-siemens", "p-stephen-downes"],
+    "def_zh": "面向任何人开放、规模不设上限的网络课程，通常结合视频讲座、在线测验和论坛讨论。",
+    "def_en": "An online course open to anyone with unlimited enrollment, typically combining recorded lectures, automated quizzes and discussion forums to support learning at very large scale.",
+    "relations": [
+      {
+        "target": "distance-education",
+        "type": "is_a",
+        "note_zh": "慕课是远程教育中被广泛研究的新发展，2008年首次出现",
+        "quote_start": "MOOCs are a widely researched development in distance",
+        "conf": "high"
+      },
+      {
+        "target": "connectivism",
+        "type": "builds_on",
+        "note_zh": "联通主义慕课（cMOOC）以联通主义教学原则为基础",
+        "quote_start": "cMOOCs are based on principles from connectivist pedagogy",
+        "conf": "high"
+      },
+      {
+        "target": "knowledge-building",
+        "type": "related",
+        "note_zh": "有学者认为联通主义慕课更能支持协作对话与知识建构",
+        "quote_start": "Andrew Ravenscroft of the London Metropolitan University claimed that",
+        "conf": "medium"
+      }
+    ]
+  },
+  {
+    "id": "rhizomatic-learning",
+    "zh": "根茎式学习",
+    "zh_alt": ["块茎式学习", "块茎学习", "根茎学习", "根莖式學習"],
+    "type": "theory",
+    "lane": "edtech",
+    "year": 2008,
+    "year_basis": "knowledge",
+    "proposers": ["new:Dave Cormier"],
+    "def_zh": "借鉴德勒兹与加塔利“根茎”隐喻，主张以社群为课程、学习目标随情境动态生成的非线性学习观。",
+    "def_en": "A networked, non-linear view of learning drawing on Deleuze and Guattari's rhizome metaphor, where the learning community shapes the curriculum and goals emerge rather than being fixed beforehand.",
+    "relations": [
+      {
+        "target": "instructional-design",
+        "type": "contrasts",
+        "note_zh": "以“社群即课程”颠覆了目标先于学生参与的传统教学设计观",
+        "quote_start": "In such a structure, \"the community is the",
+        "conf": "high"
+      },
+      {
+        "target": "critical-pedagogy",
+        "type": "related",
+        "note_zh": "根茎式学习与批判教育学相关，批判教育学者也探讨过该概念",
+        "quote_start": "In addition to its association with critical pedagogy,",
+        "conf": "high"
+      },
+      {
+        "target": "massive-open-online-course",
+        "type": "related",
+        "note_zh": "因与慕课等新兴在线学习实践相关，根茎式学习重新受到关注",
+        "quote_start": "In addition to its association with critical pedagogy,",
+        "conf": "high"
+      }
+    ],
+    "flag": "Dave Cormier (2008, 'community as curriculum') is not named in the provided text; year and proposer from knowledge"
+  },
+  {
+    "id": "technological-pedagogical-content-knowledge",
+    "zh": "整合技术的学科教学知识",
+    "zh_alt": ["整合技术的学科教学法知识", "技术性学科教学知识", "科技學科教學知識", "科技教學內容知識"],
+    "type": "theory",
+    "lane": "edtech",
+    "year": 2006,
+    "year_basis": "knowledge",
+    "proposers": ["p-punya-mishra"],
+    "def_zh": "描述教师有效整合技术所需的技术、教学法与学科内容知识及其交叉融合的知识框架。",
+    "def_en": "A framework describing the teacher knowledge needed to integrate technology well, located where technological, pedagogical and content knowledge overlap within a teaching context.",
+    "relations": [
+      {
+        "target": "pedagogical-content-knowledge",
+        "type": "builds_on",
+        "note_zh": "舒尔曼的学科教学知识（PCK）是TPACK的基础",
+        "quote_start": "Similar to Shulman's Pedagogical Content Knowledge (PCK), which serves",
+        "conf": "high"
+      },
+      {
+        "target": "self-efficacy",
+        "type": "related",
+        "note_zh": "研究者将教师自我效能感与TPACK一并考察",
+        "quote_start": "Additionally, researchers have also considered educators’ self-efficacy",
+        "conf": "medium"
+      }
+    ],
+    "flag": "year 2006 = Mishra & Koehler's Teachers College Record paper; co-founder Matthew J. Koehler omitted (no confirmed enwiki article)"
+  },
+  {
+    "id": "technology-acceptance-model",
+    "zh": "技术接受模型",
+    "zh_alt": ["技术接受模式", "科技接受模式", "技術接受模型", "科技接受模型"],
+    "type": "theory",
+    "lane": "edtech",
+    "year": 1989,
+    "year_basis": "text",
+    "proposers": ["new:Fred D. Davis", "new:Richard P. Bagozzi"],
+    "def_zh": "认为感知有用性和感知易用性经由态度与行为意向决定用户是否接受并使用某项技术的模型。",
+    "def_en": "An information-systems model proposing that perceived usefulness and perceived ease of use shape attitudes and intentions, which in turn predict whether people adopt a technology.",
+    "relations": [
+      {
+        "target": "diffusion-of-innovations",
+        "type": "related",
+        "note_zh": "早期创新扩散研究同样指出感知易用性的重要作用",
+        "quote_start": "Earlier research on the diffusion of innovations also suggested",
+        "conf": "high"
+      },
+      {
+        "target": "self-efficacy",
+        "type": "related",
+        "note_zh": "扩展TAM时引入的外部变量包括感知自我效能感等",
+        "quote_start": "For example, perceived self-efficacy, facilitating conditions, and systems",
+        "conf": "medium"
+      }
+    ],
+    "flag": "enwiki titles for Fred D. Davis and Richard P. Bagozzi unverified; UTAUT link left to the UTAUT node (builds_on) to avoid a duplicate inverse edge"
+  },
+  {
+    "id": "transactional-distance",
+    "zh": "交互距离理论",
+    "zh_alt": ["交互影响距离理论", "交易距离理论", "互动距离理论", "交流距離理論"],
+    "type": "theory",
+    "lane": "edtech",
+    "year": 1972,
+    "year_basis": "knowledge",
+    "proposers": ["p-michael-g-moore"],
+    "def_zh": "认为远程教学中师生间的心理与交流距离取决于课程结构、师生对话和学习者自主性三要素的理论。",
+    "def_en": "A distance-education theory treating the psychological and communicative gap between learners and instructors as a function of course structure, dialogue, and learner autonomy.",
+    "relations": [
+      {
+        "target": "distance-education",
+        "type": "applied_as",
+        "note_zh": "被认为是远程教育中少数可用于检验假设的理论之一",
+        "quote_start": "It is considered by some to be one of",
+        "conf": "high"
+      },
+      {
+        "target": "instructional-design",
+        "type": "applied_as",
+        "note_zh": "该模型可作为启发工具，辅助做出困难的教学设计决策",
+        "quote_start": "Like any theory, the transactional distance model serves as",
+        "conf": "high"
+      },
+      {
+        "target": "educational-technology",
+        "type": "related",
+        "note_zh": "首个专门基于技术中介教与学分析而提出的教学理论",
+        "quote_start": "It is the first pedagogical theory specifically derived",
+        "conf": "medium"
+      }
+    ],
+    "flag": "year 1972 = Moore's first formulation; text says only '1970s' and cites Moore 1980"
+  },
+  {
+    "id": "unified-theory-of-acceptance-and-use-of-technology",
+    "zh": "整合型技术接受与使用理论",
+    "zh_alt": ["技术接受与使用统一理论", "整合型技术接受与使用模型", "整合型科技接受模式", "整合型科技接受與使用理論"],
+    "type": "theory",
+    "lane": "edtech",
+    "year": 2003,
+    "year_basis": "text",
+    "proposers": ["new:Viswanath Venkatesh"],
+    "def_zh": "整合八种技术采纳模型，以绩效期望、努力期望、社会影响和便利条件解释技术使用意向与行为的理论。",
+    "def_en": "A model unifying eight earlier adoption theories, explaining technology use intention and behavior through performance expectancy, effort expectancy, social influence and facilitating conditions, moderated by user characteristics.",
+    "relations": [
+      {
+        "target": "technology-acceptance-model",
+        "type": "builds_on",
+        "note_zh": "UTAUT整合了包括技术接受模型在内八个模型的构念",
+        "quote_start": "The theory was developed through a review and consolidation",
+        "conf": "high"
+      },
+      {
+        "target": "diffusion-of-innovations",
+        "type": "builds_on",
+        "note_zh": "UTAUT整合的八个模型之一是创新扩散理论",
+        "quote_start": "The theory was developed through a review and consolidation",
+        "conf": "high"
+      },
+      {
+        "target": "social-cognitive-theory",
+        "type": "builds_on",
+        "note_zh": "UTAUT整合的八个模型之一是社会认知理论",
+        "quote_start": "The theory was developed through a review and consolidation",
+        "conf": "high"
+      }
+    ]
+  }
+]

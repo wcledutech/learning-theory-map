@@ -1,0 +1,14 @@
+# API caches and raw Wikipedia/Wikidata downloads: scripts/02_fetch.py rebuilds them
+data/cache/
+data/raw/
+
+# Paper abstracts belong to their publishers: scripts/05_refs.py fetches them,
+# and scripts/06_extra_dossiers.py copies them into the second-round dossiers
+data/refs/refs.json
+data/dossiers/extra.json
+
+# Logs and Python leftovers
+*.log
+__pycache__/
+*.py[cod]
+.venv/

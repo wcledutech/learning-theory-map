@@ -1,0 +1,808 @@
+{
+ "nodes": [
+  {
+   "title": "Behaviorism",
+   "lane": "behaviorism",
+   "type": "paradigm"
+  },
+  {
+   "title": "Classical conditioning",
+   "lane": "behaviorism",
+   "type": "theory"
+  },
+  {
+   "title": "Operant conditioning",
+   "lane": "behaviorism",
+   "type": "theory"
+  },
+  {
+   "title": "Law of effect",
+   "lane": "behaviorism",
+   "type": "concept"
+  },
+  {
+   "title": "Shaping (psychology)",
+   "lane": "behaviorism",
+   "type": "concept"
+  },
+  {
+   "title": "Radical behaviorism",
+   "lane": "behaviorism",
+   "type": "theory"
+  },
+  {
+   "title": "Latent learning",
+   "lane": "behaviorism",
+   "type": "concept"
+  },
+  {
+   "title": "Programmed learning",
+   "lane": "behaviorism",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Teaching machine",
+   "lane": "behaviorism",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Cognitivism (psychology)",
+   "lane": "cognitivism",
+   "type": "paradigm"
+  },
+  {
+   "title": "Information processing theory",
+   "lane": "cognitivism",
+   "type": "theory"
+  },
+  {
+   "title": "Atkinson–Shiffrin memory model",
+   "lane": "cognitivism",
+   "type": "theory"
+  },
+  {
+   "title": "Working memory",
+   "lane": "cognitivism",
+   "type": "concept"
+  },
+  {
+   "title": "Schema (psychology)",
+   "lane": "cognitivism",
+   "type": "concept"
+  },
+  {
+   "title": "Cognitive load",
+   "lane": "cognitivism",
+   "type": "theory"
+  },
+  {
+   "title": "Split attention effect",
+   "lane": "cognitivism",
+   "type": "concept"
+  },
+  {
+   "title": "Worked-example effect",
+   "lane": "cognitivism",
+   "type": "concept"
+  },
+  {
+   "title": "Modality effect",
+   "lane": "cognitivism",
+   "type": "concept"
+  },
+  {
+   "title": "E-learning (theory)",
+   "lane": "cognitivism",
+   "type": "theory"
+  },
+  {
+   "title": "Dual-coding theory",
+   "lane": "cognitivism",
+   "type": "theory"
+  },
+  {
+   "title": "Levels of processing model",
+   "lane": "cognitivism",
+   "type": "theory"
+  },
+  {
+   "title": "Chunking (psychology)",
+   "lane": "cognitivism",
+   "type": "concept"
+  },
+  {
+   "title": "Meaningful learning",
+   "lane": "cognitivism",
+   "type": "theory"
+  },
+  {
+   "title": "Spacing effect",
+   "lane": "cognitivism",
+   "type": "concept"
+  },
+  {
+   "title": "Spaced repetition",
+   "lane": "cognitivism",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Testing effect",
+   "lane": "cognitivism",
+   "type": "concept"
+  },
+  {
+   "title": "Desirable difficulty",
+   "lane": "cognitivism",
+   "type": "concept"
+  },
+  {
+   "title": "Forgetting curve",
+   "lane": "cognitivism",
+   "type": "concept"
+  },
+  {
+   "title": "Metacognition",
+   "lane": "cognitivism",
+   "type": "concept"
+  },
+  {
+   "title": "Transfer of learning",
+   "lane": "cognitivism",
+   "type": "concept"
+  },
+  {
+   "title": "Theory of multiple intelligences",
+   "lane": "cognitivism",
+   "type": "theory"
+  },
+  {
+   "title": "Constructivism (philosophy of education)",
+   "lane": "constructivism",
+   "type": "paradigm"
+  },
+  {
+   "title": "Piaget's theory of cognitive development",
+   "lane": "constructivism",
+   "type": "theory"
+  },
+  {
+   "title": "Genetic epistemology",
+   "lane": "constructivism",
+   "type": "theory"
+  },
+  {
+   "title": "Radical constructivism",
+   "lane": "constructivism",
+   "type": "theory"
+  },
+  {
+   "title": "Constructionism (learning theory)",
+   "lane": "constructivism",
+   "type": "theory"
+  },
+  {
+   "title": "Discovery learning",
+   "lane": "constructivism",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Spiral approach",
+   "lane": "constructivism",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Problem-based learning",
+   "lane": "constructivism",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Inquiry-based learning",
+   "lane": "constructivism",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Project-based learning",
+   "lane": "constructivism",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Conceptual change",
+   "lane": "constructivism",
+   "type": "theory"
+  },
+  {
+   "title": "Cultural-historical psychology",
+   "lane": "sociocultural",
+   "type": "paradigm"
+  },
+  {
+   "title": "Social constructivism",
+   "lane": "sociocultural",
+   "type": "theory"
+  },
+  {
+   "title": "Zone of proximal development",
+   "lane": "sociocultural",
+   "type": "concept"
+  },
+  {
+   "title": "Instructional scaffolding",
+   "lane": "sociocultural",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Gradual release of responsibility",
+   "lane": "sociocultural",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Activity theory",
+   "lane": "sociocultural",
+   "type": "theory"
+  },
+  {
+   "title": "Cultural-historical activity theory",
+   "lane": "sociocultural",
+   "type": "theory"
+  },
+  {
+   "title": "Situated learning",
+   "lane": "sociocultural",
+   "type": "theory"
+  },
+  {
+   "title": "Situated cognition",
+   "lane": "sociocultural",
+   "type": "theory"
+  },
+  {
+   "title": "Community of practice",
+   "lane": "sociocultural",
+   "type": "concept"
+  },
+  {
+   "title": "Legitimate peripheral participation",
+   "lane": "sociocultural",
+   "type": "concept"
+  },
+  {
+   "title": "Cognitive apprenticeship",
+   "lane": "sociocultural",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Distributed cognition",
+   "lane": "sociocultural",
+   "type": "theory"
+  },
+  {
+   "title": "Embodied cognition",
+   "lane": "sociocultural",
+   "type": "theory"
+  },
+  {
+   "title": "Reciprocal teaching",
+   "lane": "sociocultural",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Collaborative learning",
+   "lane": "sociocultural",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Cooperative learning",
+   "lane": "sociocultural",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Jigsaw (teaching technique)",
+   "lane": "sociocultural",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Knowledge building",
+   "lane": "sociocultural",
+   "type": "theory"
+  },
+  {
+   "title": "Humanistic psychology",
+   "lane": "experiential",
+   "type": "paradigm"
+  },
+  {
+   "title": "Humanistic education",
+   "lane": "experiential",
+   "type": "theory"
+  },
+  {
+   "title": "Maslow's hierarchy of needs",
+   "lane": "experiential",
+   "type": "theory"
+  },
+  {
+   "title": "Student-centered learning",
+   "lane": "experiential",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Progressive education",
+   "lane": "experiential",
+   "type": "paradigm"
+  },
+  {
+   "title": "Experiential education",
+   "lane": "experiential",
+   "type": "theory"
+  },
+  {
+   "title": "Learning-by-doing",
+   "lane": "experiential",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Experiential learning",
+   "lane": "experiential",
+   "type": "theory"
+  },
+  {
+   "title": "Kolb's experiential learning",
+   "lane": "experiential",
+   "type": "theory"
+  },
+  {
+   "title": "Reflective practice",
+   "lane": "experiential",
+   "type": "concept"
+  },
+  {
+   "title": "Andragogy",
+   "lane": "experiential",
+   "type": "theory"
+  },
+  {
+   "title": "Transformative learning",
+   "lane": "experiential",
+   "type": "theory"
+  },
+  {
+   "title": "Critical pedagogy",
+   "lane": "experiential",
+   "type": "theory"
+  },
+  {
+   "title": "Learning styles",
+   "lane": "experiential",
+   "type": "theory"
+  },
+  {
+   "title": "Social learning theory",
+   "lane": "motivation",
+   "type": "theory"
+  },
+  {
+   "title": "Social cognitive theory",
+   "lane": "motivation",
+   "type": "theory"
+  },
+  {
+   "title": "Self-efficacy",
+   "lane": "motivation",
+   "type": "concept"
+  },
+  {
+   "title": "Observational learning",
+   "lane": "motivation",
+   "type": "concept"
+  },
+  {
+   "title": "Reciprocal determinism",
+   "lane": "motivation",
+   "type": "concept"
+  },
+  {
+   "title": "Self-determination theory",
+   "lane": "motivation",
+   "type": "theory"
+  },
+  {
+   "title": "Cognitive evaluation theory",
+   "lane": "motivation",
+   "type": "theory"
+  },
+  {
+   "title": "Overjustification effect",
+   "lane": "motivation",
+   "type": "concept"
+  },
+  {
+   "title": "Expectancy-value theory",
+   "lane": "motivation",
+   "type": "theory"
+  },
+  {
+   "title": "Goal orientation",
+   "lane": "motivation",
+   "type": "theory"
+  },
+  {
+   "title": "Attribution (psychology)",
+   "lane": "motivation",
+   "type": "theory"
+  },
+  {
+   "title": "Learned helplessness",
+   "lane": "motivation",
+   "type": "concept"
+  },
+  {
+   "title": "Flow (psychology)",
+   "lane": "motivation",
+   "type": "concept"
+  },
+  {
+   "title": "Self-regulated learning",
+   "lane": "motivation",
+   "type": "theory"
+  },
+  {
+   "title": "Instructional theory",
+   "lane": "instructional",
+   "type": "paradigm"
+  },
+  {
+   "title": "Instructional design",
+   "lane": "instructional",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Bloom's taxonomy",
+   "lane": "instructional",
+   "type": "theory"
+  },
+  {
+   "title": "Mastery learning",
+   "lane": "instructional",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Bloom's 2 sigma problem",
+   "lane": "instructional",
+   "type": "concept"
+  },
+  {
+   "title": "Keller Plan",
+   "lane": "instructional",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Direct instruction",
+   "lane": "instructional",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Conditions of Learning",
+   "lane": "instructional",
+   "type": "theory"
+  },
+  {
+   "title": "ADDIE model",
+   "lane": "instructional",
+   "type": "theory"
+  },
+  {
+   "title": "First Principles of Instruction",
+   "lane": "instructional",
+   "type": "theory"
+  },
+  {
+   "title": "Universal Design for Learning",
+   "lane": "instructional",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Differentiated instruction",
+   "lane": "instructional",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Formative assessment",
+   "lane": "instructional",
+   "type": "concept"
+  },
+  {
+   "title": "Understanding by Design",
+   "lane": "instructional",
+   "type": "theory"
+  },
+  {
+   "title": "Constructive alignment",
+   "lane": "instructional",
+   "type": "theory"
+  },
+  {
+   "title": "Active learning",
+   "lane": "instructional",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Educational technology",
+   "lane": "edtech",
+   "type": "paradigm"
+  },
+  {
+   "title": "Connectivism",
+   "lane": "edtech",
+   "type": "theory"
+  },
+  {
+   "title": "Rhizomatic learning",
+   "lane": "edtech",
+   "type": "theory"
+  },
+  {
+   "title": "Technological pedagogical content knowledge",
+   "lane": "edtech",
+   "type": "theory"
+  },
+  {
+   "title": "Technology acceptance model",
+   "lane": "edtech",
+   "type": "theory"
+  },
+  {
+   "title": "Unified theory of acceptance and use of technology",
+   "lane": "edtech",
+   "type": "theory"
+  },
+  {
+   "title": "Diffusion of innovations",
+   "lane": "edtech",
+   "type": "theory"
+  },
+  {
+   "title": "Community of inquiry",
+   "lane": "edtech",
+   "type": "theory"
+  },
+  {
+   "title": "Transactional distance",
+   "lane": "edtech",
+   "type": "theory"
+  },
+  {
+   "title": "Distance education",
+   "lane": "edtech",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Computer-supported collaborative learning",
+   "lane": "edtech",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Blended learning",
+   "lane": "edtech",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Flipped classroom",
+   "lane": "edtech",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Massive open online course",
+   "lane": "edtech",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Intelligent tutoring system",
+   "lane": "edtech",
+   "type": "pedagogy"
+  },
+  {
+   "title": "Adaptive learning",
+   "lane": "edtech",
+   "type": "pedagogy"
+  },
+  {
+   "id": "deliberate-practice",
+   "title": "Deliberate practice",
+   "host": "Practice (learning method)",
+   "match": [
+    "deliberate practice"
+   ],
+   "lane": "cognitivism",
+   "type": "concept"
+  },
+  {
+   "id": "growth-mindset",
+   "title": "Growth mindset",
+   "host": "Mindset",
+   "match": [
+    "growth mindset",
+    "fixed mindset"
+   ],
+   "lane": "motivation",
+   "type": "theory"
+  },
+  {
+   "id": "component-display-theory",
+   "title": "Component Display Theory",
+   "host": "M. David Merrill",
+   "match": [
+    "Component Display Theory",
+    "component display"
+   ],
+   "lane": "instructional",
+   "type": "theory"
+  },
+  {
+   "id": "elaboration-theory",
+   "title": "Elaboration theory",
+   "host": "Charles Reigeluth",
+   "match": [
+    "Elaboration Theory",
+    "elaboration theory"
+   ],
+   "lane": "instructional",
+   "type": "theory"
+  },
+  {
+   "id": "icap-framework",
+   "title": "ICAP framework",
+   "host": "Michelene Chi",
+   "match": [
+    "ICAP"
+   ],
+   "lane": "instructional",
+   "type": "theory"
+  },
+  {
+   "id": "pedagogical-content-knowledge",
+   "title": "Pedagogical content knowledge",
+   "host": "Lee Shulman",
+   "match": [
+    "pedagogical content knowledge"
+   ],
+   "lane": "instructional",
+   "type": "concept"
+  },
+  {
+   "id": "heutagogy",
+   "title": "Heutagogy",
+   "host": "Autodidacticism",
+   "match": [
+    "heutagogy"
+   ],
+   "lane": "experiential",
+   "type": "theory"
+  },
+  {
+   "title": "Self-concept",
+   "lane": "motivation",
+   "type": "concept"
+  },
+  {
+   "id": "samr-model",
+   "title": "SAMR model",
+   "lit": true,
+   "lane": "edtech",
+   "type": "theory",
+   "match": [
+    "SAMR"
+   ]
+  },
+  {
+   "id": "advance-organizer",
+   "title": "Advance organizer",
+   "lit": true,
+   "lane": "cognitivism",
+   "type": "pedagogy",
+   "match": [
+    "advance organizer",
+    "advance organiser"
+   ]
+  },
+  {
+   "id": "anchored-instruction",
+   "title": "Anchored instruction",
+   "lit": true,
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "match": [
+    "anchored instruction"
+   ]
+  },
+  {
+   "id": "cognitive-flexibility-theory",
+   "title": "Cognitive flexibility theory",
+   "lit": true,
+   "lane": "constructivism",
+   "type": "theory",
+   "match": [
+    "cognitive flexibility theory",
+    "cognitive flexibility"
+   ]
+  }
+ ],
+ "people_titles": [
+  "B. F. Skinner",
+  "Ivan Pavlov",
+  "John B. Watson",
+  "Edward Thorndike",
+  "Clark L. Hull",
+  "Edward C. Tolman",
+  "Jean Piaget",
+  "Lev Vygotsky",
+  "Jerome Bruner",
+  "David Ausubel",
+  "Robert M. Gagné",
+  "Benjamin Bloom",
+  "John Dewey",
+  "Carl Rogers",
+  "Abraham Maslow",
+  "Malcolm Knowles",
+  "Jack Mezirow",
+  "David A. Kolb",
+  "Paulo Freire",
+  "Albert Bandura",
+  "Edward L. Deci",
+  "Richard M. Ryan",
+  "Mihaly Csikszentmihalyi",
+  "Carol Dweck",
+  "Barry Zimmerman",
+  "Bernard Weiner",
+  "Martin Seligman",
+  "Howard Gardner",
+  "John Sweller",
+  "Richard E. Mayer",
+  "Allan Paivio",
+  "Hermann Ebbinghaus",
+  "George Armitage Miller",
+  "Alan Baddeley",
+  "Richard C. Atkinson",
+  "Richard Shiffrin",
+  "Fergus I. M. Craik",
+  "Robert A. Bjork",
+  "K. Anders Ericsson",
+  "John H. Flavell",
+  "Seymour Papert",
+  "Ernst von Glasersfeld",
+  "Jean Lave",
+  "Etienne Wenger",
+  "John Seely Brown",
+  "Edwin Hutchins",
+  "Yrjö Engeström",
+  "Alexei Leontiev",
+  "Donald Schön",
+  "Fred S. Keller",
+  "Siegfried Engelmann",
+  "M. David Merrill",
+  "Charles Reigeluth",
+  "Michelene Chi",
+  "Lee Shulman",
+  "George Siemens",
+  "Stephen Downes",
+  "Fred Davis (academic)",
+  "Viswanath Venkatesh",
+  "Everett Rogers",
+  "Michael G. Moore",
+  "Marlene Scardamalia",
+  "Carl Bereiter",
+  "Annemarie Sullivan Palincsar",
+  "Ann Brown (psychologist)",
+  "Elliot Aronson",
+  "Rand Spiro",
+  "John D. Bransford",
+  "John Biggs",
+  "Jacquelynne Eccles",
+  "Carol Ann Tomlinson",
+  "Lauren Resnick",
+  "Ann L. Brown",
+  "Mark Lepper",
+  "Dave Cormier",
+  "Sugata Mitra",
+  "Allan Collins"
+ ]
+}

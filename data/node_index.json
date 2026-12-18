@@ -1,0 +1,1217 @@
+{
+ "nodes": [
+  {
+   "id": "behaviorism",
+   "en": "Behaviorism",
+   "lane": "behaviorism",
+   "type": "paradigm",
+   "desc": "Systematic approach to understanding the behavior of humans and other animals"
+  },
+  {
+   "id": "classical-conditioning",
+   "en": "Classical conditioning",
+   "lane": "behaviorism",
+   "type": "theory",
+   "desc": "Aspect of learning procedure"
+  },
+  {
+   "id": "operant-conditioning",
+   "en": "Operant conditioning",
+   "lane": "behaviorism",
+   "type": "theory",
+   "desc": "Type of associative learning process for behavioral modification"
+  },
+  {
+   "id": "law-of-effect",
+   "en": "Law of effect",
+   "lane": "behaviorism",
+   "type": "concept",
+   "desc": "Psychological principle; champions trial and error as root of learning"
+  },
+  {
+   "id": "shaping-psychology",
+   "en": "Shaping (psychology)",
+   "lane": "behaviorism",
+   "type": "concept",
+   "desc": "Psychological paradigm for behavior analysis"
+  },
+  {
+   "id": "radical-behaviorism",
+   "en": "Radical behaviorism",
+   "lane": "behaviorism",
+   "type": "theory",
+   "desc": "Term pioneered by B.F. Skinner"
+  },
+  {
+   "id": "latent-learning",
+   "en": "Latent learning",
+   "lane": "behaviorism",
+   "type": "concept",
+   "desc": "Subconscious retention of information without reinforcement"
+  },
+  {
+   "id": "programmed-learning",
+   "en": "Programmed learning",
+   "lane": "behaviorism",
+   "type": "pedagogy",
+   "desc": "Use of programmed texts or teaching machines"
+  },
+  {
+   "id": "teaching-machine",
+   "en": "Teaching machine",
+   "lane": "behaviorism",
+   "type": "pedagogy",
+   "desc": "Educational mechanical device"
+  },
+  {
+   "id": "cognitivism-psychology",
+   "en": "Cognitivism (psychology)",
+   "lane": "cognitivism",
+   "type": "paradigm",
+   "desc": "Theoretical framework for understanding the mind"
+  },
+  {
+   "id": "information-processing-theory",
+   "en": "Information processing theory",
+   "lane": "cognitivism",
+   "type": "theory",
+   "desc": "Approach to the study of cognitive development"
+  },
+  {
+   "id": "atkinsonshiffrin-memory-model",
+   "en": "Atkinson–Shiffrin memory model",
+   "lane": "cognitivism",
+   "type": "theory",
+   "desc": "Model of human memory"
+  },
+  {
+   "id": "working-memory",
+   "en": "Working memory",
+   "lane": "cognitivism",
+   "type": "concept",
+   "desc": "Cognitive system for temporarily holding information"
+  },
+  {
+   "id": "schema-psychology",
+   "en": "Schema (psychology)",
+   "lane": "cognitivism",
+   "type": "concept",
+   "desc": "Pattern of thought or behavior"
+  },
+  {
+   "id": "cognitive-load",
+   "en": "Cognitive load",
+   "lane": "cognitivism",
+   "type": "theory",
+   "desc": "Effort being used in the working memory"
+  },
+  {
+   "id": "split-attention-effect",
+   "en": "Split attention effect",
+   "lane": "cognitivism",
+   "type": "concept",
+   "desc": "Learning effect inherent within some poorly designed instructional material safe"
+  },
+  {
+   "id": "worked-example-effect",
+   "en": "Worked-example effect",
+   "lane": "cognitivism",
+   "type": "concept",
+   "desc": "Aspect of cognitive load theory"
+  },
+  {
+   "id": "modality-effect",
+   "en": "Modality effect",
+   "lane": "cognitivism",
+   "type": "concept",
+   "desc": "term used in experimental psychology"
+  },
+  {
+   "id": "e-learning-theory",
+   "en": "E-learning (theory)",
+   "lane": "cognitivism",
+   "type": "theory",
+   "desc": "Cognitive science principles of effective multimedia learning"
+  },
+  {
+   "id": "dual-coding-theory",
+   "en": "Dual-coding theory",
+   "lane": "cognitivism",
+   "type": "theory",
+   "desc": "Theory of cognition"
+  },
+  {
+   "id": "levels-of-processing-model",
+   "en": "Levels of processing model",
+   "lane": "cognitivism",
+   "type": "theory",
+   "desc": "Psychological model of memory"
+  },
+  {
+   "id": "chunking-psychology",
+   "en": "Chunking (psychology)",
+   "lane": "cognitivism",
+   "type": "concept",
+   "desc": "Cognitive psychology process"
+  },
+  {
+   "id": "meaningful-learning",
+   "en": "Meaningful learning",
+   "lane": "cognitivism",
+   "type": "theory",
+   "desc": "Learning methodology"
+  },
+  {
+   "id": "spacing-effect",
+   "en": "Spacing effect",
+   "lane": "cognitivism",
+   "type": "concept",
+   "desc": "Psychological effect that people learn more by spreading studying out in time"
+  },
+  {
+   "id": "spaced-repetition",
+   "en": "Spaced repetition",
+   "lane": "cognitivism",
+   "type": "pedagogy",
+   "desc": "Learning technique performed with flashcards"
+  },
+  {
+   "id": "testing-effect",
+   "en": "Testing effect",
+   "lane": "cognitivism",
+   "type": "concept",
+   "desc": "Memory effect in educational psychology"
+  },
+  {
+   "id": "desirable-difficulty",
+   "en": "Desirable difficulty",
+   "lane": "cognitivism",
+   "type": "concept",
+   "desc": "Concept that some difficulty can assist learning"
+  },
+  {
+   "id": "forgetting-curve",
+   "en": "Forgetting curve",
+   "lane": "cognitivism",
+   "type": "concept",
+   "desc": "Decline of memory retention in time"
+  },
+  {
+   "id": "metacognition",
+   "en": "Metacognition",
+   "lane": "cognitivism",
+   "type": "concept",
+   "desc": "Self-awareness about thinking, higher-order thinking skills"
+  },
+  {
+   "id": "transfer-of-learning",
+   "en": "Transfer of learning",
+   "lane": "cognitivism",
+   "type": "concept",
+   "desc": "Educational psychology concept"
+  },
+  {
+   "id": "theory-of-multiple-intelligences",
+   "en": "Theory of multiple intelligences",
+   "lane": "cognitivism",
+   "type": "theory",
+   "desc": "Educational model of human intelligence"
+  },
+  {
+   "id": "constructivism-philosophy-of-education",
+   "en": "Constructivism (philosophy of education)",
+   "lane": "constructivism",
+   "type": "paradigm",
+   "desc": "Theory of knowledge"
+  },
+  {
+   "id": "piaget-s-theory-of-cognitive-development",
+   "en": "Piaget's theory of cognitive development",
+   "lane": "constructivism",
+   "type": "theory",
+   "desc": "Theory that discusses human intelligence from an epistemological perspective"
+  },
+  {
+   "id": "genetic-epistemology",
+   "en": "Genetic epistemology",
+   "lane": "constructivism",
+   "type": "theory",
+   "desc": "Study of the origins of knowledge"
+  },
+  {
+   "id": "radical-constructivism",
+   "en": "Radical constructivism",
+   "lane": "constructivism",
+   "type": "theory",
+   "desc": "Position of epistemology"
+  },
+  {
+   "id": "constructionism-learning-theory",
+   "en": "Constructionism (learning theory)",
+   "lane": "constructivism",
+   "type": "theory",
+   "desc": "Learning theory involving the construction of mental models"
+  },
+  {
+   "id": "discovery-learning",
+   "en": "Discovery learning",
+   "lane": "constructivism",
+   "type": "pedagogy",
+   "desc": "Technique of inquiry-based learning"
+  },
+  {
+   "id": "spiral-approach",
+   "en": "Spiral approach",
+   "lane": "constructivism",
+   "type": "pedagogy",
+   "desc": "Teaching technique"
+  },
+  {
+   "id": "problem-based-learning",
+   "en": "Problem-based learning",
+   "lane": "constructivism",
+   "type": "pedagogy",
+   "desc": "Learner-centric pedagogy"
+  },
+  {
+   "id": "inquiry-based-learning",
+   "en": "Inquiry-based learning",
+   "lane": "constructivism",
+   "type": "pedagogy",
+   "desc": "Form of active learning"
+  },
+  {
+   "id": "project-based-learning",
+   "en": "Project-based learning",
+   "lane": "constructivism",
+   "type": "pedagogy",
+   "desc": "Learner centric pedagogy"
+  },
+  {
+   "id": "conceptual-change",
+   "en": "Conceptual change",
+   "lane": "constructivism",
+   "type": "theory",
+   "desc": null
+  },
+  {
+   "id": "cultural-historical-psychology",
+   "en": "Cultural-historical psychology",
+   "lane": "sociocultural",
+   "type": "paradigm",
+   "desc": "Branch of psychology"
+  },
+  {
+   "id": "social-constructivism",
+   "en": "Social constructivism",
+   "lane": "sociocultural",
+   "type": "theory",
+   "desc": "Sociological theory of knowledge"
+  },
+  {
+   "id": "zone-of-proximal-development",
+   "en": "Zone of proximal development",
+   "lane": "sociocultural",
+   "type": "concept",
+   "desc": "Concept in educational psychology"
+  },
+  {
+   "id": "instructional-scaffolding",
+   "en": "Instructional scaffolding",
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "desc": "Support given to a student by an instructor"
+  },
+  {
+   "id": "gradual-release-of-responsibility",
+   "en": "Gradual release of responsibility",
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "desc": "Style of teaching"
+  },
+  {
+   "id": "activity-theory",
+   "en": "Activity theory",
+   "lane": "sociocultural",
+   "type": "theory",
+   "desc": "Soviet psychological framework"
+  },
+  {
+   "id": "cultural-historical-activity-theory",
+   "en": "Cultural-historical activity theory",
+   "lane": "sociocultural",
+   "type": "theory",
+   "desc": "Theoretical framework in psychology"
+  },
+  {
+   "id": "situated-learning",
+   "en": "Situated learning",
+   "lane": "sociocultural",
+   "type": "theory",
+   "desc": "Theory of learning"
+  },
+  {
+   "id": "situated-cognition",
+   "en": "Situated cognition",
+   "lane": "sociocultural",
+   "type": "theory",
+   "desc": "Hypothesis that knowing is inseparable from doing"
+  },
+  {
+   "id": "community-of-practice",
+   "en": "Community of practice",
+   "lane": "sociocultural",
+   "type": "concept",
+   "desc": "Community"
+  },
+  {
+   "id": "legitimate-peripheral-participation",
+   "en": "Legitimate peripheral participation",
+   "lane": "sociocultural",
+   "type": "concept",
+   "desc": "how newcomers become old-timers in a community of practice"
+  },
+  {
+   "id": "cognitive-apprenticeship",
+   "en": "Cognitive apprenticeship",
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "desc": "Theory that emphasizes the importance of the process"
+  },
+  {
+   "id": "distributed-cognition",
+   "en": "Distributed cognition",
+   "lane": "sociocultural",
+   "type": "theory",
+   "desc": "Psychologic theory"
+  },
+  {
+   "id": "embodied-cognition",
+   "en": "Embodied cognition",
+   "lane": "sociocultural",
+   "type": "theory",
+   "desc": "Interdisciplinary theory"
+  },
+  {
+   "id": "reciprocal-teaching",
+   "en": "Reciprocal teaching",
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "desc": "Instructional method"
+  },
+  {
+   "id": "collaborative-learning",
+   "en": "Collaborative learning",
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "desc": "Situation in which two or more people learn or attempt to learn something together"
+  },
+  {
+   "id": "cooperative-learning",
+   "en": "Cooperative learning",
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "desc": "Educational approach which arranges students into cooperative groups"
+  },
+  {
+   "id": "jigsaw-teaching-technique",
+   "en": "Jigsaw (teaching technique)",
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "desc": "teaching method"
+  },
+  {
+   "id": "knowledge-building",
+   "en": "Knowledge building",
+   "lane": "sociocultural",
+   "type": "theory",
+   "desc": "Learning theory"
+  },
+  {
+   "id": "humanistic-psychology",
+   "en": "Humanistic psychology",
+   "lane": "experiential",
+   "type": "paradigm",
+   "desc": "Psychological perspective"
+  },
+  {
+   "id": "humanistic-education",
+   "en": "Humanistic education",
+   "lane": "experiential",
+   "type": "theory",
+   "desc": "Education based on humanistic psychology"
+  },
+  {
+   "id": "maslow-s-hierarchy-of-needs",
+   "en": "Maslow's hierarchy of needs",
+   "lane": "experiential",
+   "type": "theory",
+   "desc": "Theory of developmental psychology"
+  },
+  {
+   "id": "student-centered-learning",
+   "en": "Student-centered learning",
+   "lane": "experiential",
+   "type": "pedagogy",
+   "desc": "Methods of teaching"
+  },
+  {
+   "id": "progressive-education",
+   "en": "Progressive education",
+   "lane": "experiential",
+   "type": "paradigm",
+   "desc": "Pedagogical movement"
+  },
+  {
+   "id": "experiential-education",
+   "en": "Experiential education",
+   "lane": "experiential",
+   "type": "theory",
+   "desc": "Philosophy of education"
+  },
+  {
+   "id": "learning-by-doing",
+   "en": "Learning-by-doing",
+   "lane": "experiential",
+   "type": "pedagogy",
+   "desc": "Theory of education advocating a hands-on approach"
+  },
+  {
+   "id": "experiential-learning",
+   "en": "Experiential learning",
+   "lane": "experiential",
+   "type": "theory",
+   "desc": "Theory and philosophy of learning"
+  },
+  {
+   "id": "kolb-s-experiential-learning",
+   "en": "Kolb's experiential learning",
+   "lane": "experiential",
+   "type": "theory",
+   "desc": "Learning theory"
+  },
+  {
+   "id": "reflective-practice",
+   "en": "Reflective practice",
+   "lane": "experiential",
+   "type": "concept",
+   "desc": "Ability to reflect on one's actions so as to engage in a process of continuous learning"
+  },
+  {
+   "id": "andragogy",
+   "en": "Andragogy",
+   "lane": "experiential",
+   "type": "theory",
+   "desc": "Methods and principles in adult education"
+  },
+  {
+   "id": "transformative-learning",
+   "en": "Transformative learning",
+   "lane": "experiential",
+   "type": "theory",
+   "desc": "Type of learning powerful enough to revise worldview and self-perception"
+  },
+  {
+   "id": "critical-pedagogy",
+   "en": "Critical pedagogy",
+   "lane": "experiential",
+   "type": "theory",
+   "desc": "Philosophy of education"
+  },
+  {
+   "id": "learning-styles",
+   "en": "Learning styles",
+   "lane": "experiential",
+   "type": "theory",
+   "desc": "Theories that aim to account for differences in individuals' learning"
+  },
+  {
+   "id": "social-learning-theory",
+   "en": "Social learning theory",
+   "lane": "motivation",
+   "type": "theory",
+   "desc": "Theory of learning and behaviour"
+  },
+  {
+   "id": "social-cognitive-theory",
+   "en": "Social cognitive theory",
+   "lane": "motivation",
+   "type": "theory",
+   "desc": "Theory in psychology"
+  },
+  {
+   "id": "self-efficacy",
+   "en": "Self-efficacy",
+   "lane": "motivation",
+   "type": "concept",
+   "desc": "Psychology concept"
+  },
+  {
+   "id": "observational-learning",
+   "en": "Observational learning",
+   "lane": "motivation",
+   "type": "concept",
+   "desc": "Learning that occurs through observing the behaviour of others"
+  },
+  {
+   "id": "reciprocal-determinism",
+   "en": "Reciprocal determinism",
+   "lane": "motivation",
+   "type": "concept",
+   "desc": "Theory in psychology on behavior"
+  },
+  {
+   "id": "self-determination-theory",
+   "en": "Self-determination theory",
+   "lane": "motivation",
+   "type": "theory",
+   "desc": "Macro theory of human motivation and personality"
+  },
+  {
+   "id": "cognitive-evaluation-theory",
+   "en": "Cognitive evaluation theory",
+   "lane": "motivation",
+   "type": "theory",
+   "desc": "Psychological theory on internal motivation"
+  },
+  {
+   "id": "overjustification-effect",
+   "en": "Overjustification effect",
+   "lane": "motivation",
+   "type": "concept",
+   "desc": "Psychological phenomenon"
+  },
+  {
+   "id": "expectancy-value-theory",
+   "en": "Expectancy-value theory",
+   "lane": "motivation",
+   "type": "theory",
+   "desc": "Behavioral theory"
+  },
+  {
+   "id": "goal-orientation",
+   "en": "Goal orientation",
+   "lane": "motivation",
+   "type": "theory",
+   "desc": "Social-cognitive motivational disposition"
+  },
+  {
+   "id": "attribution-psychology",
+   "en": "Attribution (psychology)",
+   "lane": "motivation",
+   "type": "theory",
+   "desc": "Process by which individuals explain causes of behavior and events"
+  },
+  {
+   "id": "learned-helplessness",
+   "en": "Learned helplessness",
+   "lane": "motivation",
+   "type": "concept",
+   "desc": "Psychological behavior"
+  },
+  {
+   "id": "flow-psychology",
+   "en": "Flow (psychology)",
+   "lane": "motivation",
+   "type": "concept",
+   "desc": "Full immersion in an activity"
+  },
+  {
+   "id": "self-regulated-learning",
+   "en": "Self-regulated learning",
+   "lane": "motivation",
+   "type": "theory",
+   "desc": "Educational strategy"
+  },
+  {
+   "id": "instructional-theory",
+   "en": "Instructional theory",
+   "lane": "instructional",
+   "type": "paradigm",
+   "desc": "Theory that offers explicit guidance on how to better help people learn and develop"
+  },
+  {
+   "id": "instructional-design",
+   "en": "Instructional design",
+   "lane": "instructional",
+   "type": "pedagogy",
+   "desc": "Process for design and development of learning resources"
+  },
+  {
+   "id": "bloom-s-taxonomy",
+   "en": "Bloom's taxonomy",
+   "lane": "instructional",
+   "type": "theory",
+   "desc": "Classification system in education"
+  },
+  {
+   "id": "mastery-learning",
+   "en": "Mastery learning",
+   "lane": "instructional",
+   "type": "pedagogy",
+   "desc": "Instructional strategy and educational philosophy"
+  },
+  {
+   "id": "bloom-s-2-sigma-problem",
+   "en": "Bloom's 2 sigma problem",
+   "lane": "instructional",
+   "type": "concept",
+   "desc": "Educational phenomenon of greatly improved performance by tutored learners"
+  },
+  {
+   "id": "keller-plan",
+   "en": "Keller Plan",
+   "lane": "instructional",
+   "type": "pedagogy",
+   "desc": "Method of instruction based on behavioral theories of Skinner"
+  },
+  {
+   "id": "direct-instruction",
+   "en": "Direct instruction",
+   "lane": "instructional",
+   "type": "pedagogy",
+   "desc": "Teaching by lecture or demonstration"
+  },
+  {
+   "id": "conditions-of-learning",
+   "en": "Conditions of Learning",
+   "lane": "instructional",
+   "type": "theory",
+   "desc": "1965 book by Robert M. Gagné"
+  },
+  {
+   "id": "addie-model",
+   "en": "ADDIE model",
+   "lane": "instructional",
+   "type": "theory",
+   "desc": "Instructional systems design framework"
+  },
+  {
+   "id": "first-principles-of-instruction",
+   "en": "First Principles of Instruction",
+   "lane": "instructional",
+   "type": "theory",
+   "desc": "Instructional theory created by M. David Merrill"
+  },
+  {
+   "id": "universal-design-for-learning",
+   "en": "Universal Design for Learning",
+   "lane": "instructional",
+   "type": "pedagogy",
+   "desc": "Educational framework"
+  },
+  {
+   "id": "differentiated-instruction",
+   "en": "Differentiated instruction",
+   "lane": "instructional",
+   "type": "pedagogy",
+   "desc": "Framework or philosophy for effective teaching"
+  },
+  {
+   "id": "formative-assessment",
+   "en": "Formative assessment",
+   "lane": "instructional",
+   "type": "concept",
+   "desc": "Method in education"
+  },
+  {
+   "id": "understanding-by-design",
+   "en": "Understanding by Design",
+   "lane": "instructional",
+   "type": "theory",
+   "desc": "Educational planning approach"
+  },
+  {
+   "id": "constructive-alignment",
+   "en": "Constructive alignment",
+   "lane": "instructional",
+   "type": "theory",
+   "desc": "Principle in teaching"
+  },
+  {
+   "id": "active-learning",
+   "en": "Active learning",
+   "lane": "instructional",
+   "type": "pedagogy",
+   "desc": "Educational technique"
+  },
+  {
+   "id": "educational-technology",
+   "en": "Educational technology",
+   "lane": "edtech",
+   "type": "paradigm",
+   "desc": "Use of technology in education to enhance learning and teaching"
+  },
+  {
+   "id": "connectivism",
+   "en": "Connectivism",
+   "lane": "edtech",
+   "type": "theory",
+   "desc": "Theory of learning in a digital age"
+  },
+  {
+   "id": "rhizomatic-learning",
+   "en": "Rhizomatic learning",
+   "lane": "edtech",
+   "type": "theory",
+   "desc": "Post-structural pedagogical practices"
+  },
+  {
+   "id": "technological-pedagogical-content-knowledge",
+   "en": "Technological pedagogical content knowledge",
+   "lane": "edtech",
+   "type": "theory",
+   "desc": "Educational technology knowledge"
+  },
+  {
+   "id": "technology-acceptance-model",
+   "en": "Technology acceptance model",
+   "lane": "edtech",
+   "type": "theory",
+   "desc": "Information systems theory"
+  },
+  {
+   "id": "unified-theory-of-acceptance-and-use-of-technology",
+   "en": "Unified theory of acceptance and use of technology",
+   "lane": "edtech",
+   "type": "theory",
+   "desc": "Information systems user theory"
+  },
+  {
+   "id": "diffusion-of-innovations",
+   "en": "Diffusion of innovations",
+   "lane": "edtech",
+   "type": "theory",
+   "desc": "Theory on how and why new ideas spread"
+  },
+  {
+   "id": "community-of-inquiry",
+   "en": "Community of inquiry",
+   "lane": "edtech",
+   "type": "theory",
+   "desc": "Group of people involved in a process of empirical or conceptual inquiry into a situation"
+  },
+  {
+   "id": "transactional-distance",
+   "en": "Transactional distance",
+   "lane": "edtech",
+   "type": "theory",
+   "desc": null
+  },
+  {
+   "id": "distance-education",
+   "en": "Distance education",
+   "lane": "edtech",
+   "type": "pedagogy",
+   "desc": "Mode of delivering education to students who are not physically present"
+  },
+  {
+   "id": "computer-supported-collaborative-learning",
+   "en": "Computer-supported collaborative learning",
+   "lane": "edtech",
+   "type": "pedagogy",
+   "desc": "Pedagogical approach"
+  },
+  {
+   "id": "blended-learning",
+   "en": "Blended learning",
+   "lane": "edtech",
+   "type": "pedagogy",
+   "desc": "Education practice"
+  },
+  {
+   "id": "flipped-classroom",
+   "en": "Flipped classroom",
+   "lane": "edtech",
+   "type": "pedagogy",
+   "desc": "Instructional strategy and a type of blended learning"
+  },
+  {
+   "id": "massive-open-online-course",
+   "en": "Massive open online course",
+   "lane": "edtech",
+   "type": "pedagogy",
+   "desc": "Education service on the web"
+  },
+  {
+   "id": "intelligent-tutoring-system",
+   "en": "Intelligent tutoring system",
+   "lane": "edtech",
+   "type": "pedagogy",
+   "desc": "Computer system to provide instruction to learners"
+  },
+  {
+   "id": "adaptive-learning",
+   "en": "Adaptive learning",
+   "lane": "edtech",
+   "type": "pedagogy",
+   "desc": "Educational learning method using computer algorithms and AI"
+  },
+  {
+   "id": "deliberate-practice",
+   "en": "Deliberate practice",
+   "lane": "cognitivism",
+   "type": "concept",
+   "desc": null
+  },
+  {
+   "id": "growth-mindset",
+   "en": "Growth mindset",
+   "lane": "motivation",
+   "type": "theory",
+   "desc": null
+  },
+  {
+   "id": "component-display-theory",
+   "en": "Component Display Theory",
+   "lane": "instructional",
+   "type": "theory",
+   "desc": null
+  },
+  {
+   "id": "elaboration-theory",
+   "en": "Elaboration theory",
+   "lane": "instructional",
+   "type": "theory",
+   "desc": null
+  },
+  {
+   "id": "icap-framework",
+   "en": "ICAP framework",
+   "lane": "instructional",
+   "type": "theory",
+   "desc": null
+  },
+  {
+   "id": "pedagogical-content-knowledge",
+   "en": "Pedagogical content knowledge",
+   "lane": "instructional",
+   "type": "concept",
+   "desc": null
+  },
+  {
+   "id": "heutagogy",
+   "en": "Heutagogy",
+   "lane": "experiential",
+   "type": "theory",
+   "desc": null
+  },
+  {
+   "id": "self-concept",
+   "en": "Self-concept",
+   "lane": "motivation",
+   "type": "concept",
+   "desc": "One's internal beliefs about oneself"
+  },
+  {
+   "id": "samr-model",
+   "en": "SAMR model",
+   "lane": "edtech",
+   "type": "theory",
+   "desc": null
+  },
+  {
+   "id": "advance-organizer",
+   "en": "Advance organizer",
+   "lane": "cognitivism",
+   "type": "pedagogy",
+   "desc": null
+  },
+  {
+   "id": "anchored-instruction",
+   "en": "Anchored instruction",
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "desc": null
+  },
+  {
+   "id": "cognitive-flexibility-theory",
+   "en": "Cognitive flexibility theory",
+   "lane": "constructivism",
+   "type": "theory",
+   "desc": null
+  }
+ ],
+ "people": [
+  {
+   "id": "p-abraham-maslow",
+   "en": "Abraham Maslow"
+  },
+  {
+   "id": "p-alan-baddeley",
+   "en": "Alan Baddeley"
+  },
+  {
+   "id": "p-albert-bandura",
+   "en": "Albert Bandura"
+  },
+  {
+   "id": "p-aleksei-n-leontiev",
+   "en": "Aleksei N. Leontiev"
+  },
+  {
+   "id": "p-allan-paivio",
+   "en": "Allan Paivio"
+  },
+  {
+   "id": "p-ann-brown",
+   "en": "Ann Brown"
+  },
+  {
+   "id": "p-b-f-skinner",
+   "en": "B.F. Skinner"
+  },
+  {
+   "id": "p-barry-zimmerman",
+   "en": "Barry Zimmerman"
+  },
+  {
+   "id": "p-benjamin-bloom",
+   "en": "Benjamin Bloom"
+  },
+  {
+   "id": "p-bernard-weiner",
+   "en": "Bernard Weiner"
+  },
+  {
+   "id": "p-carl-bereiter",
+   "en": "Carl Bereiter"
+  },
+  {
+   "id": "p-carl-rogers",
+   "en": "Carl Rogers"
+  },
+  {
+   "id": "p-carol-ann-tomlinson",
+   "en": "Carol Ann Tomlinson"
+  },
+  {
+   "id": "p-carol-s-dweck",
+   "en": "Carol S. Dweck"
+  },
+  {
+   "id": "p-charles-reigeluth",
+   "en": "Charles Reigeluth"
+  },
+  {
+   "id": "p-clark-l-hull",
+   "en": "Clark L. Hull"
+  },
+  {
+   "id": "p-david-a-kolb",
+   "en": "David A. Kolb"
+  },
+  {
+   "id": "p-david-ausubel",
+   "en": "David Ausubel"
+  },
+  {
+   "id": "p-donald-schon",
+   "en": "Donald Schön"
+  },
+  {
+   "id": "p-edward-c-tolman",
+   "en": "Edward C. Tolman"
+  },
+  {
+   "id": "p-edward-l-deci",
+   "en": "Edward L. Deci"
+  },
+  {
+   "id": "p-edward-thorndike",
+   "en": "Edward Thorndike"
+  },
+  {
+   "id": "p-edwin-hutchins",
+   "en": "Edwin Hutchins"
+  },
+  {
+   "id": "p-elliot-aronson",
+   "en": "Elliot Aronson"
+  },
+  {
+   "id": "p-ernst-von-glasersfeld",
+   "en": "Ernst von Glasersfeld"
+  },
+  {
+   "id": "p-everett-rogers",
+   "en": "Everett Rogers"
+  },
+  {
+   "id": "p-fergus-i-m-craik",
+   "en": "Fergus I. M. Craik"
+  },
+  {
+   "id": "p-fred-s-keller",
+   "en": "Fred S. Keller"
+  },
+  {
+   "id": "p-george-armitage-miller",
+   "en": "George Armitage Miller"
+  },
+  {
+   "id": "p-george-siemens",
+   "en": "George Siemens"
+  },
+  {
+   "id": "p-hermann-ebbinghaus",
+   "en": "Hermann Ebbinghaus"
+  },
+  {
+   "id": "p-howard-gardner",
+   "en": "Howard Gardner"
+  },
+  {
+   "id": "p-ivan-pavlov",
+   "en": "Ivan Pavlov"
+  },
+  {
+   "id": "p-jack-mezirow",
+   "en": "Jack Mezirow"
+  },
+  {
+   "id": "p-jacquelynne-eccles",
+   "en": "Jacquelynne Eccles"
+  },
+  {
+   "id": "p-jean-lave",
+   "en": "Jean Lave"
+  },
+  {
+   "id": "p-jean-piaget",
+   "en": "Jean Piaget"
+  },
+  {
+   "id": "p-jerome-bruner",
+   "en": "Jerome Bruner"
+  },
+  {
+   "id": "p-john-b-watson",
+   "en": "John B. Watson"
+  },
+  {
+   "id": "p-john-d-bransford",
+   "en": "John D. Bransford"
+  },
+  {
+   "id": "p-john-dewey",
+   "en": "John Dewey"
+  },
+  {
+   "id": "p-john-h-flavell",
+   "en": "John H. Flavell"
+  },
+  {
+   "id": "p-john-seely-brown",
+   "en": "John Seely Brown"
+  },
+  {
+   "id": "p-john-sweller",
+   "en": "John Sweller"
+  },
+  {
+   "id": "p-k-anders-ericsson",
+   "en": "K. Anders Ericsson"
+  },
+  {
+   "id": "p-lauren-resnick",
+   "en": "Lauren Resnick"
+  },
+  {
+   "id": "p-lee-shulman",
+   "en": "Lee Shulman"
+  },
+  {
+   "id": "p-lev-vygotsky",
+   "en": "Lev Vygotsky"
+  },
+  {
+   "id": "p-m-david-merrill",
+   "en": "M. David Merrill"
+  },
+  {
+   "id": "p-malcolm-knowles",
+   "en": "Malcolm Knowles"
+  },
+  {
+   "id": "p-mark-lepper",
+   "en": "Mark Lepper"
+  },
+  {
+   "id": "p-marlene-scardamalia",
+   "en": "Marlene Scardamalia"
+  },
+  {
+   "id": "p-martin-seligman",
+   "en": "Martin Seligman"
+  },
+  {
+   "id": "p-michael-g-moore",
+   "en": "Michael G. Moore"
+  },
+  {
+   "id": "p-michelene-t-h-chi",
+   "en": "Michelene T. H. Chi"
+  },
+  {
+   "id": "p-mihaly-csikszentmihalyi",
+   "en": "Mihaly Csikszentmihalyi"
+  },
+  {
+   "id": "p-paulo-freire",
+   "en": "Paulo Freire"
+  },
+  {
+   "id": "p-punya-mishra",
+   "en": "Punya Mishra"
+  },
+  {
+   "id": "p-richard-c-atkinson",
+   "en": "Richard C. Atkinson"
+  },
+  {
+   "id": "p-richard-e-mayer",
+   "en": "Richard E. Mayer"
+  },
+  {
+   "id": "p-richard-m-ryan",
+   "en": "Richard M. Ryan"
+  },
+  {
+   "id": "p-richard-shiffrin",
+   "en": "Richard Shiffrin"
+  },
+  {
+   "id": "p-robert-a-bjork",
+   "en": "Robert A. Bjork"
+  },
+  {
+   "id": "p-robert-m-gagne",
+   "en": "Robert M. Gagné"
+  },
+  {
+   "id": "p-seymour-papert",
+   "en": "Seymour Papert"
+  },
+  {
+   "id": "p-sidney-l-pressey",
+   "en": "Sidney L. Pressey"
+  },
+  {
+   "id": "p-siegfried-engelmann",
+   "en": "Siegfried Engelmann"
+  },
+  {
+   "id": "p-stephen-downes",
+   "en": "Stephen Downes"
+  },
+  {
+   "id": "p-sugata-mitra",
+   "en": "Sugata Mitra"
+  },
+  {
+   "id": "p-etienne-wenger",
+   "en": "Étienne Wenger"
+  }
+ ]
+}

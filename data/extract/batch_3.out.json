@@ -1,0 +1,394 @@
+[
+  {
+    "id": "cognitive-apprenticeship",
+    "zh": "认知学徒制",
+    "zh_alt": ["認知學徒制", "认知学徒模式"],
+    "type": "pedagogy",
+    "lane": "sociocultural",
+    "year": 1989,
+    "year_basis": "text",
+    "proposers": ["p-john-seely-brown", "new:Allan M. Collins"],
+    "def_zh": "让专家把隐性的思维过程外显，借助示范、指导、支架与渐退等方法，在真实任务中带领新手习得认知技能的教学模式。",
+    "def_en": "An instructional model in which experts make their tacit thinking visible and guide novices through modeling, coaching, scaffolding and fading on authentic tasks.",
+    "relations": [
+      {"target": "constructivism-philosophy-of-education", "type": "builds_on", "note_zh": "建构主义学习观催生了认知学徒制理论", "quote_start": "Constructivist approaches to human learning have led to the", "conf": "high"},
+      {"target": "situated-cognition", "type": "builds_on", "note_zh": "其有效性部分来自情境中的学习，以情境认知理论为基础", "quote_start": "Part of the effectiveness of the cognitive apprenticeship model", "conf": "high"},
+      {"target": "zone-of-proximal-development", "type": "builds_on", "note_zh": "在学习者最近发展区内施以指导可促成最快的发展", "quote_start": "Vygotsky (1978) referred to this as the Zone", "conf": "medium"},
+      {"target": "instructional-scaffolding", "type": "has_concept", "note_zh": "示范、教练、支架是认知学徒制的三种核心方法", "quote_start": "The first three, modeling, coaching, scaffolding, are at the", "conf": "high"},
+      {"target": "metacognition", "type": "related", "note_zh": "其六种教学方法旨在帮助学生掌握认知与元认知策略", "quote_start": "Collins, Brown, and Newman developed six teaching methods rooted", "conf": "medium"}
+    ],
+    "flag": "new proposer Allan M. Collins: enwiki title assumed, not verified"
+  },
+  {
+    "id": "collaborative-learning",
+    "zh": "协作学习",
+    "zh_alt": ["協作學習", "协同学习", "協同學習"],
+    "type": "pedagogy",
+    "lane": "sociocultural",
+    "year": null,
+    "year_basis": null,
+    "proposers": [],
+    "def_zh": "两人或多人围绕共同任务相互依赖、彼此负责，通过交流观点、分担角色共同建构理解或成果的学习方式。",
+    "def_en": "Learning in which peers jointly pursue a shared task, relying on and answering to one another while pooling ideas to build understanding or a product.",
+    "relations": [
+      {"target": "cooperative-learning", "type": "related", "note_zh": "条目称该取向与合作学习密切相关，两者常被比较区分", "quote_start": "The approach is closely related to cooperative learning.", "conf": "high"},
+      {"target": "zone-of-proximal-development", "type": "builds_on", "note_zh": "根植于维果茨基的最近发展区概念，重视在交流互动中学习", "quote_start": "Collaborative learning is rooted in Lev Vygotsky's concept of", "conf": "high"}
+    ],
+    "flag": "diffuse origins; no clear founding year or founder"
+  },
+  {
+    "id": "community-of-practice",
+    "zh": "实践共同体",
+    "zh_alt": ["实践社群", "實踐社群", "实践社区", "實踐共同體"],
+    "type": "concept",
+    "lane": "sociocultural",
+    "year": 1991,
+    "year_basis": "text",
+    "proposers": ["p-jean-lave", "p-etienne-wenger"],
+    "def_zh": "因共同关注某一领域的实践而聚集、在持续互动中相互学习、精进技艺并形成身份认同的人群。",
+    "def_en": "A group bound by a shared domain of practice whose members learn from one another through ongoing interaction, building collective expertise and a sense of identity.",
+    "relations": [
+      {"target": "legitimate-peripheral-participation", "type": "has_concept", "note_zh": "成员经由合法的边缘性参与逐步融入共同体", "quote_start": "The process by which a community member becomes part", "conf": "high"},
+      {"target": "community-of-inquiry", "type": "builds_on", "note_zh": "其思想源于美国实用主义，尤其是皮尔士的“探究共同体”概念", "quote_start": "The idea is rooted in American pragmatism, especially", "conf": "medium"}
+    ]
+  },
+  {
+    "id": "cooperative-learning",
+    "zh": "合作学习",
+    "zh_alt": ["合作學習", "小组合作学习"],
+    "type": "pedagogy",
+    "lane": "sociocultural",
+    "year": 1975,
+    "year_basis": "knowledge",
+    "proposers": [],
+    "def_zh": "把学生编成小组，以积极互赖、个人责任和面对面互动为要素，让组员相互帮助共同达成学业目标的教学方法。",
+    "def_en": "A teaching approach that structures small groups around positive interdependence and individual accountability, so students reach shared academic goals by helping one another.",
+    "relations": [
+      {"target": "jigsaw-teaching-technique", "type": "has_concept", "note_zh": "拼图法及其变式是著名的合作学习技术", "quote_start": "A well known cooperative learning technique is the Jigsaw,", "conf": "high"},
+      {"target": "reciprocal-teaching", "type": "has_concept", "note_zh": "交互式教学被视为一种有引导的合作学习形式", "quote_start": "Brown and Paliscar (1982) developed reciprocal teaching, which", "conf": "high"},
+      {"target": "transfer-of-learning", "type": "related", "note_zh": "合作学习可提升高水平推理并带来更多情境间的学习迁移", "quote_start": "Cooperative learning results in increased higher level reasoning", "conf": "medium"}
+    ],
+    "flag": "diffuse origins; year approximates the 1970s US movement (Johnson & Johnson 1975)"
+  },
+  {
+    "id": "cultural-historical-activity-theory",
+    "zh": "文化历史活动理论",
+    "zh_alt": ["文化-历史活动理论", "文化歷史活動理論"],
+    "type": "theory",
+    "lane": "sociocultural",
+    "year": 1987,
+    "year_basis": "knowledge",
+    "proposers": ["p-lev-vygotsky", "p-aleksei-n-leontiev", "new:Yrjö Engeström", "new:Michael Cole (psychologist)"],
+    "def_zh": "以工具中介的集体活动系统为分析单位，研究人在文化与历史情境中如何通过实践来学习并改造世界的理论框架。",
+    "def_en": "A framework rooted in Vygotsky and Leontiev that studies thinking and learning through tool-mediated, collective activity systems shaped by culture and history.",
+    "relations": [
+      {"target": "cultural-historical-psychology", "type": "builds_on", "note_zh": "由属于俄国文化历史学派的维果茨基和列昂节夫奠基", "quote_start": "The theory was founded by L. S. Vygotsky", "conf": "high"},
+      {"target": "activity-theory", "type": "builds_on", "note_zh": "CHAT一词旨在统合文化历史心理学与活动理论等源自维果茨基的流派", "quote_start": "Prominent among those currents are Cultural-historical psychology, in use", "conf": "high"},
+      {"target": "behaviorism", "type": "contrasts", "note_zh": "彻底背离20世纪20年代主导心理学的行为主义与反射学", "quote_start": "In a radical departure from the behaviorism and reflexology", "conf": "high"},
+      {"target": "situated-cognition", "type": "related", "note_zh": "分析单位不同：CHAT重活动系统，情境认知重实践与参与", "quote_start": "While the unit of analysis, for Vygotsky, is", "conf": "medium"}
+    ],
+    "flag": "year = Engeström's Learning by Expanding (1987); text says the CHAT label was coined by Michael Cole and spread in the 1990s"
+  },
+  {
+    "id": "cultural-historical-psychology",
+    "zh": "文化历史心理学",
+    "zh_alt": ["文化歷史心理學", "文化-历史心理学", "文化历史理论", "文化历史学派", "社会文化历史理论"],
+    "type": "paradigm",
+    "lane": "sociocultural",
+    "year": 1928,
+    "year_basis": "knowledge",
+    "proposers": ["p-lev-vygotsky", "new:Alexander Luria"],
+    "def_zh": "维果茨基、鲁利亚等人开创的心理学取向，主张高级心理机能借助符号与工具的中介，在社会文化和历史中发展。",
+    "def_en": "A psychological tradition begun by Vygotsky, Luria and their circle, holding that higher mental functions develop through culturally mediated social activity over history.",
+    "relations": [
+      {"target": "behaviorism", "type": "contrasts", "note_zh": "维果茨基以“巅峰心理学”区别于精神分析和行为主义的“表层心理学”", "quote_start": "In contradistinction to Freud's and Freudian", "conf": "high"},
+      {"target": "zone-of-proximal-development", "type": "has_concept", "note_zh": "其遗产包括源于维果茨基最近发展区设想的动态评估", "quote_start": "However, the earlier intellectual effort and the legacy of", "conf": "medium"},
+      {"target": "activity-theory", "type": "related", "note_zh": "条目强调原初的维果茨基—鲁利亚计划不应与后来的活动理论等混同", "quote_start": "These include such as sociocultural psychology, socio-historical psychology,", "conf": "medium"}
+    ]
+  },
+  {
+    "id": "distributed-cognition",
+    "zh": "分布式认知",
+    "zh_alt": ["分布认知", "分佈式認知", "分散式認知", "社会分布认知"],
+    "type": "theory",
+    "lane": "sociocultural",
+    "year": 1995,
+    "year_basis": "knowledge",
+    "proposers": ["p-edwin-hutchins"],
+    "def_zh": "主张认知不局限于个体头脑，而是分布在个人、协作者、工具制品与文化系统之间的认知科学理论。",
+    "def_en": "A cognitive-science approach in which thinking is spread across individuals, collaborators, artifacts and cultural systems rather than confined to one person's brain.",
+    "relations": [
+      {"target": "embodied-cognition", "type": "is_a", "note_zh": "条目将其归入跨学科的具身认知科学领域", "quote_start": "Distributed cognition theory is part of the interdisciplinary field", "conf": "high"},
+      {"target": "cultural-historical-psychology", "type": "builds_on", "note_zh": "借鉴文化人类学、社会学及维果茨基的文化历史心理学", "quote_start": "The distributed cognition approach uses insights from cultural anthropology,", "conf": "high"},
+      {"target": "cognitivism-psychology", "type": "contrasts", "note_zh": "反对经典认知科学把心理表征局限于个体大脑的观点", "quote_start": "Hutchins argues that mental representations, which classical cognitive science", "conf": "medium"},
+      {"target": "computer-supported-collaborative-learning", "type": "applied_as", "note_zh": "作为学习理论被广泛应用于计算机支持的协作学习", "quote_start": "Distributed cognition as a theory of learning, i.e.", "conf": "high"},
+      {"target": "distance-education", "type": "applied_as", "note_zh": "作为学习理论在远程学习领域得到广泛应用", "quote_start": "Distributed cognition as a theory of learning, i.e.", "conf": "high"}
+    ]
+  },
+  {
+    "id": "embodied-cognition",
+    "zh": "具身认知",
+    "zh_alt": ["具身認知", "體化認知", "涉身认知", "寓身认知"],
+    "type": "theory",
+    "lane": "sociocultural",
+    "year": 1991,
+    "year_basis": "knowledge",
+    "proposers": [],
+    "def_zh": "主张认知依赖身体的感知与运动系统及其同环境的互动，而不只是头脑中抽象表征运算的一类理论。",
+    "def_en": "A family of theories holding that thinking depends on the body's perceptual and motor systems and its dealings with the environment, not only on abstract mental representations.",
+    "relations": [
+      {"target": "cognitivism-psychology", "type": "contrasts", "note_zh": "具身心智论题挑战认知主义、计算主义和笛卡尔二元论", "quote_start": "The embodied mind thesis challenges other theories, such as", "conf": "high"},
+      {"target": "situated-cognition", "type": "related", "note_zh": "与延展心智论题、情境认知和生成主义密切相关", "quote_start": "It is closely related to the extended mind thesis,", "conf": "high"}
+    ],
+    "flag": "diffuse family of theories; year = Varela, Thompson & Rosch, The Embodied Mind (1991)"
+  },
+  {
+    "id": "gradual-release-of-responsibility",
+    "zh": "逐步释放责任模式",
+    "zh_alt": ["责任逐步释放模式", "责任逐步转移模式", "逐步釋放責任模式"],
+    "type": "pedagogy",
+    "lane": "sociocultural",
+    "year": 1983,
+    "year_basis": "knowledge",
+    "proposers": ["new:P. David Pearson"],
+    "def_zh": "教师先示范讲解，再经引导练习与协作学习，逐步把完成任务的责任移交给学生直至其能独立完成的教学模式。",
+    "def_en": "A teaching model that hands responsibility from teacher to students in stages, moving from modeling through guided and collaborative practice to independent work.",
+    "relations": [
+      {"target": "instructional-scaffolding", "type": "builds_on", "note_zh": "教学支架是该模式成功的关键要素，支架又以最近发展区为基础", "quote_start": "One element which is crucial to the success of the", "conf": "high"},
+      {"target": "zone-of-proximal-development", "type": "builds_on", "note_zh": "最近发展区可作为统摄整个模式的理论框架", "quote_start": "The zone of proximal development can be applied as", "conf": "high"},
+      {"target": "collaborative-learning", "type": "has_concept", "note_zh": "协作学习是该模式的第三个环节，学生在异质小组中应用所学", "quote_start": "Collaborative learning is the third component of the gradual", "conf": "high"},
+      {"target": "formative-assessment", "type": "has_concept", "note_zh": "教师依据形成性评价反馈组建需求小组、确定教学目标", "quote_start": "Teachers meet with needs based groups which are created", "conf": "medium"},
+      {"target": "reciprocal-teaching", "type": "related", "note_zh": "与布朗和帕林斯卡的交互式教学实践相类似", "quote_start": "Rogoff (1990) recognised that this could be achieved through", "conf": "medium"},
+      {"target": "cognitive-apprenticeship", "type": "related", "note_zh": "有学者指出其与柯林斯等人的认知学徒制模式相似", "quote_start": "Others have recognised the similarities between this method of instruction", "conf": "medium"}
+    ],
+    "flag": "proposer P. David Pearson: enwiki title unverified"
+  },
+  {
+    "id": "instructional-scaffolding",
+    "zh": "支架式教学",
+    "zh_alt": ["教学支架", "鷹架理論", "鷹架教學", "脚手架教学"],
+    "type": "pedagogy",
+    "lane": "sociocultural",
+    "year": 1976,
+    "year_basis": "knowledge",
+    "proposers": ["p-jerome-bruner"],
+    "def_zh": "教师按学生需要提供示范、提示、模板等临时支持，并随其能力提升逐步撤除，帮助学生最终独立完成任务的教学方式。",
+    "def_en": "Temporary, tailored support such as modeling, hints, templates or coaching that a teacher gives during new learning and gradually removes as the learner gains independence.",
+    "relations": [
+      {"target": "zone-of-proximal-development", "type": "builds_on", "note_zh": "最近发展区是支架式教学的关键构念", "quote_start": "A construct that is critical for scaffolding instruction is", "conf": "high"},
+      {"target": "student-centered-learning", "type": "related", "note_zh": "支架因人而异，使学生得以体验以学生为中心的学习", "quote_start": "This support is specifically tailored to each student; this", "conf": "medium"},
+      {"target": "computer-supported-collaborative-learning", "type": "applied_as", "note_zh": "计算机支持的协作学习是技术化支架的典型例子", "quote_start": "Technology for scaffolding continues to evolve in use, but", "conf": "medium"}
+    ],
+    "flag": "text dates scaffolding to Bruner in the late 1950s; year is the conventional 1976 (Wood, Bruner & Ross)"
+  },
+  {
+    "id": "jigsaw-teaching-technique",
+    "zh": "拼图教学法",
+    "zh_alt": ["切块拼接法", "拼图法", "拼圖法", "拼图式合作学习"],
+    "type": "pedagogy",
+    "lane": "sociocultural",
+    "year": 1971,
+    "year_basis": "knowledge",
+    "proposers": ["p-elliot-aronson"],
+    "def_zh": "把学习材料分块，组员各自钻研一块并在“专家组”研讨后回原组互教，拼合出完整理解的合作学习方法。",
+    "def_en": "A cooperative learning method in which each group member masters one segment of the material, often with peers from other groups, then teaches it to their home group.",
+    "relations": [
+      {"target": "cooperative-learning", "type": "is_a", "note_zh": "拼图法是兼顾个人责任与团队目标的合作学习方法", "quote_start": "The jigsaw technique is a cooperative learning method that", "conf": "high"},
+      {"target": "direct-instruction", "type": "contrasts", "note_zh": "一项实验将12年级班级随机分配到拼图法或直接教学条件进行对照", "quote_start": "They took eight 12th-grade classes and randomly assigned them", "conf": "medium"}
+    ]
+  },
+  {
+    "id": "knowledge-building",
+    "zh": "知识建构",
+    "zh_alt": ["知識建構", "知識建立", "知识建构理论"],
+    "type": "theory",
+    "lane": "sociocultural",
+    "year": 1991,
+    "year_basis": "knowledge",
+    "proposers": ["p-carl-bereiter", "p-marlene-scardamalia"],
+    "def_zh": "主张学习者组成共同体，对公共观念持续提出、检验与改进，以推进集体知识发展的理论。",
+    "def_en": "A theory by Bereiter and Scardamalia that treats learners as a community responsible for advancing shared ideas, continually generating, critiquing and refining them to grow public knowledge.",
+    "relations": [
+      {"target": "constructivism-philosophy-of-education", "type": "is_a", "note_zh": "知识建构可视为一种深度建构主义，强调集体探究与观点改进", "quote_start": "Knowledge building can be considered as deep constructivism", "conf": "high"}
+    ],
+    "flag": "short article (7 sentences); only one link to another node"
+  },
+  {
+    "id": "legitimate-peripheral-participation",
+    "zh": "合法的边缘性参与",
+    "zh_alt": ["合法边缘性参与", "合法边缘参与", "合法周邊參與"],
+    "type": "concept",
+    "lane": "sociocultural",
+    "year": 1991,
+    "year_basis": "knowledge",
+    "proposers": ["p-jean-lave", "p-etienne-wenger"],
+    "def_zh": "新手先从简单、低风险但有用的边缘任务参与实践共同体，随技能提高逐步走向核心、成为资深成员的学习过程。",
+    "def_en": "The process by which newcomers enter a community of practice through modest but genuine peripheral tasks and move toward full, central participation as their mastery grows.",
+    "relations": [],
+    "flag": "no outgoing relations: its text links only to community of practice and situated learning, captured as has_concept on those nodes"
+  },
+  {
+    "id": "reciprocal-teaching",
+    "zh": "交互式教学",
+    "zh_alt": ["互惠教学", "互惠教學", "交互教学", "相互教学"],
+    "type": "pedagogy",
+    "lane": "sociocultural",
+    "year": 1984,
+    "year_basis": "knowledge",
+    "proposers": ["p-ann-brown", "new:Annemarie Sullivan Palincsar"],
+    "def_zh": "师生围绕文本轮流担任“教师”，运用提问、澄清、总结和预测四种策略展开对话以提升阅读理解的教学方法。",
+    "def_en": "A reading-comprehension method in which teacher and students take turns leading discussion of a text while practising questioning, clarifying, summarizing and predicting.",
+    "relations": [
+      {"target": "zone-of-proximal-development", "type": "builds_on", "note_zh": "在最近发展区内提供结构化支持，帮助学生跨越能力差距", "quote_start": "Reciprocal teaching operates within this zone by providing structured", "conf": "high"},
+      {"target": "instructional-scaffolding", "type": "builds_on", "note_zh": "提供临时协助并逐步撤除的过程体现了支架思想", "quote_start": "This process mirrors Vygotsky's idea of scaffolding, wherein temporary", "conf": "medium"},
+      {"target": "cognitive-apprenticeship", "type": "related", "note_zh": "随学生熟练逐步减少教师支持，体现认知学徒制原则", "quote_start": "The iterative nature of reciprocal teaching, characterized by the", "conf": "medium"},
+      {"target": "metacognition", "type": "has_concept", "note_zh": "融入元认知策略，学生借此监控和调节自己的理解", "quote_start": "By incorporating active engagement, dialogue, and metacognitive strategies, reciprocal", "conf": "high"},
+      {"target": "direct-instruction", "type": "contrasts", "note_zh": "研究将补救式直接教学与交互式教学进行对比", "quote_start": "The study compared two styles of teaching, remediation/direct instruction", "conf": "medium"}
+    ],
+    "flag": "proposer Annemarie Sullivan Palincsar: enwiki title unverified"
+  },
+  {
+    "id": "situated-cognition",
+    "zh": "情境认知",
+    "zh_alt": ["情境認知", "情境式認知", "情景认知", "情境认知理论"],
+    "type": "theory",
+    "lane": "sociocultural",
+    "year": 1989,
+    "year_basis": "text",
+    "proposers": ["p-john-seely-brown", "new:Allan M. Collins", "new:Paul Duguid"],
+    "def_zh": "主张知识与认知离不开其所处的活动及社会、文化和物理情境，学习体现为在各种情境中行动得更加有效。",
+    "def_en": "A theory claiming that knowledge is bound up with the activities, cultures and physical settings where it is used, so learning appears as more effective action in context.",
+    "relations": [
+      {"target": "legitimate-peripheral-participation", "type": "has_concept", "note_zh": "合法的边缘性参与是莱夫和温格情境认知观的核心", "quote_start": "Legitimate peripheral participation was central to Lave and Wenger's", "conf": "high"},
+      {"target": "community-of-practice", "type": "has_concept", "note_zh": "实践共同体中的学徒制研究为分析参与提供了单位", "quote_start": "Lave and Wenger's (1991) research on the phenomenon of", "conf": "medium"},
+      {"target": "cognitive-apprenticeship", "type": "applied_as", "note_zh": "认知学徒制是最早融入情境认知理论的教学设计之一", "quote_start": "Cognitive apprenticeships were one of the earliest pedagogical designs", "conf": "high"},
+      {"target": "problem-based-learning", "type": "applied_as", "note_zh": "基于问题的学习等课堂实践被认为符合情境学习视角", "quote_start": "Classroom practices such as project-based learning and problem-based learning", "conf": "medium"},
+      {"target": "project-based-learning", "type": "applied_as", "note_zh": "项目式学习等课堂实践被认为符合情境学习视角", "quote_start": "Classroom practices such as project-based learning and problem-based learning", "conf": "medium"}
+    ],
+    "flag": "new proposers Allan M. Collins and Paul Duguid: enwiki titles assumed, not verified"
+  },
+  {
+    "id": "situated-learning",
+    "zh": "情境学习",
+    "zh_alt": ["情景学习", "情境學習", "情境式學習", "情境学习理论"],
+    "type": "theory",
+    "lane": "sociocultural",
+    "year": 1991,
+    "year_basis": "text",
+    "proposers": ["p-jean-lave", "p-etienne-wenger"],
+    "def_zh": "把学习看作在特定社会情境中参与实践共同体、由边缘参与逐步走向充分参与的过程的理论。",
+    "def_en": "A theory that views learning as growing participation in a community of practice, inseparable from the social situation where it occurs, rather than acquisition of abstract knowledge.",
+    "relations": [
+      {"target": "legitimate-peripheral-participation", "type": "has_concept", "note_zh": "研究新手如何经由合法的边缘性参与成为共同体成员", "quote_start": "Situated learning is a theory that explains an individual's", "conf": "high"},
+      {"target": "community-of-practice", "type": "has_concept", "note_zh": "莱夫和温格将其作为实践共同体中的学习模型提出", "quote_start": "Situated learning was first proposed by Jean Lave and", "conf": "high"},
+      {"target": "situated-cognition", "type": "related", "note_zh": "专家与新手在实践共同体中的互动被视为情境认知或学习理论的关键", "quote_start": "Vincini (2003) continued to explain, that", "conf": "medium"},
+      {"target": "cognitivism-psychology", "type": "contrasts", "note_zh": "反对把学习视为个体认知加工的主流观点，视学习为社会参与", "quote_start": "Against the prevalent view of learning that involves the", "conf": "medium"}
+    ]
+  },
+  {
+    "id": "social-constructivism",
+    "zh": "社会建构主义",
+    "zh_alt": ["社會建構主義"],
+    "type": "theory",
+    "lane": "sociocultural",
+    "year": null,
+    "year_basis": null,
+    "proposers": ["p-lev-vygotsky"],
+    "def_zh": "认为知识是在与他人的社会互动和文化情境中共同建构的，强调语言、他人与情境在认知发展中作用的理论。",
+    "def_en": "A theory that people build knowledge together through dialogue and shared activity within a culture, stressing the part played by language, others and context in cognitive development.",
+    "relations": [
+      {"target": "constructivism-philosophy-of-education", "type": "is_a", "note_zh": "在建构主义基础上纳入他人与文化在发展中的作用", "quote_start": "Social constructivism extends constructivism by incorporating the role of", "conf": "high"},
+      {"target": "social-learning-theory", "type": "contrasts", "note_zh": "强调互动而非观察，可与社会学习理论相对照", "quote_start": "In this sense it can also be contrasted with", "conf": "high"}
+    ],
+    "flag": "article frames it mainly as a sociological theory of knowledge; no clear founding year"
+  },
+  {
+    "id": "zone-of-proximal-development",
+    "zh": "最近发展区",
+    "zh_alt": ["近侧发展区", "近側發展區間", "可能發展區", "可發展區域"],
+    "type": "concept",
+    "lane": "sociocultural",
+    "year": 1934,
+    "year_basis": "text",
+    "proposers": ["p-lev-vygotsky"],
+    "def_zh": "学习者独立能达到的水平与在成人或能力更强的同伴帮助下所能达到的水平之间的区域，是教学最能发挥作用之处。",
+    "def_en": "The range between what a learner can do unaided and what they can do with help from an adult or more capable peer, where teaching is most productive.",
+    "relations": [
+      {"target": "piaget-s-theory-of-cognitive-development", "type": "builds_on", "note_zh": "条目称维果茨基提出该概念以进一步发展皮亚杰视儿童为独立学习者的理论", "quote_start": "He also created ZPD to further develop Jean Piaget's", "conf": "medium"},
+      {"target": "instructional-scaffolding", "type": "applied_as", "note_zh": "布鲁纳、伍德和罗斯把最近发展区用于教育情境，发展出支架概念", "quote_start": "Although Vygotsky himself never mentioned the term, scaffolding was", "conf": "high"},
+      {"target": "reciprocal-teaching", "type": "applied_as", "note_zh": "交互式教学与动态评估等教学方案基于对该概念的诠释而开发", "quote_start": "Several instructional programs were developed based on this interpretation", "conf": "high"},
+      {"target": "collaborative-learning", "type": "applied_as", "note_zh": "协作学习中理解水平较高的成员可帮助他人在其最近发展区内学习", "quote_start": "Especially in the context of collaborative learning, group members", "conf": "medium"}
+    ]
+  },
+  {
+    "id": "andragogy",
+    "zh": "成人教育学",
+    "zh_alt": ["成人教育學", "成人教学法", "成人教學法"],
+    "type": "theory",
+    "lane": "experiential",
+    "year": 1967,
+    "year_basis": "text",
+    "proposers": ["p-malcolm-knowles"],
+    "def_zh": "诺尔斯倡导的成人教育理论，主张依据成人的自我导向、经验积累、学习准备和问题中心等特点来设计教学。",
+    "def_en": "Knowles's theory of adult education, which designs teaching around adults' self-direction, accumulated experience, readiness to learn and problem-centred orientation.",
+    "relations": [
+      {"target": "heutagogy", "type": "related", "note_zh": "后来兴起强调自我决定的heutagogy，常与成人教育学对比", "quote_start": "A new educational strategy has evolved in response to", "conf": "medium"},
+      {"target": "transformative-learning", "type": "related", "note_zh": "其目标包括培养自我导向能力并支持转化学习", "quote_start": "The goals include helping learners develop the capacity for", "conf": "medium"}
+    ],
+    "flag": "term dates to Alexander Kapp (1833); year is Knowles's adoption of it"
+  },
+  {
+    "id": "critical-pedagogy",
+    "zh": "批判教育学",
+    "zh_alt": ["批判教育學", "批判性教学", "批判性教學", "批判教学论"],
+    "type": "theory",
+    "lane": "experiential",
+    "year": 1968,
+    "year_basis": "text",
+    "proposers": ["p-paulo-freire"],
+    "def_zh": "源于弗莱雷、借批判理论审视教育中的权力与压迫，主张以对话唤醒批判意识、追求社会公正与解放的教育哲学。",
+    "def_en": "A Freire-inspired philosophy of education that examines how schooling reproduces power and injustice, and uses dialogue to build learners' critical awareness and capacity for social change.",
+    "relations": [
+      {"target": "rhizomatic-learning", "type": "related", "note_zh": "部分批判教育学研究借鉴了德勒兹的话语理论（根茎式学习）", "quote_start": "Much of the work also draws on anarchism,", "conf": "medium"}
+    ],
+    "flag": "text links to almost no other map nodes"
+  },
+  {
+    "id": "experiential-education",
+    "zh": "体验教育",
+    "zh_alt": ["體驗教育", "体验式教育", "经验教育"],
+    "type": "theory",
+    "lane": "experiential",
+    "year": 1938,
+    "year_basis": "text",
+    "proposers": ["p-john-dewey"],
+    "def_zh": "源于杜威经验哲学，主张教师有意引导学生投入直接经验并进行反思，以获得知识、技能与价值成长的教育哲学。",
+    "def_en": "A Dewey-inspired philosophy of education in which teachers deliberately build learning around first-hand experiences, such as fieldwork, labs or simulations, followed by structured reflection.",
+    "relations": [
+      {"target": "reflective-practice", "type": "has_concept", "note_zh": "加入反思性实践有助于巩固关键的学习成果", "quote_start": "Adding reflective practice allows for consolidation of key learnings.", "conf": "medium"},
+      {"target": "cooperative-learning", "type": "applied_as", "note_zh": "合作学习被列为体验教育采用的体验式学习方法之一", "quote_start": "Examples of experiential learning methods used include:", "conf": "medium"},
+      {"target": "problem-based-learning", "type": "applied_as", "note_zh": "基于问题的学习被列为体验式学习方法之一", "quote_start": "Examples of experiential learning methods used include:", "conf": "medium"},
+      {"target": "project-based-learning", "type": "applied_as", "note_zh": "项目式学习被列为体验式学习方法之一", "quote_start": "Examples of experiential learning methods used include:", "conf": "medium"}
+    ]
+  },
+  {
+    "id": "experiential-learning",
+    "zh": "体验式学习",
+    "zh_alt": ["体验学习", "经验学习", "體驗性學習", "經驗學習"],
+    "type": "theory",
+    "lane": "experiential",
+    "year": 1975,
+    "year_basis": "knowledge",
+    "proposers": ["p-david-a-kolb"],
+    "def_zh": "通过亲身经历并对经历加以反思、概括和再应用来获得知识与能力的学习过程。",
+    "def_en": "Learning gained by engaging directly in an experience and reflecting on it, so that the resulting insights can be generalized and tried out in new situations.",
+    "relations": [
+      {"target": "experiential-education", "type": "is_a", "note_zh": "体验教育是更宽泛的教育哲学，体验式学习关注个体学习过程", "quote_start": "Experiential learning is often used synonymously with the term", "conf": "medium"},
+      {"target": "active-learning", "type": "is_a", "note_zh": "与行动学习、合作学习、情境学习等同属主动学习形式但不等同", "quote_start": "It is related to, but not synonymous with, other", "conf": "medium"},
+      {"target": "piaget-s-theory-of-cognitive-development", "type": "builds_on", "note_zh": "库伯的现代体验学习理论大量借鉴杜威、勒温和皮亚杰的研究", "quote_start": "Kolb helped develop the modern theory of experiential learning,", "conf": "medium"},
+      {"target": "kolb-s-experiential-learning", "type": "has_concept", "note_zh": "库伯的体验学习循环是分析学习各阶段的常用框架", "quote_start": "Kolb's cycle of experiential learning can be used as a", "conf": "high"},
+      {"target": "learning-styles", "type": "has_concept", "note_zh": "库伯在体验学习模型之上划分出四种学习风格", "quote_start": "Kolb positions four learning styles, Diverger, Assimilator, Accommodator", "conf": "medium"},
+      {"target": "learning-by-doing", "type": "related", "note_zh": "动手学习可视为体验式学习的一种，但未必包含反思", "quote_start": "Hands-on learning can be a form of experiential learning,", "conf": "medium"}
+    ]
+  }
+]

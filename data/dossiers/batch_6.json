@@ -1,0 +1,2180 @@
+[
+ {
+  "id": "pedagogical-content-knowledge",
+  "title": "Pedagogical content knowledge",
+  "source_article": "Lee Shulman",
+  "section_level": true,
+  "lane": "instructional",
+  "type": "concept",
+  "desc": null,
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "Shulman (1986) claimed that the emphases on teachers' subject matter knowledge and pedagogy were being treated as mutually exclusive. To address this dichotomy, he introduced the notion of Pedagogical Content Knowledge, which includes subject-specific pedagogical knowledge, among other categories. His initial description of teacher knowledge also included curriculum knowledge and knowledge of educational contexts.",
+  "sentences": [
+   {
+    "s": "Shulman (1986) claimed that the emphases on teachers' subject matter knowledge and pedagogy were being treated as mutually exclusive.",
+    "mentions": [
+     "p-lee-shulman"
+    ]
+   },
+   {
+    "s": "To address this dichotomy, he introduced the notion of Pedagogical Content Knowledge, which includes subject-specific pedagogical knowledge, among other categories.",
+    "mentions": []
+   },
+   {
+    "s": "His initial description of teacher knowledge also included curriculum knowledge and knowledge of educational contexts.",
+    "mentions": []
+   }
+  ]
+ },
+ {
+  "id": "understanding-by-design",
+  "title": "Understanding by Design",
+  "source_article": "Understanding by Design",
+  "section_level": false,
+  "lane": "instructional",
+  "type": "theory",
+  "desc": "Educational planning approach",
+  "zh_candidates": {
+   "zhwiki_title": "重視理解的課程設計",
+   "wikidata_labels": {
+    "zh": "重視理解的課程設計"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Understanding by Design, or UbD, is an educational theory for curriculum design of a school subject, where planners look at the desired outcomes at the end of the study in order to design curriculum units, performance assessments, and classroom instruction. UbD is an example of backward design, the practice of looking at the outcomes first, and focuses on teaching to achieve understanding. It is advocated by Jay McTighe and Grant Wiggins (1950–2015) in their Understanding by Design (1998), published by the Association for Supervision and Curriculum Development. Understanding by Design and UbD are registered trademarks of the Association for Supervision and Curriculum Development (ASCD).",
+  "sentences": [
+   {
+    "s": "It is advocated by Jay  McTighe and Grant Wiggins (1950–2015) in their  Understanding by Design (1998), published by the Association for Supervision and Curriculum Development.",
+    "mentions": []
+   },
+   {
+    "s": "Teaching for Understanding had been used as a framework for developing literacy education for TESOL students, see Pearson and Pellerine (2010)",
+    "mentions": []
+   }
+  ]
+ },
+ {
+  "id": "universal-design-for-learning",
+  "title": "Universal Design for Learning",
+  "source_article": "Universal Design for Learning",
+  "section_level": false,
+  "lane": "instructional",
+  "type": "pedagogy",
+  "desc": "Educational framework",
+  "zh_candidates": {
+   "zhwiki_title": "全方位课程设计",
+   "wikidata_labels": {
+    "zh": "全方位课程设计"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Universal Design for Learning (UDL) is an educational framework based on research in learning theory, including cognitive neuroscience, that guides the development of flexible learning environments and learning spaces that can accommodate individual learning differences. Universal Design for Learning is a set of principles that provide teachers with a structure to develop instructions to meet the diverse needs of all learners. The UDL framework, first defined by David H. Rose, Ed.D. of the Harvard Graduate School of Education and the Center for Applied Special Technology (CAST) in the 1990s, calls for creating a curriculum from the outset that provides: Multiple means of representation give learners various ways of acquiring information and knowledge, Multiple means of expression to provide learners alternatives for demonstrating what they know, and Multiple means of engagement to tap into learners' interests, challenge them appropriately, and motivate them to learn. In 2024, CAST released Version 3.0 of the Universal Design for Learning Guidelines. The updated guidelines place greater emphasis on learner agency and propose measures to address barriers caused by bias and exclusion. The guidelines continue to structure the UDL framework around three core areas: Engagement, Representation, and Action & Expression. Curriculum, as defined in the UDL literature, has four parts: instructional goals, methods, materials, and assessments. UDL is intended to increase access to learning by reducing physical, cognitive, intellectual, and organizational barriers to learning, as well …",
+  "sentences": [
+   {
+    "s": "Universal Design for Learning (UDL) is an educational framework based on research in learning theory, including cognitive neuroscience, that guides the development of flexible learning environments and learning spaces that can accommodate individual learning differences.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Rose, Ed.D. of the Harvard Graduate School of Education and the Center for Applied Special Technology (CAST) in the 1990s, calls for creating a curriculum from the outset that provides:",
+    "mentions": []
+   },
+   {
+    "s": "Multiple means of engagement to tap into learners' interests, challenge them appropriately, and motivate them to learn.",
+    "mentions": []
+   },
+   {
+    "s": "UDL principles also lend themselves to implementing inclusionary practices in the classroom.",
+    "mentions": []
+   },
+   {
+    "s": "The concept and language of Universal Design for Learning was inspired by the universal design movement in architecture and product development, originally formulated by Ronald L.",
+    "mentions": []
+   },
+   {
+    "s": "Those students that have challenges will be given special assistance.",
+    "mentions": []
+   },
+   {
+    "s": "However, recognizing that the UD principles created to guide the design of things (e.g., buildings, products) are not adequate for the design of social interactions (e.g., human learning environments), researchers at CAST looked to the neurosciences and theories of progressive education in developing the UDL principles.",
+    "mentions": [
+     "progressive-education"
+    ]
+   },
+   {
+    "s": "In particular, the work of Lev Vygotsky and, less directly, Benjamin Bloom informed the three-part UDL framework.",
+    "mentions": [
+     "p-benjamin-bloom",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Some educational initiatives, such as Universal Design for Instruction (UDI) and Universal Instructional Design (UID), adapt the Mace principles for products and environments to learning environments, primarily at the postsecondary level.",
+    "mentions": [
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "The organizations represented in the National Task Force on UDL include the National School Boards Association, the National Education Association (NEA), the American Federation of Teachers (AFT), the National Association of State Directors of Special Education (NASDSE), the Council of Chief State School Officers (CCSSO), the National Down Syndrome Society (NDSS), the Council for Learning Disabilities (CLD), the Council for Exceptional Children (CEC), the National Center for Learning Disabilities (NCLD), …",
+    "mentions": []
+   },
+   {
+    "s": "Activities have included sponsoring a Congressional staff briefing on UDL in February 2007 and supporting efforts to include UDL in major education legislation for both K–12 and postsecondary.",
+    "mentions": []
+   },
+   {
+    "s": "The HEA-funded ALTITUDE project produced a National Charter for Universal Design in Tertiary Education, developed through a cross-sector collaboration involving national agencies, higher education institutions and Education and Training Board representatives.",
+    "mentions": []
+   },
+   {
+    "s": "Phuong and Berkeley, using a randomized controlled trial, found that AEP, which is based on UDL, led to a significant improvement in students' grades, even when several confounding variables were controlled for.",
+    "mentions": []
+   },
+   {
+    "s": "UDL provides educators with the framework for an educational curriculum that addresses students' diverse learning styles and interests via AT.",
+    "mentions": [
+     "learning-styles"
+    ]
+   },
+   {
+    "s": "According to the Technology-Related Assistance to Individuals with Disabilities Act of 1988 and the Individuals with Disabilities Education Act of 2004, AT includes AT devices and services.",
+    "mentions": []
+   },
+   {
+    "s": "Low-tech devices include graphic organizers, visual aids, grid or stylized paper, and pencil grips, among others.",
+    "mentions": []
+   },
+   {
+    "s": "Should students require additional support, educators can try implementing mid-tech devices, which do not necessarily require additional training and usually function with a power source, but are more affordable than their high-tech alternative.",
+    "mentions": []
+   },
+   {
+    "s": "Mid-tech devices include audiobooks, simple-phrase communication software, predictive text software (ex: WordQ), and some tablets.",
+    "mentions": []
+   }
+  ]
+ },
+ {
+  "id": "adaptive-learning",
+  "title": "Adaptive learning",
+  "source_article": "Adaptive learning",
+  "section_level": false,
+  "lane": "edtech",
+  "type": "pedagogy",
+  "desc": "Educational learning method using computer algorithms and AI",
+  "zh_candidates": {
+   "zhwiki_title": "自适应学习",
+   "wikidata_labels": {
+    "zh": "自适应学习"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Adaptive learning, also known as adaptive teaching, is an educational method which uses computer algorithms as well as artificial intelligence to orchestrate the interaction with the learner and deliver customized resources and learning activities to address the unique needs of each learner. In professional learning contexts, individuals may \"test out\" of some training to ensure they engage with novel instruction. Computers adapt the presentation of educational material according to students' learning needs, as indicated by their responses to questions, tasks and experiences. The technology encompasses aspects derived from various fields of study including computer science, artificial intelligence, psychometrics, education, psychology, and brain science. Research conducted, particularly in educational settings within the United States, has demonstrated the efficacy of adaptive learning systems in promoting student learning. Among 37 recent studies that examined the effects of adaptive learning on learning outcomes, an overwhelming majority of 86% (32 studies) reported positive effects. Adaptive learning has been partially driven by a realization that tailored learning cannot be achieved on a large-scale using traditional, non-adaptive approaches. Adaptive learning systems endeavor to transform the learner from passive receptor of information to collaborator in the educational process. Adaptive learning systems' primary application is in education, but another popular application is business training. They have been designed as desktop computer applications, web applications, and are now being introduced into overall curricula.",
+  "sentences": [
+   {
+    "s": "The technology encompasses aspects derived from various fields of study including computer science, artificial intelligence, psychometrics, education, psychology, and brain science.",
+    "mentions": []
+   },
+   {
+    "s": "Adaptive learning systems' primary application is in education, but another popular application is business training.",
+    "mentions": []
+   },
+   {
+    "s": "They have been designed as desktop computer applications, web applications, and are now being introduced into overall curricula.",
+    "mentions": []
+   },
+   {
+    "s": "Early efforts focused on creating systems that adjusted to users' learning styles, but adoption was limited by high costs, large system sizes, and ineffective user interfaces.",
+    "mentions": [
+     "learning-styles"
+    ]
+   },
+   {
+    "s": "Several other adaptive learning systems followed within five years, with early developments documented in the book Intelligent Tutoring Systems.",
+    "mentions": [
+     "intelligent-tutoring-system"
+    ]
+   },
+   {
+    "s": "While different model groups have been presented, most systems include some or all of the following models (occasionally with different names):",
+    "mentions": []
+   },
+   {
+    "s": "Adaptive learning systems that do not include an expert model typically incorporate these functions within the instructional model.",
+    "mentions": []
+   },
+   {
+    "s": "In CAT, the subject is presented with questions that are selected based on their level of difficulty in relation to the presumed skill level of the subject.",
+    "mentions": []
+   },
+   {
+    "s": "As the test proceeds, the computer adjusts the subject's score based on their answers, continuously fine-tuning the score by selecting questions from a narrower range of difficulty.",
+    "mentions": []
+   },
+   {
+    "s": "An algorithm for a CAT-style assessment is simple to implement, and can be done as follows:",
+    "mentions": []
+   },
+   {
+    "s": "A further extension of identifying weaknesses in terms of concepts is to program the student model to analyze incorrect answers.",
+    "mentions": []
+   },
+   {
+    "s": "The more advanced student models which assess based on concepts need an instructional model which organizes its lessons by concept as well.",
+    "mentions": []
+   },
+   {
+    "s": "Adaptive learning systems can be implemented on the Internet for use in distance learning and group collaboration.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "The field of distance learning is now incorporating aspects of adaptive learning.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "Current trends in distance learning call for the use of adaptive learning to implement intelligent dynamic behavior in the learning environment.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "The latest generation of distance learning systems take into account the students' answers and adapt themselves to the student's cognitive abilities using a concept called 'cognitive scaffolding'.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "A current successful implementation of adaptive learning in web-based distance learning is the Maple engine of WebLearn by the Royal Melbourne Institute of Technology.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "Adaptive learning can be incorporated to facilitate group collaboration within distance learning environments like forums or resource sharing services.",
+    "mentions": [
+     "distance-education"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "blended-learning",
+  "title": "Blended learning",
+  "source_article": "Blended learning",
+  "section_level": false,
+  "lane": "edtech",
+  "type": "pedagogy",
+  "desc": "Education practice",
+  "zh_candidates": {
+   "zhwiki_title": "混合学习",
+   "wikidata_labels": {
+    "zh": "混合学习"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Blended learning or hybrid learning, also known as technology-mediated instruction, web-enhanced instruction, or mixed-mode instruction, is an approach to education that combines online educational materials and opportunities for interaction online with physical place-based classroom methods. Blended learning requires the physical presence of both teacher and student, with some elements of student control over time, place, path, or pace. While students still attend brick-and-mortar schools with a teacher present, face-to-face classroom practices are combined with computer-mediated activities regarding content and delivery. It is also used in professional development and training settings. Since blended learning is highly context-dependent, a universal conception of it is difficult. Some reports have claimed that a lack of consensus on a hard definition of blended learning has led to difficulties in research on its effectiveness. A well-cited 2013 study broadly defined blended learning as a mixture of online and in-person delivery where the online portion effectively replaces some of the face-to-face contact time rather than supplementing it. Additionally, a 2015 meta-analysis that historically looked back at a comprehensive review of evidence-based research studies around blended learning, found commonalities in defining that blended learning was \"considered a combination of physical f2f [face to face] modes of instruction with online modes of learning, drawing on technology-mediated instruction, where all participants in the learning process are separated by distance some of the time.\" This report also found that all of …",
+  "sentences": [
+   {
+    "s": "Many Universities turned to remote learning and hybrid formats returning from the pandemic.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "Although the concepts behind blended learning first developed in the 1960s, the formal terminology to describe it did not take its current form until the late 1990s.",
+    "mentions": []
+   },
+   {
+    "s": "Graham challenged the breadth and ambiguity of the term's definition, and defined \"blended learning systems\" as learning systems that \"combine face-to-face instruction with computer mediated instruction\".",
+    "mentions": []
+   },
+   {
+    "s": "While the first distance learning programs were introduced in the 1840s, technology-facilitated learning did not exist before the 1970s.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "Technology-based training emerged as an alternative to instructor-led training in the 1960s on mainframes and mini-computers.",
+    "mentions": []
+   },
+   {
+    "s": "One example is PLATO (Programmed Logic for Automatic Teaching Operations), a system developed by the University of Illinois and Control Data.",
+    "mentions": []
+   },
+   {
+    "s": "Becoming a popular method in the late 1980s and early 1990s, CD-ROMs emerged as a dominant form of providing technology-based learning as bandwidth through 56k modems wasn't able to support very high quality sound and video.",
+    "mentions": []
+   },
+   {
+    "s": "Some examples of channels through which online blending learning can be delivered include webcasting (synchronous and asynchronous) and online video (live and recorded).",
+    "mentions": []
+   },
+   {
+    "s": "Self-blend – Students choose to augment their physical learning with online course work.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Even blended learning models can be blended together and many implementations use some, many, or even all of these as dimensions of larger blended learning strategy.",
+    "mentions": []
+   },
+   {
+    "s": "Blended instruction is reportedly more effective than purely face-to-face or purely online classes.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Proponents of blended learning argue that incorporating the \"asynchronous Internet communication technology\" into higher education courses serves to \"facilitate a simultaneous independent and collaborative learning experience\".",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Blended learning often includes software that automatically collects student data and measures academic progress, providing teachers, students and parents detailed students data.",
+    "mentions": []
+   },
+   {
+    "s": "Students with special talents or interests outside of the available curricula use educational technology to advance their skills or exceed grade restrictions.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "If teachers offer a form of initial program orientation before introducing blended learning strategies, it can better prepare students to feel confident navigating the different components and developing a stronger sense of independence.",
+    "mentions": []
+   },
+   {
+    "s": "This virtual learning environment helps connect professors with students without physically being present, thus making this a 'virtual cafe'.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "Many schools use this online tool for online classes, classwork, question & answer forums, and other school related work.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "The advantages of blended learning are dependent on the quality of the programs being implemented.",
+    "mentions": []
+   }
+  ]
+ },
+ {
+  "id": "community-of-inquiry",
+  "title": "Community of inquiry",
+  "source_article": "Community of inquiry",
+  "section_level": false,
+  "lane": "edtech",
+  "type": "theory",
+  "desc": "Group of people involved in a process of empirical or conceptual inquiry into a situation",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "The community of inquiry (CoI) is a concept first introduced by early pragmatist philosophers C.S.Peirce and John Dewey, concerning the nature of knowledge formation and the process of scientific inquiry. The community of inquiry is broadly defined as any group of individuals involved in a process of empirical or conceptual inquiry into problematic situations. This concept was novel in its emphasis on the social quality and contingency of knowledge formation in the sciences, contrary to the Cartesian model of science, which assumes a fixed, unchanging reality that is objectively knowable by rational observers. The community of inquiry emphasizes that knowledge is necessarily embedded within a social context and, thus, requires intersubjective agreement among those involved in the process of inquiry for legitimacy. While Peirce originally intended the concept of the community of inquiry as a way to model the natural sciences, the concept has been borrowed, adapted, and applied in many different fields such as education (by Matthew Lipman in Philosophy for Children movement) and public administration.",
+  "sentences": [
+   {
+    "s": "The community of inquiry (CoI) is a concept first introduced by early pragmatist philosophers C.S.Peirce and John Dewey, concerning the nature of knowledge formation and the process of scientific inquiry.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "While Peirce originally intended the concept of the community of inquiry as a way to model the natural sciences, the concept has been borrowed, adapted, and applied in many different fields such as education (by Matthew Lipman in Philosophy for Children movement) and public administration.",
+    "mentions": []
+   },
+   {
+    "s": "While Peirce originally intended the concept of the community of inquiry as a way to model the natural sciences, the concept has been borrowed, adapted, and applied in many different fields such as education and public administration.",
+    "mentions": []
+   },
+   {
+    "s": "John Dewey broadened the scope of the concept, applying it to the educational setting (Lipman, 2003, pp.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Borrowing from Dewey, Lipman systematically applies the concept to the educational setting.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "He argues that a classroom is a type of community of inquiry, which leads to \"questioning, reasoning, connecting, deliberating, challenging, and developing problem-solving techniques.",
+    "mentions": []
+   },
+   {
+    "s": "He points to \"….the profound educational implications of fusing together, as Peirce had, the two independently powerful notions of inquiry and community into the single transformative concept of community of inquiry\" (2003, p.",
+    "mentions": []
+   },
+   {
+    "s": "Lipman defined community of inquiry as a rigorous, democratic and reflective form of discussion built up over time with the same group of learners.",
+    "mentions": []
+   },
+   {
+    "s": "Lipman also provides a useful set of antonymic statements that contrasts the standard educational paradigm with the reflective educational paradigm in which communities of inquiry can occur.",
+    "mentions": []
+   },
+   {
+    "s": "The reflective paradigm, in contrast, poses the following:",
+    "mentions": []
+   },
+   {
+    "s": "the educational process is not information acquisition but a grasp of relationships among disciplines (2003, pp 18–19).",
+    "mentions": []
+   },
+   {
+    "s": "Lipman's and Dewey's ideas were expanded and applied to online learning contexts in a Canadian project that originated in 1996 at the University of Alberta.",
+    "mentions": [
+     "educational-technology",
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "This project led to production of many scholarly papers, a book and replication of the Community of Inquiry model by distance education researchers globally.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "Shields has applied the community of Inquiry concept to the field of public administration.",
+    "mentions": []
+   },
+   {
+    "s": "Shields depiction is similar to Lipman's in that she refines the term inquiry by focusing on the problematic situations and scientific attitude (both concepts developed by Dewey in his book Logic: The Theory of Inquiry.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Shields draws heavily on John Dewey's insights into democracy and inquiry to refine the concept and apply it to public administration.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "computer-supported-collaborative-learning",
+  "title": "Computer-supported collaborative learning",
+  "source_article": "Computer-supported collaborative learning",
+  "section_level": false,
+  "lane": "edtech",
+  "type": "pedagogy",
+  "desc": "Pedagogical approach",
+  "zh_candidates": {
+   "zhwiki_title": "電腦支援協作學習",
+   "wikidata_labels": {
+    "zh-hans": "电脑支援协作学习",
+    "zh-hant": "電腦支援協作學習",
+    "zh-hk": "電腦支援協作學習",
+    "zh": "電腦支援協作學習"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Computer-supported collaborative learning (CSCL) is a pedagogical approach wherein learning takes place via social interaction using a computer or through the Internet. This kind of learning is characterized by the sharing and construction of knowledge among participants using technology as their primary means of communication or as a common resource. CSCL can be implemented in online and classroom learning environments and can take place synchronously or asynchronously. The study of computer-supported collaborative learning draws on a number of academic disciplines, including instructional technology, educational psychology, sociology, cognitive psychology, and social psychology. It is related to collaborative learning and Computer Supported Cooperative Work.",
+  "sentences": [
+   {
+    "s": "Computer-supported collaborative learning (CSCL) is a pedagogical approach wherein learning takes place via social interaction using a computer or through the Internet.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "The study of computer-supported collaborative learning draws on a number of academic disciplines, including instructional technology, educational psychology, sociology, cognitive psychology, and social psychology.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning",
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "It is related to collaborative learning and Computer Supported Cooperative Work.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "In the 1970s as cognitivism gained traction with educators, designers began to envision learning technology that employed artificial intelligence models that could adapt to individual learners.",
+    "mentions": [
+     "cognitivism-psychology",
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Computer-supported collaborative learning emerged as a strategy rich with research implications for the growing philosophies of constructivism and social cognitivism.",
+    "mentions": [
+     "cognitivism-psychology",
+     "collaborative-learning",
+     "constructivism-philosophy-of-education",
+     "cooperative-learning",
+     "social-cognitive-theory",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "The roots of collaborative epistemology as related to CSCL can be found in Vygotsky's social learning theory.",
+    "mentions": [
+     "observational-learning",
+     "p-lev-vygotsky",
+     "social-learning-theory"
+    ]
+   },
+   {
+    "s": "The second key element is what Vygotsky called the Zone of proximal development.",
+    "mentions": [
+     "flow-psychology",
+     "p-lev-vygotsky",
+     "zone-of-proximal-development"
+    ]
+   },
+   {
+    "s": "Other learning theories that provide a foundation for CSCL include distributed cognition, problem-based learning, group cognition, cognitive apprenticeship, and situated learning.",
+    "mentions": [
+     "cognitive-apprenticeship",
+     "distributed-cognition",
+     "problem-based-learning",
+     "situated-learning"
+    ]
+   },
+   {
+    "s": "While researchers, in general, have relied on learning theories developed without consideration of computer-support, some have suggested that the field needs to have a theory tailored and refined for the unique challenges that confront those trying to understand the complex interplay of technology and collaborative learning.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Although there are many advantages to using software that has been specifically developed to support collaborative learning or project-based learning in a particular domain, any file sharing or communication tools can be used to facilitate CSCL in problem- or project-based environments.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning",
+     "project-based-learning"
+    ]
+   },
+   {
+    "s": "When Web 2.0 applications (wikies, blogs, RSS feed, collaborative writing, video sharing, social networks, etc.) are used for computer-supported collaborative learning specific strategies should be used for their implementation, especially regarding (1) adoption by teachers and students; (2) usability and quality in use issues; (3) technology maintenance; (4) pedagogy and instructional design; (5) social interaction between students; (6) privacy issues; and (7) information/system security.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning",
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "Another important consideration of educators who implement online learning environments is affordance.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Based on social constructivist views of learning, many CSCL environments fundamentally emphasize learning as the co-construction of knowledge through the computer-mediated interaction of multivoiced community members.",
+    "mentions": [
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "A \"multiple cultural model\" of instructional design emphasizes variability and flexibility in the process of designing for multicultural inclusiveness, focusing on the development of learning environments reflecting the multicultural realities of society, include multiple ways of teaching and learning, and promote equity of outcomes.",
+    "mentions": [
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "Virtual learning communities are cyberspaces that allow for individual and collaborative learning to take place.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning",
+     "distance-education"
+    ]
+   },
+   {
+    "s": "Through capitalizing on students' gaming experiences by recognizing how they apply to the subject at hand, teachers can highlight the benefits of virtual learning environments and draw upon students' gaming experiences to understand their application of virtual learning across curricula.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "As collaborative learning is grounded in social constructivism, the interaction and collaboration during learning is valued.",
+    "mentions": [
+     "collaborative-learning",
+     "constructivism-philosophy-of-education",
+     "cooperative-learning",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "When using an online learning management system for collaborative learning, the instructor should provide technical training by presenting video tutorials, online training modules or online workshops",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning",
+     "educational-technology"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "connectivism",
+  "title": "Connectivism",
+  "source_article": "Connectivism",
+  "section_level": false,
+  "lane": "edtech",
+  "type": "theory",
+  "desc": "Theory of learning in a digital age",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "Connectivism is a theoretical framework for understanding learning in a digital age. It emphasizes how internet technologies such as web browsers, search engines, wikis, online discussion forums, and social networks contributed to new avenues of learning. Technologies have enabled people to learn and share information across the World Wide Web and among themselves in ways that were not possible before the digital age. Learning does not simply happen within an individual, but within and across the networks. What sets connectivism apart from theories such as constructivism is the view that \"learning (defined as actionable knowledge) can reside outside of ourselves (within an organization or a database), is focused on connecting specialized information sets, and the connections that enable us to learn more are more important than our current state of knowing\". Connectivism sees knowledge as a network and learning as a process of pattern recognition. Connectivism has similarities with Vygotsky's zone of proximal development (ZPD) and Engeström's activity theory. The phrase \"a learning theory for the digital age\" indicates the emphasis that connectivism gives to technology's effect on how people live, communicate, and learn. Connectivism is an integration of principles related to chaos, network, complexity, and self-organization theories.",
+  "sentences": [
+   {
+    "s": "What sets connectivism apart from theories such as constructivism is the view that \"learning (defined as actionable knowledge) can reside outside of ourselves (within an organization or a database), is focused on connecting specialized information sets, and the connections that enable us to learn more are more important than our current state of knowing\".",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Connectivism has similarities with Vygotsky's zone of proximal development (ZPD) and Engeström's activity theory.",
+    "mentions": [
+     "activity-theory",
+     "flow-psychology",
+     "p-lev-vygotsky",
+     "zone-of-proximal-development"
+    ]
+   },
+   {
+    "s": "Connectivism was first introduced in 2004 on a blog post which was later published as an article in 2005 by George Siemens.",
+    "mentions": [
+     "p-george-siemens"
+    ]
+   },
+   {
+    "s": "It was later expanded in 2005 by two publications, Siemens' Connectivism: Learning as Network Creation and Stephen Downes' An Introduction to Connective Knowledge.",
+    "mentions": [
+     "p-george-siemens",
+     "p-stephen-downes"
+    ]
+   },
+   {
+    "s": "In 2008, in the context of digital and e-learning, connectivism was reconsidered and its technological implications were discussed by Siemens' and Ally.",
+    "mentions": [
+     "p-george-siemens"
+    ]
+   },
+   {
+    "s": "As Downes states: \"at its heart, connectivism is the thesis that knowledge is distributed across a network of connections, and therefore that learning consists of the ability to construct and traverse those networks\".",
+    "mentions": [
+     "p-stephen-downes"
+    ]
+   },
+   {
+    "s": "Summarizing connectivist teaching and learning, Downes states: \"to teach is to model and demonstrate, to learn is to practice and reflect.\"",
+    "mentions": [
+     "p-stephen-downes"
+    ]
+   },
+   {
+    "s": "In 2008, Siemens and Downes delivered an online course called \"Connectivism and Connective Knowledge\".",
+    "mentions": [
+     "educational-technology",
+     "p-george-siemens",
+     "p-stephen-downes"
+    ]
+   },
+   {
+    "s": "The phrase \"Massive Open Online Course\" (MOOC) describes this model.",
+    "mentions": [
+     "educational-technology",
+     "massive-open-online-course"
+    ]
+   },
+   {
+    "s": "At its core, connectivism is a form of experiential learning which prioritizes the set of formed by actions and experience over the idea that knowledge is propositional.",
+    "mentions": [
+     "experiential-learning"
+    ]
+   },
+   {
+    "s": "The lack of comparative literature reviews in Connectivism papers complicates evaluating how Connectivism relates to prior theories, such as socially distributed cognition (Hutchins, 1995), which explored how connectionist ideas could be applied to social systems.",
+    "mentions": [
+     "distributed-cognition",
+     "p-edwin-hutchins"
+    ]
+   },
+   {
+    "s": "Classical theories of cognition such as activity theory (Vygotsky, Leont'ev, Luria, and others starting in the 1920s) proposed that people are embedded actors, with learning considered via three features – a subject (the learner), an object (the task or activity) and tool or mediating artifacts.",
+    "mentions": [
+     "activity-theory",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Social cognitive theory (Bandura, 1962) claims that people learn by watching others.",
+    "mentions": [
+     "p-albert-bandura",
+     "social-cognitive-theory"
+    ]
+   },
+   {
+    "s": "Social learning theory (Miller and Dollard) elaborates this notion.",
+    "mentions": [
+     "observational-learning",
+     "p-george-armitage-miller",
+     "social-learning-theory"
+    ]
+   },
+   {
+    "s": "Situated cognition (Brown, Collins, & Duguid, 1989; Greeno & Moore, 1993) alleged that knowledge is situated in activity bound to social, cultural and physical contexts;  knowledge and learning that requires thinking on the fly rather than the storage and retrieval of conceptual knowledge.",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-seely-brown",
+     "p-michael-g-moore",
+     "situated-cognition"
+    ]
+   },
+   {
+    "s": "Community of practice (Lave & Wenger 1991) asserted that the process of sharing information and experiences with the group enables members to learn from each other.",
+    "mentions": [
+     "community-of-practice",
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "AlDahdouh examined the relation between connectivism and Artificial Neural Network (ANN) and the results, unexpectedly, revealed that ANN researchers use constructivism principles to teach ANN with labeled training data.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "However, he argues that, \"What is needed is not a new stand-alone theory for the digital age, but a model that integrates the different theories to guide the design of online learning materials.\".",
+    "mentions": [
+     "educational-technology"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "diffusion-of-innovations",
+  "title": "Diffusion of innovations",
+  "source_article": "Diffusion of innovations",
+  "section_level": false,
+  "lane": "edtech",
+  "type": "theory",
+  "desc": "Theory on how and why new ideas spread",
+  "zh_candidates": {
+   "zhwiki_title": "創新擴散理論",
+   "wikidata_labels": {
+    "zh": "創新擴散理論",
+    "zh-hant": "創新擴散理論",
+    "zh-cn": "创新扩散理论",
+    "zh-hans": "创新扩散理论",
+    "zh-tw": "創新擴散理論"
+   },
+   "wikidata_aliases": [
+    "创新产品渗透理论",
+    "創新傳布理論",
+    "創新產品滲透理論"
+   ]
+  },
+  "lead": "Diffusion of innovations is a theory that seeks to explain how, why, and at what rate new ideas and technology spread. The theory was popularized by Everett Rogers in his book Diffusion of Innovations, first published in 1962. Rogers argues that diffusion is the process by which an innovation is communicated through certain channels over time among the participants in a social system. The origins of the diffusion of innovations theory are varied and span multiple disciplines. This concept has also influenced modern design and human-computer interaction. Rogers proposes that five main elements influence the spread of a new idea: the innovation itself, adopters, communication channels, time, and a social system. This process relies heavily on social capital. The innovation must be widely adopted in order to self-sustain. Within the rate of adoption, there is a point at which an innovation reaches critical mass. In 1989, management consultants working at the consulting firm Regis McKenna, Inc. theorized that this point lies at the boundary between the early adopters and the early majority. This gap between niche appeal and mass (self-sustained) adoption was originally labeled \"the marketing chasm\". The categories of adopters are innovators, early adopters, early majority, late majority, and laggards. Diffusion manifests itself in different ways and is highly subject to the type of adopters and innovation-decision process. The criterion for the adopter categorization is innovativeness, defined as the …",
+  "sentences": [
+   {
+    "s": "The theory was popularized by Everett Rogers in his book Diffusion of Innovations, first published in 1962.",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   },
+   {
+    "s": "Rogers argues that diffusion is the process by which an innovation is communicated through certain channels over time among the participants in a social system.",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   },
+   {
+    "s": "Rogers proposes that five main elements influence the spread of a new idea: the innovation itself, adopters, communication channels, time, and a social system.",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   },
+   {
+    "s": "In 1962, Everett Rogers, a professor of rural sociology at Ohio State University, published his seminal work: Diffusion of Innovations.",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   },
+   {
+    "s": "Rogers synthesized research from over 508 diffusion studies across the fields that initially influenced the theory: anthropology, early sociology, rural sociology, education, industrial sociology and medical sociology.",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   },
+   {
+    "s": "Rogers applied it to the healthcare setting to address issues with hygiene, cancer prevention, family planning, and drunk driving.",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   },
+   {
+    "s": "Using his synthesis, Rogers produced a theory of the adoption of innovations among individuals and organizations.",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   },
+   {
+    "s": "Diffusion of Innovations and Rogers' later books are among the most often cited in diffusion research.",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   },
+   {
+    "s": "These are in line with the characteristics that Rogers initially cited in his reviews.",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   },
+   {
+    "s": "Rogers describes five characteristics that potential adopters evaluate when deciding whether to adopt an innovation (his 'ACCORD' model):",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   },
+   {
+    "s": "Studies also identify other characteristics of innovations, but these are not as common as the ones that Rogers lists above.",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   },
+   {
+    "s": "First proposed by Ryan and Gross (1943), the overall connectedness of a potential adopter to the broad community represented by a city.",
+    "mentions": [
+     "p-richard-m-ryan"
+    ]
+   },
+   {
+    "s": "In later editions of Diffusion of Innovation, Rogers changes his terminology of the five stages to: knowledge, persuasion, decision, implementation, and confirmation.",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   },
+   {
+    "s": "For example, Rogers discussed a situation in Peru involving the implementation of boiling drinking water to improve health and wellness levels in the village of Los Molinos.",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   },
+   {
+    "s": "While people might hear of an innovation's uses, in Rogers' Los Molinos sanitation case, a network of influence and status prevented adoption.",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   },
+   {
+    "s": "Rogers relies on the ideas of Katz & Lazarsfeld and the two-step flow theory in developing his ideas on the influence of opinion leaders.",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   },
+   {
+    "s": "The social model proposed by Ryan and Gross is expanded by Valente who uses social networks as a basis for adopter categorization instead of solely relying on the system-level analysis used by Ryan and Gross.",
+    "mentions": [
+     "p-richard-m-ryan"
+    ]
+   },
+   {
+    "s": "Rogers placed the contributions and criticisms of diffusion research into four categories: pro-innovation bias, individual-blame bias, recall problem, and issues of equality.",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "distance-education",
+  "title": "Distance education",
+  "source_article": "Distance education",
+  "section_level": false,
+  "lane": "edtech",
+  "type": "pedagogy",
+  "desc": "Mode of delivering education to students who are not physically present",
+  "zh_candidates": {
+   "zhwiki_title": "遙距教育",
+   "wikidata_labels": {
+    "zh-hans": "遥距教育",
+    "zh-hant": "遙距教育",
+    "zh-hk": "遙距教育",
+    "zh-cn": "远程教育",
+    "zh-tw": "遙距教育",
+    "zh": "远程教育"
+   },
+   "wikidata_aliases": [
+    "公大",
+    "公開大學",
+    "函授課程",
+    "开放大学",
+    "空中大學",
+    "線上教學",
+    "远程学习",
+    "遙距教學",
+    "遠距教學"
+   ]
+  },
+  "lead": "Distance education, also known as distance learning, is the education of students who may not always be physically present at school, or where the learner and the teacher are separated in both time and distance; today, it usually involves online education (also known as online learning, remote learning or remote education) through an online school. A distance learning program can either be completely online, or a combination of both online and traditional in-person (also known as, offline) classroom instruction (called hybrid or blended). Massive open online courses (MOOCs), offering large-scale interactive participation and open access through the World Wide Web or other network technologies, are recent educational modes in distance education. A number of other terms (distributed learning, e-learning, m-learning, virtual classroom, etc.) are used roughly synonymously with distance education. E-learning has shown to be a useful educational tool. E-learning should be an interactive process with multiple learning modes for all learners at various levels of learning. The distance learning environment is an exciting place to learn new things, collaborate with others, and retain self-discipline. Historically, it involved correspondence courses wherein the student corresponded with the school via mail, but with the evolution of different technologies it has evolved to include video conferencing, TV, and the Internet.",
+  "sentences": [
+   {
+    "s": "Distance education, also known as distance learning, is the education of students who may not always be physically present at school, or where the learner and the teacher are separated in both time and distance; today, it usually involves online education (also known as online learning, remote learning or remote education) through an online school.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Massive open online courses (MOOCs), offering large-scale interactive participation and open access through the World Wide Web or other network technologies, are recent educational modes in distance education.",
+    "mentions": [
+     "educational-technology",
+     "massive-open-online-course"
+    ]
+   },
+   {
+    "s": "A number of other terms (distributed learning, e-learning, m-learning, virtual classroom, etc.) are used roughly synonymously with distance education.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "The pandemic also exposed gaps in teachers' preparedness to use digital pedagogy effectively, including challenges with interactive instructional design and unfamiliarity with platforms such as Zoom and Teams.",
+    "mentions": [
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "Post-COVID-19  pandemic, while some educational institutions went back to physical classes, others switched to blended learning or kept up their online distance learning.",
+    "mentions": [
+     "blended-learning"
+    ]
+   },
+   {
+    "s": "A randomized controlled trial across 1,151 schools and 45,000 students in Ecuador found that centralized monitoring of an online learning management system increased student participation by 0.21 standard deviations and subject knowledge by 0.13 standard deviations relative to decentralized management.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "A recent study about the benefits and drawbacks of online learning found that students have had a harder time producing their own work.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Though schools are slow to adapt to new technologies, COVID-19 required schools to adapt and learn how to use new digital and online learning tools.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Researchers have found that people in online classes perform just as effectively as participants in conventional learning classes.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "The use of online learning is becoming a pathway for learners with sparse access to physical courses so they can complete their degrees.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "This type of mixed distance and campus-based education has recently come to be called \"blended learning\" or less often \"hybrid learning\".",
+    "mentions": [
+     "blended-learning"
+    ]
+   },
+   {
+    "s": "MOOCs (Massive Open Online Courses): Open-access online course (i.e., without specific participation restrictions) that allows for unlimited (massive) participation;",
+    "mentions": [
+     "educational-technology",
+     "massive-open-online-course"
+    ]
+   },
+   {
+    "s": "SPOCs (Small Private Online Courses): Online course that only offers a limited number of places and therefore requires some form of formal enrollment;",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Applying universal design strategies to distance learning courses as they are being developed (rather than instituting accommodations for specific students on an as-needed basis) can increase the accessibility of such courses to students with a range of abilities, disabilities, learning styles, and native languages.",
+    "mentions": [
+     "learning-styles"
+    ]
+   },
+   {
+    "s": "There is a theoretical problem with the application of traditional teaching methods to online courses because online courses may have no upper size limit.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Early proponents of Massive Open Online Courses (MOOCs) saw them as just the type of experiment that Barwick had pointed out was lacking in higher education, although Barwick himself has never advocated for MOOCs.",
+    "mentions": [
+     "educational-technology",
+     "massive-open-online-course"
+    ]
+   },
+   {
+    "s": "Walker developed a survey instrument known as the Distance Education Learning Environment Survey (DELES), which examines instructor support, student interaction, and collaboration, personal relevance, authentic learning, active learning, and student autonomy.",
+    "mentions": [
+     "active-learning"
+    ]
+   },
+   {
+    "s": "Directly linked to the accelerated development of internet communication technologies, the development of digital badges, electronic passports and massive open online courses (MOOCs) have a very direct bearing on our understanding of learning, recognition and levels as they pose a direct challenge to the status quo.",
+    "mentions": [
+     "educational-technology",
+     "massive-open-online-course"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "educational-technology",
+  "title": "Educational technology",
+  "source_article": "Educational technology",
+  "section_level": false,
+  "lane": "edtech",
+  "type": "paradigm",
+  "desc": "Use of technology in education to enhance learning and teaching",
+  "zh_candidates": {
+   "zhwiki_title": "教育科技",
+   "wikidata_labels": {
+    "zh-hans": "教育技术学",
+    "zh-hant": "教育技術學",
+    "zh-hk": "教育技術學",
+    "zh": "教育技术学"
+   },
+   "wikidata_aliases": [
+    "教學科技",
+    "教育技术"
+   ]
+  },
+  "lead": "Educational technology (often abbreviated as ed tech, edtech, or EdTech) encompasses computer hardware, software, along with educational theories and practices, used to facilitate learning and teaching. The term may also denote the industry of companies that develop educational technology. In addition to practical educational experience, educational technology draws on theoretical knowledge from various disciplines such as communication, education, psychology, sociology, artificial intelligence, and computer science. It encompasses several domains, including learning theory, computer-based training, online learning, and mobile learning (m-learning).",
+  "sentences": [
+   {
+    "s": "Accordingly, virtual education refers to a form of distance learning in which course content is delivered using various methods such as course management applications, multimedia resources, and videoconferencing.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "Online education originated from the University of Illinois in 1960.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "The Open University in Britain and the University of British Columbia (where Web CT, now incorporated into Blackboard Inc., was first developed) began a revolution of using the Internet to deliver learning, making heavy use of web-based training, online distance learning, and online discussion between students.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "Department of Education, during the 2006–2007 academic year, about 66% of postsecondary public and private schools participating in student financial aid programs offered some distance learning courses; records show 77% of enrollment in for-credit courses with an online component.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "The pandemic's extended lockdowns and focus on distance learning has attracted record-breaking amounts of venture capital to the ed-tech sector.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "This theoretical framework was developed in the early 20th century based on animal learning experiments by Ivan Pavlov, Edward Thorndike, Edward C.",
+    "mentions": [
+     "p-edward-thorndike",
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "Since behaviorism consists of the view of teaching people how to do something with rewards and punishments, it is related to training people.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "Skinner wrote extensively on improvements in teaching based on his functional analysis of verbal behavior and wrote \"The Technology of Teaching\", an attempt to dispel the myths underlying contemporary education as well as promote his system he called programmed instruction.",
+    "mentions": [
+     "p-b-f-skinner",
+     "programmed-learning"
+    ]
+   },
+   {
+    "s": "Ogden Lindsley developed a learning system, named Celeration, which was based on behavior analysis but substantially differed from Keller's and Skinner's models.",
+    "mentions": [
+     "p-b-f-skinner",
+     "p-fred-s-keller"
+    ]
+   },
+   {
+    "s": "Cognitive science underwent significant change in the 1960s and 1970s to the point that some described the period as a \"cognitive revolution\", particularly in reaction to behaviorism.",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "The Atkinson-Shiffrin memory model and Baddeley's working memory model were established as theoretical frameworks.",
+    "mentions": [
+     "atkinsonshiffrin-memory-model",
+     "p-alan-baddeley",
+     "working-memory"
+    ]
+   },
+   {
+    "s": "These theoretical perspectives influence instructional design.",
+    "mentions": [
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "Educational psychologists distinguish between several types of constructivism: individual (or psychological) constructivism, such as Piaget's theory of cognitive development, and social constructivism.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "p-jean-piaget",
+     "piaget-s-theory-of-cognitive-development",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "This form of constructivism has a primary focus on how learners construct their own meaning from new information, as they interact with reality and with other learners who bring different perspectives.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Educators utilizing a constructivist perspective may emphasize an active learning environment that may incorporate learner-centered problem-based learning, project-based learning, and inquiry-based learning, ideally involving real-world scenarios, in which students are actively engaged in critical thinking activities.",
+    "mentions": [
+     "active-learning",
+     "inquiry-based-learning",
+     "problem-based-learning",
+     "project-based-learning"
+    ]
+   },
+   {
+    "s": "\"Distributed learning\" may describe either the e-learning component of a hybrid approach, or fully online distance learning environments.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "Computer-supported collaborative learning (CSCL) uses instructional methods designed to encourage or require students to work together on learning tasks, allowing social learning.",
+    "mentions": [
+     "collaborative-learning",
+     "computer-supported-collaborative-learning",
+     "cooperative-learning",
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "CSCL is similar in concept to the terminology, \"e-learning 2.0\" and \"networked collaborative learning\" (NCL).",
+    "mentions": [
+     "collaborative-learning",
+     "computer-supported-collaborative-learning",
+     "cooperative-learning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "flipped-classroom",
+  "title": "Flipped classroom",
+  "source_article": "Flipped classroom",
+  "section_level": false,
+  "lane": "edtech",
+  "type": "pedagogy",
+  "desc": "Instructional strategy and a type of blended learning",
+  "zh_candidates": {
+   "zhwiki_title": "翻转课堂",
+   "wikidata_labels": {
+    "zh": "翻转课堂"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "A flipped classroom is an instructional strategy and a type of blended learning. It aims to increase student engagement and learning by having pupils complete readings at home, and work on live problem-solving during class time. This pedagogical style moves activities, including those that may have traditionally been considered homework, into the classroom. With a flipped classroom, students watch online lectures, collaborate in online discussions, or carry out research at home, while actively engaging concepts in the classroom with a mentor's guidance. In traditional classroom instruction, the teacher is typically the leader of a lesson, the focus of attention, and the primary disseminator of information during the class period. The teacher responds to questions while students refer directly to the teacher for guidance and feedback. Many traditional instructional models rely on lecture-style presentations of individual lessons, limiting student engagement to activities in which they work independently or in small groups on application tasks, devised by the teacher. The teacher typically takes a central role in class discussions, controlling the conversation's flow. Typically, this style of teaching also involves giving students the at-home tasks of reading from textbooks or practicing concepts by working, for example, on problem sets. The flipped classroom intentionally shifts instruction to a learner-centered model, in which students are often initially introduced to new topics outside of school, freeing up classroom time for the exploration of topics in …",
+  "sentences": [
+   {
+    "s": "A flipped classroom is an instructional strategy and a type of blended learning.",
+    "mentions": [
+     "blended-learning"
+    ]
+   },
+   {
+    "s": "The flipped classroom intentionally shifts instruction to a learner-centered model, in which students are often initially introduced to new topics outside of school, freeing up classroom time for the exploration of topics in greater depth, creating meaningful learning opportunities.",
+    "mentions": [
+     "meaningful-learning"
+    ]
+   },
+   {
+    "s": "In-class lessons accompanying flipped classroom may include activity learning or more traditional homework problems, among other practices, to engage students in the content.",
+    "mentions": [
+     "experiential-learning"
+    ]
+   },
+   {
+    "s": "Class activities vary but may include: using math manipulatives and emerging mathematical technologies, in-depth laboratory experiments, original document analysis, debate or speech presentation, current event discussions, peer reviewing, project-based learning, and skill development or concept practice Because these types of active learning allow for highly differentiated instruction, more time can be spent in class on higher-order thinking skills such as problem-finding, collaboration, design and problem solving as students tackle difficult …",
+    "mentions": [
+     "active-learning",
+     "differentiated-instruction",
+     "project-based-learning"
+    ]
+   },
+   {
+    "s": "While not directly illustrating the concept of \"flipping\" a classroom, King's work is often cited as an impetus for an inversion to allow for the educational space for active learning.",
+    "mentions": [
+     "active-learning"
+    ]
+   },
+   {
+    "s": "In their research focusing on two college economics courses, Lage, Platt, and Treglia assert that one can leverage the class time that becomes available from the inversion of the classroom (moving information presentation via lecture out of the classroom to media such as computers or VCRs) to meet the needs of students with a wide variety of learning styles.",
+    "mentions": [
+     "learning-styles"
+    ]
+   },
+   {
+    "s": "The Wisconsin Collaboratory for Enhanced Learning has built two centers to focus on flipped and blended learning.",
+    "mentions": [
+     "blended-learning"
+    ]
+   },
+   {
+    "s": "Because adaptive learning reduces student time and ensures required mastery learning, the flipped classroom became more favorable and decreased perception of responsibility.",
+    "mentions": [
+     "adaptive-learning",
+     "mastery-learning"
+    ]
+   },
+   {
+    "s": "Educational researchers have noted that the flipped classroom model draws on earlier pedagogical approaches such as constructivism, active learning, and peer instruction.",
+    "mentions": [
+     "active-learning",
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Recently, a group of researchers have also stated the importance of hybrid-flipped classroom strategy during the COVID-19 pandemic in imparting online education, particularly in context of developing economies.",
+    "mentions": [
+     "distance-education",
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "The authors noted persistent challenges such as unequal access to technology, digital skill gaps, and anxiety  to remote learning conditions.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "Individuals interested in a more problem-solving, hands-on form of learning are more likely to benefit from the flipped classroom, as it strays from a traditional lecture learning style.",
+    "mentions": [
+     "learning-styles"
+    ]
+   },
+   {
+    "s": "Flipped classrooms that rely on videos to deliver instruction suffer some of the same challenges as direct instruction.",
+    "mentions": [
+     "direct-instruction"
+    ]
+   },
+   {
+    "s": "They claim that they found that most were simply flipping and adding more traditional class work as opposed to using active learning.",
+    "mentions": [
+     "active-learning"
+    ]
+   },
+   {
+    "s": "They propose a more specific model for flipping, \"Fail, Flip, Fix, and Feed\" model which is intended to address some criticisms of flipped learning they identified, such as the lack of active learning.",
+    "mentions": [
+     "active-learning"
+    ]
+   },
+   {
+    "s": "Shown in the review, this method also increases student-teacher interactions with more time for feedback and collaborative learning.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Flipped classroom can be combined with peer instruction (Dumont, 2014), mastery learning (Bergmann and Sams, 2013), adaptive learning, gamification (Volkswagen, 2009), cooperative learning (Fortanet, González, Mira Pastor and López Ramón, 2013), inclusive education, micro feedback loops, and repeated review.",
+    "mentions": [
+     "adaptive-learning",
+     "cooperative-learning",
+     "mastery-learning"
+    ]
+   },
+   {
+    "s": "Mastery learning was briefly popular in the 1920s, and was revived by Benjamin Bloom in 1968.",
+    "mentions": [
+     "mastery-learning",
+     "p-benjamin-bloom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "intelligent-tutoring-system",
+  "title": "Intelligent tutoring system",
+  "source_article": "Intelligent tutoring system",
+  "section_level": false,
+  "lane": "edtech",
+  "type": "pedagogy",
+  "desc": "Computer system to provide instruction to learners",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh-hant": "智慧輔導系統",
+    "zh-hans": "智能辅导系统",
+    "zh-cn": "智能辅导系统",
+    "zh": "智能辅导系统"
+   },
+   "wikidata_aliases": [
+    "智慧教學系統",
+    "智能教学系统"
+   ]
+  },
+  "lead": "An intelligent tutoring system (ITS) is a computer system that imitates human tutors and aims to provide immediate and customized instruction or feedback to learners, usually without requiring intervention from a human teacher. ITSs have the common goal of enabling learning in a meaningful and effective manner by using a variety of computing technologies. There are many examples of ITSs being used in both formal education and professional settings in which they have demonstrated their capabilities and limitations. There is a close relationship between intelligent tutoring, cognitive learning theories and design; and there is ongoing research to improve the effectiveness of ITS. An ITS typically aims to replicate the demonstrated benefits of one-to-one, personalized tutoring, in contexts where students would otherwise have access to one-to-many instruction from a single teacher (e.g., classroom lectures), or no teacher at all (e.g., online homework). ITSs are often designed with the goal of providing access to high quality education to each and every student.",
+  "sentences": [
+   {
+    "s": "The concept of intelligent machines for instructional use date back as early as 1924, when Sidney Pressey of Ohio State University created a mechanical teaching machine to instruct students without a human teacher.",
+    "mentions": [
+     "p-sidney-l-pressey",
+     "teaching-machine"
+    ]
+   },
+   {
+    "s": "The Pressey Machine allowed user input and provided immediate feedback by recording their score on a counter.",
+    "mentions": [
+     "p-sidney-l-pressey"
+    ]
+   },
+   {
+    "s": "Pressey was influenced by Edward L.",
+    "mentions": [
+     "p-sidney-l-pressey"
+    ]
+   },
+   {
+    "s": "Thorndike, a learning theorist and educational psychologist at the Columbia University Teachers' College of the late 19th and early 20th centuries.",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "Thorndike posited laws for maximizing learning.",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "Thorndike's laws included the law of effect, the law of exercise, and the law of recency.",
+    "mentions": [
+     "law-of-effect",
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "By later standards, Pressey's teaching and testing machine would not be considered intelligent as it was mechanically run and was based on one question and answer at a time, but it set an early precedent for future projects.",
+    "mentions": [
+     "p-sidney-l-pressey"
+    ]
+   },
+   {
+    "s": "Skinner at Harvard University did not agree with Thorndike's learning theory of connectionism or Pressey's teaching machine.",
+    "mentions": [
+     "p-b-f-skinner",
+     "p-edward-thorndike",
+     "p-sidney-l-pressey",
+     "teaching-machine"
+    ]
+   },
+   {
+    "s": "Rather, Skinner was a behaviorist who believed that learners should construct their answers and not rely on recognition.",
+    "mentions": [
+     "behaviorism",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "He too, constructed a teaching machine with an incremental mechanical system that would reward students for correct responses to questions.",
+    "mentions": [
+     "teaching-machine"
+    ]
+   },
+   {
+    "s": "The latter part of the 1960s and 1970s saw many new CAI (Computer-Assisted instruction) projects that built on advances in computer science.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "The creation of the ALGOL programming language in 1958 enabled many schools and universities to begin developing Computer Assisted Instruction (CAI) programs.",
+    "mentions": [
+     "educational-technology",
+     "programmed-learning"
+    ]
+   },
+   {
+    "s": "Early implementations in education focused on programmed instruction (PI), a structure based on a computerized input-output system.",
+    "mentions": [
+     "programmed-learning"
+    ]
+   },
+   {
+    "s": "The programming language LOGO was created in 1967 by Wally Feurzeig, Cynthia Solomon, and Seymour Papert as a language streamlined for education.",
+    "mentions": [
+     "p-seymour-papert"
+    ]
+   },
+   {
+    "s": "A new perspective would emerge that focused on the use of computers to intelligently coach students called Intelligent Computer Assisted Instruction or Intelligent Tutoring Systems (ITS).",
+    "mentions": [
+     "educational-technology",
+     "programmed-learning"
+    ]
+   },
+   {
+    "s": "Where CAI used a behaviourist perspective on learning based on Skinner's theories (Dede & Swigger, 1988), ITS drew from work in cognitive psychology, computer science, and especially artificial intelligence.",
+    "mentions": [
+     "behaviorism",
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "This is a student-centered ITS does this by recording the progress in a student's learning and the student program changes based on the student's effort.",
+    "mentions": [
+     "student-centered-learning"
+    ]
+   },
+   {
+    "s": "Intelligent tutoring systems have been criticized for being too \"instructivist\" and removing intrinsic motivation, social learning contexts, and context realism from learning.",
+    "mentions": [
+     "observational-learning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "massive-open-online-course",
+  "title": "Massive open online course",
+  "source_article": "Massive open online course",
+  "section_level": false,
+  "lane": "edtech",
+  "type": "pedagogy",
+  "desc": "Education service on the web",
+  "zh_candidates": {
+   "zhwiki_title": "大规模开放在线课堂",
+   "wikidata_labels": {
+    "zh": "大规模开放在线课堂"
+   },
+   "wikidata_aliases": [
+    "慕课"
+   ]
+  },
+  "lead": "A massive open online course (MOOC ) or an open online course is an online course aimed at unlimited participation and open access via the Web. In addition to traditional course materials, such as filmed lectures, readings, and problem sets, many MOOCs provide interactive courses with user forums or social media discussions to support community interactions among students, professors, and teaching assistants (TAs), as well as immediate feedback to quick quizzes and assignments. MOOCs are a widely researched development in distance education, first introduced in 2008, that emerged as a popular mode of learning in 2012. Early MOOCs (cMOOCs: Connectivist MOOCs) often emphasized open-access features, such as open licensing of content, structure and learning goals, to promote the reuse and remixing of resources. Some later MOOCs (xMOOCs: extended MOOCs) use closed licenses for their course materials while maintaining free access for students.",
+  "sentences": [
+   {
+    "s": "A massive open online course (MOOC ) or an open online course is an online course aimed at unlimited participation and open access via the Web.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "MOOCs are a widely researched development in distance education, first introduced in 2008, that emerged as a popular mode of learning in 2012.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "Before the Digital Age, distance learning appeared in the form of correspondence courses in the 1890s–1920s and later radio and television broadcast of courses and early forms of e-learning.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "The 2000s saw changes in online, or e-learning and distance education, with increasing online presence, open learning opportunities, and the development of MOOCs.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "The term MOOC was coined in 2008 by Dave Cormier of Thompson Rivers University in response to a course called Connectivism and Connective Knowledge (also known as CCK08).",
+    "mentions": [
+     "connectivism"
+    ]
+   },
+   {
+    "s": "CCK08, which was led by George Siemens of Athabasca University and Stephen Downes of the National Research Council, consisted of 25 tuition-paying students in Extended Education at the University of Manitoba, as well as over 2200 online students from the general public who paid nothing.",
+    "mentions": [
+     "p-george-siemens",
+     "p-stephen-downes"
+    ]
+   },
+   {
+    "s": "Stephen Downes considers these so-called cMOOCs to be more \"creative and dynamic\" than the current xMOOCs, which he believes \"resemble television shows or digital textbooks\".",
+    "mentions": [
+     "p-stephen-downes"
+    ]
+   },
+   {
+    "s": "MOOCs from private, non-profit institutions emphasized prominent faculty members and expanded existing distance learning offerings (e.g., podcasts) into free and open online courses.",
+    "mentions": [
+     "distance-education",
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "cMOOCs are based on principles from connectivist pedagogy indicating that material should be aggregated (rather than pre-selected), remixable, re-purposable, and feeding forward (i.e. evolving materials should be targeted at future learning).  cMOOC instructional design approaches attempt to connect learners to each other to answer questions or collaborate on joint projects.",
+    "mentions": [
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "Andrew Ravenscroft of the London Metropolitan University claimed that connectivist MOOCs better support collaborative dialogue and knowledge building.",
+    "mentions": [
+     "knowledge-building"
+    ]
+   },
+   {
+    "s": "Concerned about the commercialization of online education, in 2012 MIT created the not-for-profit MITx.",
+    "mentions": [
+     "distance-education",
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "In January 2018, Brown University opened its first \"game-ified\" course on EdX.",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "The Pacific Open Learning Health Net, set up by the WHO in 2003, developed an online learning platform in 2004–05 for continuing development of health professionals.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "The role of instructors in evaluating and shaping the quality of MOOCs has emerged as a significant concern, particularly within competency-based and open learning contexts.",
+    "mentions": [
+     "operant-conditioning",
+     "shaping-psychology"
+    ]
+   },
+   {
+    "s": "The learner base for MOOCs has grown substantially over the past decade, reflecting increasing global interest in flexible, online education.",
+    "mentions": [
+     "distance-education",
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "The evolving student experience increasingly emphasizes interactive content, real-world application, and personalized learning pathways, aligning with contemporary pedagogical practices in digital education.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "One fall 2012 test by San Jose State and edX found that incorporating content from an online course into a for-credit campus-based course increased pass rates to 91% from as low as 55% without the online component.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "The extent to which practices of Open Design in educational technology are applied vary.",
+    "mentions": [
+     "educational-technology"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rhizomatic-learning",
+  "title": "Rhizomatic learning",
+  "source_article": "Rhizomatic learning",
+  "section_level": false,
+  "lane": "edtech",
+  "type": "theory",
+  "desc": "Post-structural pedagogical practices",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "Rhizomatic learning is a variety of pedagogical practices informed by the work of Gilles Deleuze and Félix Guattari. Explored initially as an application of post-structural thought to education, it has more recently been identified as methodology for net-enabled education. In contrast to goal-directed and hierarchical theories of learning, it posits that learning is most effective when it allows participants to react to evolving circumstances, preserving lines of flight that allow a fluid and continually evolving redefinition of the task at hand. In such a structure, \"the community is the curriculum\", subverting traditional notions of instructional design where objectives pre-exist student involvement.",
+  "sentences": [
+   {
+    "s": "Explored initially as an application of post-structural thought to education, it has more recently been identified as methodology for net-enabled education.",
+    "mentions": []
+   },
+   {
+    "s": "In contrast to goal-directed and hierarchical theories of learning, it posits that learning is most effective when it allows participants to react to evolving circumstances, preserving lines of flight that allow a fluid and continually evolving redefinition of the task at hand.",
+    "mentions": []
+   },
+   {
+    "s": "In such a structure, \"the community is the curriculum\", subverting traditional notions of instructional design where objectives pre-exist student involvement.",
+    "mentions": [
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "Rhizomatic learning takes its name from the rhizome, a type of plant stem which Deleuze and Guattari believed provided an interesting contrast with rooted plants.",
+    "mentions": []
+   },
+   {
+    "s": "There is a stem there, the oldest part of which dies off while simultaneously rejuvenating itself at the tip.",
+    "mentions": []
+   },
+   {
+    "s": "A rhizome does not consist of units, but of dimensions and directions.",
+    "mentions": []
+   },
+   {
+    "s": "For Deleuze and Guattari the rhizome formed a model for an epistemological alternative to Western rationalism.",
+    "mentions": []
+   },
+   {
+    "s": "Connections have been made between the rhizomatic method and John Dewey's work at least since Richard Rorty remarked that Dewey was \"waiting at the end of the road which ...",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Dewey himself remarked early in his career on the contrast between the organic and non-hierarchical nature of learning outside and inside the classroom.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "According to Dewey, learning in agrarian culture was structured conversationally, driven by student interest, and featured many links but little hierarchy:  \"There are certain points of interest and value to him in the conversation carried on: statements are made, inquiries arise, topics are discussed, and the child continually learns.\"",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "In the 1990s feminist scholars such as Mary Leach and Megan Boler began examining the application of Deleuzean thought to feminist pedagogy, particularly in the teaching of history and literature.",
+    "mentions": []
+   },
+   {
+    "s": "Other critical pedagogy theorists soon engaged with the concept.",
+    "mentions": [
+     "critical-pedagogy"
+    ]
+   },
+   {
+    "s": "Juha Suoranta and Tere Vadén, writing in 2007 about the pedagogical implications of \"wikiworld\" note:The division between a hierarchical tree-like democracy or organization and that of the rhizomeian democracy or organization not only has political implications in the ideas of \"leaderless revolution\" and networked dissidence but also educational implications in how to organize curricula ...",
+    "mentions": []
+   },
+   {
+    "s": "In this situation, teaching cannot be easily seen as an authoritarian activity but more like \"subversive activity\" (Postman & Weingartner, 1971) in which teachers, along with their students, compare information from various sources, negotiate their knowledge and experiences together, and interpret the world.\"",
+    "mentions": []
+   },
+   {
+    "s": "In addition to its association with critical pedagogy, rhizomatic learning has seen a resurgence of interest based on its connection to emergent online learning practices such as MOOCs.",
+    "mentions": [
+     "critical-pedagogy",
+     "educational-technology",
+     "massive-open-online-course"
+    ]
+   },
+   {
+    "s": "Educational researcher Terry Anderson has criticized the way in which advocates of rhizomatic learning seem to attack the idea of formal education as a whole.",
+    "mentions": []
+   },
+   {
+    "s": "George Siemens, one of the inventors of massive open online courses, has questioned the usefulness of the rhizomatic metaphor when compared to traditional network analysis:I don’t see rhizomes as possessing a similar capacity (to networks) to generate insight into learning, innovation, and complexity ...",
+    "mentions": [
+     "educational-technology",
+     "massive-open-online-course",
+     "p-george-siemens"
+    ]
+   },
+   {
+    "s": "Rhizomes then, are effective for describing the structure and form of knowledge and learning ... [h]owever, beyond the value of describing the form of curriculum as decentralized, adaptive, and organic, I'm unsure what rhizomes contribute to knowledge and learning.",
+    "mentions": []
+   }
+  ]
+ },
+ {
+  "id": "technological-pedagogical-content-knowledge",
+  "title": "Technological pedagogical content knowledge",
+  "source_article": "Technological pedagogical content knowledge",
+  "section_level": false,
+  "lane": "edtech",
+  "type": "theory",
+  "desc": "Educational technology knowledge",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "整合技术的学科教学知识"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "The Technological Pedagogical Content Knowledge (TPACK) framework is an educational model that describes the intersections between technology, pedagogy, and content for the effective integration of technology into teaching. TPACK became popular in the early 2000s. TPACK divides a teacher's contextual knowledge (XK) in teaching into three broad categories: content knowledge (CK), pedagogical knowledge (PK), and technological knowledge (TK). At the intersection of two categories are more specific forms of knowledge: pedagogical content knowledge (PCK), technological content knowledge (TCK), technological pedagogical knowledge (TPK). At the intersection of all three categories is technological pedagogical content knowledge (TPACK). Contextual knowledge also includes information apart from the three categories, such as an awareness of school policies. Researchers argue that effective technological integration involves an understanding of the relationships between all three forms of knowledge in a teaching context.",
+  "sentences": [
+   {
+    "s": "The Technological Pedagogical Content Knowledge (TPACK) framework is an educational model that describes the intersections between technology, pedagogy, and content for the effective integration of technology into teaching.",
+    "mentions": [
+     "pedagogical-content-knowledge"
+    ]
+   },
+   {
+    "s": "At the intersection of two categories are more specific forms of knowledge: pedagogical content knowledge (PCK), technological content knowledge (TCK), technological pedagogical knowledge (TPK).",
+    "mentions": [
+     "pedagogical-content-knowledge"
+    ]
+   },
+   {
+    "s": "At the intersection of all three categories is technological pedagogical content knowledge (TPACK).",
+    "mentions": [
+     "pedagogical-content-knowledge"
+    ]
+   },
+   {
+    "s": "Contextual knowledge also includes information apart from the three categories, such as an awareness of school policies.",
+    "mentions": []
+   },
+   {
+    "s": "The classic definition of PCK proposed by Shulman included one dynamic and complex relationship between two different knowledge bodies: content knowledge and pedagogical knowledge.",
+    "mentions": [
+     "p-lee-shulman"
+    ]
+   },
+   {
+    "s": "Shulman defined PCK as the blend between content and pedagogy, highlighting the teacher's comprehension of how topics should be taught according to students' diverse interests and capabilities.",
+    "mentions": [
+     "p-lee-shulman"
+    ]
+   },
+   {
+    "s": "For five years, Mishra & Koehler conducted an experiment to understand educators’ development of rich technology uses as well as helping them develop their teaching with technology.",
+    "mentions": [
+     "p-punya-mishra"
+    ]
+   },
+   {
+    "s": "In 2019, Mishra proposed an additional aspect of teacher knowledge, contextual knowledge (XK), which encompasses knowledge of not only the TPACK forms but also organisational and situational constraints, such as school policies and available technologies.",
+    "mentions": [
+     "p-punya-mishra"
+    ]
+   },
+   {
+    "s": "Scholars proposed different frames about TPACK to promote a particular view, including ways and diverse perspectives on understanding and working with technology in the classroom.",
+    "mentions": []
+   },
+   {
+    "s": "Additionally, it scaffolds the application of findings to other contexts that theoreticians, researchers, and practitioners continue to examine.",
+    "mentions": []
+   },
+   {
+    "s": "Accordingly, the TPACK model consists of three main domains, each containing one subdomain.",
+    "mentions": []
+   },
+   {
+    "s": "Pedagogical Content Knowledge (PCK), and 3.",
+    "mentions": [
+     "pedagogical-content-knowledge"
+    ]
+   },
+   {
+    "s": "In 2019, Mishra proposed a revised TPACK diagram to emphasize the context in which technology integration occurs by retitling the outer circle as Contextual Knowledge or XK.",
+    "mentions": [
+     "p-punya-mishra"
+    ]
+   },
+   {
+    "s": "As Shulman noted, CK would include knowledge of concepts, theories, ideas, organizational frameworks, knowledge of evidence and proof, as well as established practices and approaches toward developing such knowledge.",
+    "mentions": [
+     "p-lee-shulman"
+    ]
+   },
+   {
+    "s": "For teachers and educators, an effective teaching method that engages students in higher-order activities using real-world examples facilitated through different learning styles is the cornerstone of teaching and learning in the current era.",
+    "mentions": [
+     "learning-styles"
+    ]
+   },
+   {
+    "s": "Furthermore, as researchers have sought to better address how the components of XK (including online learning environments and global contexts) influence the development of TPACK, measures of TPACK have begun to include educators’ future intentions to use technology.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Additionally, researchers have also considered educators’ self-efficacy alongside TPACK.",
+    "mentions": [
+     "self-efficacy"
+    ]
+   },
+   {
+    "s": "Similar to Shulman's Pedagogical Content Knowledge (PCK), which serves as a foundation for TPACK, scholars have debated whether TPACK is integrative or transformative leading to varied and nuanced perspectives.",
+    "mentions": [
+     "p-lee-shulman",
+     "pedagogical-content-knowledge"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "technology-acceptance-model",
+  "title": "Technology acceptance model",
+  "source_article": "Technology acceptance model",
+  "section_level": false,
+  "lane": "edtech",
+  "type": "theory",
+  "desc": "Information systems theory",
+  "zh_candidates": {
+   "zhwiki_title": "技术接受模型",
+   "wikidata_labels": {
+    "zh": "技术接受模型"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "The technology acceptance model (TAM) is an information systems theory that models how users come to accept and use a technology. The actual system use is the end-point where people use the technology. Behavioral intention is a factor that leads people to use the technology. The behavioral intention (BI) is influenced by the attitude (A) which is the general impression of the technology. The model suggests that when users are presented with a new technology, a number of factors influence their decision about how and when they will use it, notably: Perceived usefulness (PU) – This was defined by Fred Davis as \"the degree to which a person believes that using a particular system would enhance their job performance\". It means whether or not someone perceives that technology to be useful for what they want to do. Perceived ease-of-use (PEOU) – Davis defined this as \"the degree to which a person believes that using a particular system would be free from effort\". If the technology is easy to use, then the barrier is conquered. If it's not easy to use and the interface is complicated, no one has a positive attitude towards it. External variables such as social influence is an important factor to determine the attitude. When these things (TAM) are in place, people will have the attitude and intention to use the technology. However, the perception may change …",
+  "sentences": [
+   {
+    "s": "The behavioral intention (BI) is influenced by the attitude (A) which is the general impression of the technology.",
+    "mentions": []
+   },
+   {
+    "s": "The model suggests that when users are presented with a new technology, a number of factors influence their decision about how and when they will use it, notably:",
+    "mentions": []
+   },
+   {
+    "s": "External variables such as social influence is an important factor to determine the attitude.",
+    "mentions": []
+   },
+   {
+    "s": "The TAM has been continuously studied and expanded—the two major upgrades being the TAM 2 and the unified theory of acceptance and use of technology (or UTAUT).",
+    "mentions": [
+     "unified-theory-of-acceptance-and-use-of-technology"
+    ]
+   },
+   {
+    "s": "A TAM 3 has also been proposed in the context of e-commerce with an inclusion of the effects of trust and perceived risk on system use.",
+    "mentions": []
+   },
+   {
+    "s": "Davis's technology acceptance model (Davis, 1989; Davis, Bagozzi, & Warshaw, 1989) is the most widely applied model of users' acceptance and usage of technology (Venkatesh, 2000).",
+    "mentions": []
+   },
+   {
+    "s": "It was developed by Fred Davis and Richard Bagozzi.",
+    "mentions": []
+   },
+   {
+    "s": "Earlier research on the diffusion of innovations also suggested a prominent role for perceived ease of use.",
+    "mentions": [
+     "diffusion-of-innovations"
+    ]
+   },
+   {
+    "s": "Legris, Ingham and Collerette suggest that TAM must be extended to include variables that account for change processes and that this could be achieved through adoption of the innovation model into TAM.",
+    "mentions": []
+   },
+   {
+    "s": "They also extended it to different settings and, using two different samples, they demonstrated the internal consistency and replication reliability of the two scales.",
+    "mentions": []
+   },
+   {
+    "s": "They were critical of the measurement model used, and postulated a different model based on three constructs: usefulness, effectiveness, and ease-of-use.",
+    "mentions": []
+   },
+   {
+    "s": "Mark Keil and his colleagues have developed (or, perhaps rendered more popularisable) Davis's model into what they call the Usefulness/EOU Grid, which is a 2×2 grid where each quadrant represents a different combination of the two attributes.",
+    "mentions": []
+   },
+   {
+    "s": "Venkatesh and Davis extended the original TAM model to explain perceived usefulness and usage intentions in terms of social influence (subjective norms, voluntariness, image) and cognitive instrumental processes (job relevance, output quality, result demonstrability, perceived ease of use).",
+    "mentions": []
+   },
+   {
+    "s": "The extended model, referred to as TAM2, was tested in both voluntary and mandatory settings.",
+    "mentions": []
+   },
+   {
+    "s": "Image – This was defined by Moore & Benbasat as \"the degree to which use of an innovation perceived to enhance one's status in one's social system\".",
+    "mentions": [
+     "p-michael-g-moore"
+    ]
+   },
+   {
+    "s": "In an attempt to integrate the main competing user acceptance models, Venkatesh et al. formulated the unified theory of acceptance and use of technology (UTAUT).",
+    "mentions": [
+     "unified-theory-of-acceptance-and-use-of-technology"
+    ]
+   },
+   {
+    "s": "UTAUT has been adopted by some recent studies in healthcare.",
+    "mentions": [
+     "unified-theory-of-acceptance-and-use-of-technology"
+    ]
+   },
+   {
+    "s": "For example, perceived self-efficacy, facilitating conditions, and systems quality  (Fathema, Shannon, Ross, 2015, Fathema, Ross, Witte, 2014).",
+    "mentions": [
+     "self-efficacy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "transactional-distance",
+  "title": "Transactional distance",
+  "source_article": "Transactional distance",
+  "section_level": false,
+  "lane": "edtech",
+  "type": "theory",
+  "desc": null,
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "Transactional distance theory was developed in the 1970s by Dr. Michael G. Moore, Distinguished Professor Emeritus of Education at the Pennsylvania State University (Moore, 1980). It is the first pedagogical theory specifically derived from analysis of teaching and learning conducted through technology as opposed to the many theories developed in the classroom. It is considered by some to be one of the few, if not the only, theory in distance education that can be used to test hypotheses. It can be used to frame experiments in tutoring or other learner support activities to assess what change there is in the outcomes of student learning, often judged by student completion (Tait, 2017). Like any theory, the transactional distance model serves as a heuristic device, a means of identifying questions for research and also a very practical instrument to be used in making these difficult instructional design decisions.",
+  "sentences": [
+   {
+    "s": "Transactional distance theory was developed in the 1970s by Dr.",
+    "mentions": []
+   },
+   {
+    "s": "Moore, Distinguished Professor Emeritus of Education at the Pennsylvania State University (Moore, 1980).",
+    "mentions": [
+     "p-michael-g-moore"
+    ]
+   },
+   {
+    "s": "It is the first pedagogical theory specifically derived from analysis of teaching and learning conducted through technology as opposed to the many theories developed in the classroom.",
+    "mentions": []
+   },
+   {
+    "s": "It is considered by some to be one of the few, if not the only, theory in distance education that can be used to test hypotheses.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "Like any theory, the transactional distance model serves as a heuristic device, a means of identifying questions for research and also a very practical instrument to be used in making these difficult instructional design decisions.",
+    "mentions": [
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "The theory consists of a set of principles and a model that defines the pedagogical aspects of education (as contrasted with others such as management and policy) in three sets of variables.",
+    "mentions": []
+   },
+   {
+    "s": "The first set consists of elements describing the structure of what is designed to be learned, the second in the interaction or dialog between teacher and learners when that structured program is implemented, and the third is the idiosyncrasies of each individual learner with priority given to the potential self-management or autonomy of the students who interact with teachers within the designed structure (Moore & Kearsley, 2012).",
+    "mentions": [
+     "p-michael-g-moore"
+    ]
+   },
+   {
+    "s": "Transactional distance theory states that when an instructional designer makes decisions, these decisions will result in a certain amount of structure, dialog and autonomy.",
+    "mentions": [
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "These amounts can be either unwitting consequences of the instructional design process, or the result of conscious instructional design decisions.",
+    "mentions": [
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "Moore defines as “a psychological and communication space to be crossed, a space of potential misunderstanding between the inputs of instructor and those of the learner.",
+    "mentions": [
+     "p-michael-g-moore"
+    ]
+   },
+   {
+    "s": "A number of researchers have used Moore's theory as the theoretical underpinning for the development of a number of statistically valid and reliable scales to measure transactional distances.",
+    "mentions": [
+     "p-michael-g-moore"
+    ]
+   },
+   {
+    "s": "Zhang’s Scale of Transactional Distance (2003): By the turn of the millennium, distance education had evolved from being synonymous with correspondence courses to being largely web-based.",
+    "mentions": [
+     "distance-education"
+    ]
+   },
+   {
+    "s": "Aixu (Monica) Zhang built on Michael G.",
+    "mentions": []
+   },
+   {
+    "s": "Moore's theory by proposing that transactional distance could be viewed as a measure of the student's difficulty in becoming actively engaged with their online learning environment.",
+    "mentions": [
+     "educational-technology",
+     "p-michael-g-moore"
+    ]
+   },
+   {
+    "s": "She defined transactional distance by four sets of variables (the Transactional Distance between Students and Students (TDSS), the Transactional Distance between Students and the Teacher (TDST), the Transactional Distance between the Student and the Content (TDSC), and the Transactional Distance between the Student and the Instructional Technology (TDSI).",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Relative Proximity Theory (Swart et al., 2013): Zhang's Scale of Transactional Distance provides a numerical measure for transactional distance based on a five-point Likert Scale.",
+    "mentions": []
+   },
+   {
+    "s": "Revised Scale of Transactional Distance (Paul et al., 2015): There are many changes in the educational environment that have occurred since Zhang developed her Scale of Transactional Distance: Online education is the fastest growing segment of higher education, mobile computing has become ubiquitous, MOOC's provide an unprecedented amount of online content to learners and instructors alike.",
+    "mentions": [
+     "distance-education",
+     "educational-technology",
+     "massive-open-online-course"
+    ]
+   },
+   {
+    "s": "Moore's Theory of Transactional Distance to measure the transactional distances of students who are conducting research in virtual group collaborative environments.",
+    "mentions": [
+     "p-michael-g-moore"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unified-theory-of-acceptance-and-use-of-technology",
+  "title": "Unified theory of acceptance and use of technology",
+  "source_article": "Unified theory of acceptance and use of technology",
+  "section_level": false,
+  "lane": "edtech",
+  "type": "theory",
+  "desc": "Information systems user theory",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "The unified theory of acceptance and use of technology (UTAUT) is a technology acceptance model formulated by Venkatesh and others in \"User acceptance of information technology: Toward a unified view\" in the organisational context. The UTAUT aims to explain user intentions to use an information system and subsequent usage behavior. The theory holds that there are four key constructs: performance expectancy, effort expectancy, social influence, and facilitating conditions. The first three are direct determinants of usage intention, which is a direct determinant of use behavior, whereas the fourth is a direct determinant of use behavior. Gender, age, experience, and voluntariness of use are posited to moderate the impact of the four key constructs on usage intention and behavior. The theory was developed through a review and consolidation of the constructs of eight models that earlier research had employed to explain information systems usage behaviour (theory of reasoned action, technology acceptance model, motivational model, theory of planned behavior, a combined theory of planned behavior/technology acceptance model, model of personal computer use, diffusion of innovations theory, and social cognitive theory). Subsequent validation by Venkatesh et al. (2003) of UTAUT in a longitudinal study found it to account for 70% of the variance in Behavioural Intention to Use (BI) and about 50% in actual use. Venkatesh, Thong, and Xu (2012), extended the unified theory of acceptance and use of technology (UTAUT) to consumer …",
+  "sentences": [
+   {
+    "s": "The unified theory of acceptance and use of technology (UTAUT) is a technology acceptance model formulated by Venkatesh and others in \"User acceptance of information technology: Toward a unified view\" in the organisational context.",
+    "mentions": [
+     "technology-acceptance-model"
+    ]
+   },
+   {
+    "s": "The theory was developed through a review and consolidation of the constructs of eight models that earlier research had employed to explain information systems usage behaviour (theory of reasoned action, technology acceptance model, motivational model, theory of planned behavior, a combined theory of planned behavior/technology acceptance model, model of personal computer use, diffusion of innovations theory, and social cognitive theory).",
+    "mentions": [
+     "diffusion-of-innovations",
+     "social-cognitive-theory",
+     "technology-acceptance-model"
+    ]
+   },
+   {
+    "s": "(2003) of UTAUT in a longitudinal study found it to account for 70% of the variance in Behavioural Intention to Use (BI) and about 50% in actual use.",
+    "mentions": []
+   },
+   {
+    "s": "Venkatesh, Thong, and Xu (2012), extended the unified theory of acceptance and use of technology (UTAUT)  to consumer context popularly known as UTAUT2 by incorporating three new constructs into UTAUT: hedonic motivation, price value, and habit.",
+    "mentions": []
+   },
+   {
+    "s": "Koivumäki et al. applied UTAUT to study the perceptions of 243 individuals in northern Finland toward mobile services and technology and found that time spent using the devices did not affect consumer perceptions, but familiarity with the devices and user skills did have an impact.",
+    "mentions": []
+   },
+   {
+    "s": "Eckhardt et al. applied UTAUT to study social influence of workplace referent groups (superiors, colleagues) on intention to adopt technology in 152 German companies and found significant impact of social influence from workplace referents on information technology adoption.",
+    "mentions": []
+   },
+   {
+    "s": "Curtis et al. applied UTAUT to the adoption of social media by 409 United States nonprofit organizations.",
+    "mentions": []
+   },
+   {
+    "s": "UTAUT had not been previously applied to the use of social media in public relations.",
+    "mentions": []
+   },
+   {
+    "s": "Verhoeven et al. applied UTAUT to study computer use frequency in 714 university freshmen in Belgium and found that UTAUT was also useful in explaining varying frequencies of computer use and differences in information and communication technology skills in secondary school and in the university.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Welch et al. applied UTAUT to study factors contributing to Mobile learning adoption among 118 museum staff in England.",
+    "mentions": []
+   },
+   {
+    "s": "UTAUT had not been previously applied to the use of just-in-time knowledge interventions to development technological knowledge within the museum sector.",
+    "mentions": []
+   },
+   {
+    "s": "Williams,  Rana, and Dwivedi (2015), conducted a systematic review of 174 articles that have used the unified theory of acceptance and use of technology (UTAUT).",
+    "mentions": []
+   },
+   {
+    "s": "He proposed instead a unified theory that coheres the \"many splinters of knowledge\" to explain decision making.",
+    "mentions": []
+   },
+   {
+    "s": "Van Raaij and Schepers criticized the UTAUT as being less parsimonious than the previous Technology Acceptance Model and TAM2 because its high R2 is only achieved when moderating key relationships with up to four variables.",
+    "mentions": [
+     "technology-acceptance-model"
+    ]
+   },
+   {
+    "s": "Li suggested that using moderators to artificially achieve high R2 in UTAUT is unnecessary and also impractical for understanding organizational technology adoption, and demonstrated that good predictive power can be achieved even with simple models when proper initial screening procedures are applied.",
+    "mentions": []
+   },
+   {
+    "s": "(2019), critically reviewed the Unified Theory of Acceptance and Use of Technology (UTAUT) through combination of meta-analysis and structural equation modelling (MASEM) techniques.",
+    "mentions": []
+   },
+   {
+    "s": "They critiqued UTAUT moderators may not be applicable to all contexts, to include missing path from facilitating conditions to behavioural intention, and theorizing individual characteristics variable such as attitude omitted in the original UTAUT model.",
+    "mentions": []
+   }
+  ]
+ }
+]

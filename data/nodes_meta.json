@@ -1,0 +1,1805 @@
+{
+ "nodes": [
+  {
+   "title": "Behaviorism",
+   "lane": "behaviorism",
+   "type": "paradigm",
+   "id": "behaviorism",
+   "article": "Behaviorism",
+   "qid": "Q168338",
+   "zhwiki": "行为主义 (心理学)",
+   "desc": "Systematic approach to understanding the behavior of humans and other animals"
+  },
+  {
+   "title": "Classical conditioning",
+   "lane": "behaviorism",
+   "type": "theory",
+   "id": "classical-conditioning",
+   "article": "Classical conditioning",
+   "qid": "Q212737",
+   "zhwiki": "古典制約",
+   "desc": "Aspect of learning procedure"
+  },
+  {
+   "title": "Operant conditioning",
+   "lane": "behaviorism",
+   "type": "theory",
+   "id": "operant-conditioning",
+   "article": "Operant conditioning",
+   "qid": "Q847079",
+   "zhwiki": "操作制約",
+   "desc": "Type of associative learning process for behavioral modification"
+  },
+  {
+   "title": "Law of effect",
+   "lane": "behaviorism",
+   "type": "concept",
+   "id": "law-of-effect",
+   "article": "Law of effect",
+   "qid": "Q3174035",
+   "zhwiki": "效果律",
+   "desc": "Psychological principle; champions trial and error as root of learning"
+  },
+  {
+   "title": "Shaping (psychology)",
+   "lane": "behaviorism",
+   "type": "concept",
+   "id": "shaping-psychology",
+   "article": "Shaping (psychology)",
+   "qid": "Q1066177",
+   "zhwiki": null,
+   "desc": "Psychological paradigm for behavior analysis"
+  },
+  {
+   "title": "Radical behaviorism",
+   "lane": "behaviorism",
+   "type": "theory",
+   "id": "radical-behaviorism",
+   "article": "Radical behaviorism",
+   "qid": "Q3622161",
+   "zhwiki": null,
+   "desc": "Term pioneered by B.F. Skinner"
+  },
+  {
+   "title": "Latent learning",
+   "lane": "behaviorism",
+   "type": "concept",
+   "id": "latent-learning",
+   "article": "Latent learning",
+   "qid": "Q6495497",
+   "zhwiki": null,
+   "desc": "Subconscious retention of information without reinforcement"
+  },
+  {
+   "title": "Programmed learning",
+   "lane": "behaviorism",
+   "type": "pedagogy",
+   "id": "programmed-learning",
+   "article": "Programmed learning",
+   "qid": "Q1649174",
+   "zhwiki": "編序教學法",
+   "desc": "Use of programmed texts or teaching machines"
+  },
+  {
+   "title": "Teaching machine",
+   "lane": "behaviorism",
+   "type": "pedagogy",
+   "id": "teaching-machine",
+   "article": "Teaching machine",
+   "qid": "Q16135865",
+   "zhwiki": null,
+   "desc": "Educational mechanical device"
+  },
+  {
+   "title": "Cognitivism (psychology)",
+   "lane": "cognitivism",
+   "type": "paradigm",
+   "id": "cognitivism-psychology",
+   "article": "Cognitivism (psychology)",
+   "qid": "Q23382",
+   "zhwiki": "認知主義",
+   "desc": "Theoretical framework for understanding the mind"
+  },
+  {
+   "title": "Information processing theory",
+   "lane": "cognitivism",
+   "type": "theory",
+   "id": "information-processing-theory",
+   "article": "Information processing theory",
+   "qid": "Q2910843",
+   "zhwiki": "訊息處理理論",
+   "desc": "Approach to the study of cognitive development"
+  },
+  {
+   "title": "Atkinson–Shiffrin memory model",
+   "lane": "cognitivism",
+   "type": "theory",
+   "id": "atkinsonshiffrin-memory-model",
+   "article": "Atkinson–Shiffrin memory model",
+   "qid": "Q4815941",
+   "zhwiki": null,
+   "desc": "Model of human memory"
+  },
+  {
+   "title": "Working memory",
+   "lane": "cognitivism",
+   "type": "concept",
+   "id": "working-memory",
+   "article": "Working memory",
+   "qid": "Q11337567",
+   "zhwiki": "工作记忆",
+   "desc": "Cognitive system for temporarily holding information"
+  },
+  {
+   "title": "Schema (psychology)",
+   "lane": "cognitivism",
+   "type": "concept",
+   "id": "schema-psychology",
+   "article": "Schema (psychology)",
+   "qid": "Q1051200",
+   "zhwiki": "基模 (心理學)",
+   "desc": "Pattern of thought or behavior"
+  },
+  {
+   "title": "Cognitive load",
+   "lane": "cognitivism",
+   "type": "theory",
+   "id": "cognitive-load",
+   "article": "Cognitive load",
+   "qid": "Q1107019",
+   "zhwiki": "認知負荷",
+   "desc": "Effort being used in the working memory"
+  },
+  {
+   "title": "Split attention effect",
+   "lane": "cognitivism",
+   "type": "concept",
+   "id": "split-attention-effect",
+   "article": "Split attention effect",
+   "qid": "Q1745265",
+   "zhwiki": "注意力分散效应",
+   "desc": "Learning effect inherent within some poorly designed instructional material safe"
+  },
+  {
+   "title": "Worked-example effect",
+   "lane": "cognitivism",
+   "type": "concept",
+   "id": "worked-example-effect",
+   "article": "Worked-example effect",
+   "qid": "Q8034667",
+   "zhwiki": null,
+   "desc": "Aspect of cognitive load theory"
+  },
+  {
+   "title": "Modality effect",
+   "lane": "cognitivism",
+   "type": "concept",
+   "id": "modality-effect",
+   "article": "Modality effect",
+   "qid": "Q6888033",
+   "zhwiki": null,
+   "desc": "term used in experimental psychology"
+  },
+  {
+   "title": "E-learning (theory)",
+   "lane": "cognitivism",
+   "type": "theory",
+   "id": "e-learning-theory",
+   "article": "E-learning (theory)",
+   "qid": "Q5819925",
+   "zhwiki": null,
+   "desc": "Cognitive science principles of effective multimedia learning"
+  },
+  {
+   "title": "Dual-coding theory",
+   "lane": "cognitivism",
+   "type": "theory",
+   "id": "dual-coding-theory",
+   "article": "Dual-coding theory",
+   "qid": "Q4118865",
+   "zhwiki": "雙碼理論",
+   "desc": "Theory of cognition"
+  },
+  {
+   "title": "Levels of processing model",
+   "lane": "cognitivism",
+   "type": "theory",
+   "id": "levels-of-processing-model",
+   "article": "Levels of processing model",
+   "qid": "Q943817",
+   "zhwiki": null,
+   "desc": "Psychological model of memory"
+  },
+  {
+   "title": "Chunking (psychology)",
+   "lane": "cognitivism",
+   "type": "concept",
+   "id": "chunking-psychology",
+   "article": "Chunking (psychology)",
+   "qid": "Q1089605",
+   "zhwiki": null,
+   "desc": "Cognitive psychology process"
+  },
+  {
+   "title": "Meaningful learning",
+   "lane": "cognitivism",
+   "type": "theory",
+   "id": "meaningful-learning",
+   "article": "Meaningful learning",
+   "qid": "Q4896466",
+   "zhwiki": "有意义学习",
+   "desc": "Learning methodology"
+  },
+  {
+   "title": "Spacing effect",
+   "lane": "cognitivism",
+   "type": "concept",
+   "id": "spacing-effect",
+   "article": "Spacing effect",
+   "qid": "Q1095859",
+   "zhwiki": null,
+   "desc": "Psychological effect that people learn more by spreading studying out in time"
+  },
+  {
+   "title": "Spaced repetition",
+   "lane": "cognitivism",
+   "type": "pedagogy",
+   "id": "spaced-repetition",
+   "article": "Spaced repetition",
+   "qid": "Q1095869",
+   "zhwiki": "间隔重复",
+   "desc": "Learning technique performed with flashcards"
+  },
+  {
+   "title": "Testing effect",
+   "lane": "cognitivism",
+   "type": "concept",
+   "id": "testing-effect",
+   "article": "Testing effect",
+   "qid": "Q7705913",
+   "zhwiki": null,
+   "desc": "Memory effect in educational psychology"
+  },
+  {
+   "title": "Desirable difficulty",
+   "lane": "cognitivism",
+   "type": "concept",
+   "id": "desirable-difficulty",
+   "article": "Desirable difficulty",
+   "qid": "Q25313480",
+   "zhwiki": null,
+   "desc": "Concept that some difficulty can assist learning"
+  },
+  {
+   "title": "Forgetting curve",
+   "lane": "cognitivism",
+   "type": "concept",
+   "id": "forgetting-curve",
+   "article": "Forgetting curve",
+   "qid": "Q949167",
+   "zhwiki": "遗忘曲线",
+   "desc": "Decline of memory retention in time"
+  },
+  {
+   "title": "Metacognition",
+   "lane": "cognitivism",
+   "type": "concept",
+   "id": "metacognition",
+   "article": "Metacognition",
+   "qid": "Q1126970",
+   "zhwiki": "後設認知",
+   "desc": "Self-awareness about thinking, higher-order thinking skills"
+  },
+  {
+   "title": "Transfer of learning",
+   "lane": "cognitivism",
+   "type": "concept",
+   "id": "transfer-of-learning",
+   "article": "Transfer of learning",
+   "qid": "Q1820378",
+   "zhwiki": "学习迁移",
+   "desc": "Educational psychology concept"
+  },
+  {
+   "title": "Theory of multiple intelligences",
+   "lane": "cognitivism",
+   "type": "theory",
+   "id": "theory-of-multiple-intelligences",
+   "article": "Theory of multiple intelligences",
+   "qid": "Q261719",
+   "zhwiki": "多元智能理論",
+   "desc": "Educational model of human intelligence"
+  },
+  {
+   "title": "Constructivism (philosophy of education)",
+   "lane": "constructivism",
+   "type": "paradigm",
+   "id": "constructivism-philosophy-of-education",
+   "article": "Constructivism (philosophy of education)",
+   "qid": "Q857647",
+   "zhwiki": "建構主義 (學習理論)",
+   "desc": "Theory of knowledge"
+  },
+  {
+   "title": "Piaget's theory of cognitive development",
+   "lane": "constructivism",
+   "type": "theory",
+   "id": "piaget-s-theory-of-cognitive-development",
+   "article": "Piaget's theory of cognitive development",
+   "qid": "Q551897",
+   "zhwiki": "認知發展論",
+   "desc": "Theory that discusses human intelligence from an epistemological perspective"
+  },
+  {
+   "title": "Genetic epistemology",
+   "lane": "constructivism",
+   "type": "theory",
+   "id": "genetic-epistemology",
+   "article": "Genetic epistemology",
+   "qid": "Q1502119",
+   "zhwiki": null,
+   "desc": "Study of the origins of knowledge"
+  },
+  {
+   "title": "Radical constructivism",
+   "lane": "constructivism",
+   "type": "theory",
+   "id": "radical-constructivism",
+   "article": "Radical constructivism",
+   "qid": "Q26897137",
+   "zhwiki": null,
+   "desc": "Position of epistemology"
+  },
+  {
+   "title": "Constructionism (learning theory)",
+   "lane": "constructivism",
+   "type": "theory",
+   "id": "constructionism-learning-theory",
+   "article": "Constructionism (learning theory)",
+   "qid": "Q597136",
+   "zhwiki": null,
+   "desc": "Learning theory involving the construction of mental models"
+  },
+  {
+   "title": "Discovery learning",
+   "lane": "constructivism",
+   "type": "pedagogy",
+   "id": "discovery-learning",
+   "article": "Discovery learning",
+   "qid": "Q1393166",
+   "zhwiki": "發現式學習",
+   "desc": "Technique of inquiry-based learning"
+  },
+  {
+   "title": "Spiral approach",
+   "lane": "constructivism",
+   "type": "pedagogy",
+   "id": "spiral-approach",
+   "article": "Spiral approach",
+   "qid": "Q2311027",
+   "zhwiki": null,
+   "desc": "Teaching technique"
+  },
+  {
+   "title": "Problem-based learning",
+   "lane": "constructivism",
+   "type": "pedagogy",
+   "id": "problem-based-learning",
+   "article": "Problem-based learning",
+   "qid": "Q1060990",
+   "zhwiki": "問題導向學習",
+   "desc": "Learner-centric pedagogy"
+  },
+  {
+   "title": "Inquiry-based learning",
+   "lane": "constructivism",
+   "type": "pedagogy",
+   "id": "inquiry-based-learning",
+   "article": "Inquiry-based learning",
+   "qid": "Q3623716",
+   "zhwiki": null,
+   "desc": "Form of active learning"
+  },
+  {
+   "title": "Project-based learning",
+   "lane": "constructivism",
+   "type": "pedagogy",
+   "id": "project-based-learning",
+   "article": "Project-based learning",
+   "qid": "Q1753447",
+   "zhwiki": "專題研習",
+   "desc": "Learner centric pedagogy"
+  },
+  {
+   "title": "Conceptual change",
+   "lane": "constructivism",
+   "type": "theory",
+   "id": "conceptual-change",
+   "article": "Conceptual change",
+   "qid": "Q3823192",
+   "zhwiki": null,
+   "desc": null
+  },
+  {
+   "title": "Cultural-historical psychology",
+   "lane": "sociocultural",
+   "type": "paradigm",
+   "id": "cultural-historical-psychology",
+   "article": "Cultural-historical psychology",
+   "qid": "Q1628821",
+   "zhwiki": null,
+   "desc": "Branch of psychology"
+  },
+  {
+   "title": "Social constructivism",
+   "lane": "sociocultural",
+   "type": "theory",
+   "id": "social-constructivism",
+   "article": "Social constructivism",
+   "qid": "Q1135710",
+   "zhwiki": null,
+   "desc": "Sociological theory of knowledge"
+  },
+  {
+   "title": "Zone of proximal development",
+   "lane": "sociocultural",
+   "type": "concept",
+   "id": "zone-of-proximal-development",
+   "article": "Zone of proximal development",
+   "qid": "Q1053392",
+   "zhwiki": "近側發展區間",
+   "desc": "Concept in educational psychology"
+  },
+  {
+   "title": "Instructional scaffolding",
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "id": "instructional-scaffolding",
+   "article": "Instructional scaffolding",
+   "qid": "Q1235043",
+   "zhwiki": "鷹架理論",
+   "desc": "Support given to a student by an instructor"
+  },
+  {
+   "title": "Gradual release of responsibility",
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "id": "gradual-release-of-responsibility",
+   "article": "Gradual release of responsibility",
+   "qid": "Q5591995",
+   "zhwiki": null,
+   "desc": "Style of teaching"
+  },
+  {
+   "title": "Activity theory",
+   "lane": "sociocultural",
+   "type": "theory",
+   "id": "activity-theory",
+   "article": "Activity theory",
+   "qid": "Q1819937",
+   "zhwiki": "活動理論",
+   "desc": "Soviet psychological framework"
+  },
+  {
+   "title": "Cultural-historical activity theory",
+   "lane": "sociocultural",
+   "type": "theory",
+   "id": "cultural-historical-activity-theory",
+   "article": "Cultural-historical activity theory",
+   "qid": "Q22907585",
+   "zhwiki": null,
+   "desc": "Theoretical framework in psychology"
+  },
+  {
+   "title": "Situated learning",
+   "lane": "sociocultural",
+   "type": "theory",
+   "id": "situated-learning",
+   "article": "Situated learning",
+   "qid": "Q2290699",
+   "zhwiki": "情境式學習",
+   "desc": "Theory of learning"
+  },
+  {
+   "title": "Situated cognition",
+   "lane": "sociocultural",
+   "type": "theory",
+   "id": "situated-cognition",
+   "article": "Situated cognition",
+   "qid": "Q7532125",
+   "zhwiki": null,
+   "desc": "Hypothesis that knowing is inseparable from doing"
+  },
+  {
+   "title": "Community of practice",
+   "lane": "sociocultural",
+   "type": "concept",
+   "id": "community-of-practice",
+   "article": "Community of practice",
+   "qid": "Q936635",
+   "zhwiki": "實踐社群",
+   "desc": "Community"
+  },
+  {
+   "title": "Legitimate peripheral participation",
+   "lane": "sociocultural",
+   "type": "concept",
+   "id": "legitimate-peripheral-participation",
+   "article": "Legitimate peripheral participation",
+   "qid": "Q6518483",
+   "zhwiki": null,
+   "desc": "how newcomers become old-timers in a community of practice"
+  },
+  {
+   "title": "Cognitive apprenticeship",
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "id": "cognitive-apprenticeship",
+   "article": "Cognitive apprenticeship",
+   "qid": "Q1038075",
+   "zhwiki": null,
+   "desc": "Theory that emphasizes the importance of the process"
+  },
+  {
+   "title": "Distributed cognition",
+   "lane": "sociocultural",
+   "type": "theory",
+   "id": "distributed-cognition",
+   "article": "Distributed cognition",
+   "qid": "Q7551870",
+   "zhwiki": null,
+   "desc": "Psychologic theory"
+  },
+  {
+   "title": "Embodied cognition",
+   "lane": "sociocultural",
+   "type": "theory",
+   "id": "embodied-cognition",
+   "article": "Embodied cognition",
+   "qid": "Q1335050",
+   "zhwiki": "體化認知",
+   "desc": "Interdisciplinary theory"
+  },
+  {
+   "title": "Reciprocal teaching",
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "id": "reciprocal-teaching",
+   "article": "Reciprocal teaching",
+   "qid": "Q7302476",
+   "zhwiki": null,
+   "desc": "Instructional method"
+  },
+  {
+   "title": "Collaborative learning",
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "id": "collaborative-learning",
+   "article": "Collaborative learning",
+   "qid": "Q2349659",
+   "zhwiki": "协作学习",
+   "desc": "Situation in which two or more people learn or attempt to learn something together"
+  },
+  {
+   "title": "Cooperative learning",
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "id": "cooperative-learning",
+   "article": "Cooperative learning",
+   "qid": "Q303446",
+   "zhwiki": "合作学习",
+   "desc": "Educational approach which arranges students into cooperative groups"
+  },
+  {
+   "title": "Jigsaw (teaching technique)",
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "id": "jigsaw-teaching-technique",
+   "article": "Jigsaw (teaching technique)",
+   "qid": "Q356040",
+   "zhwiki": null,
+   "desc": "teaching method"
+  },
+  {
+   "title": "Knowledge building",
+   "lane": "sociocultural",
+   "type": "theory",
+   "id": "knowledge-building",
+   "article": "Knowledge building",
+   "qid": "Q1164468",
+   "zhwiki": null,
+   "desc": "Learning theory"
+  },
+  {
+   "title": "Humanistic psychology",
+   "lane": "experiential",
+   "type": "paradigm",
+   "id": "humanistic-psychology",
+   "article": "Humanistic psychology",
+   "qid": "Q23364",
+   "zhwiki": "人本主义心理学",
+   "desc": "Psychological perspective"
+  },
+  {
+   "title": "Humanistic education",
+   "lane": "experiential",
+   "type": "theory",
+   "id": "humanistic-education",
+   "article": "Humanistic education",
+   "qid": "Q355534",
+   "zhwiki": null,
+   "desc": "Education based on humanistic psychology"
+  },
+  {
+   "title": "Maslow's hierarchy of needs",
+   "lane": "experiential",
+   "type": "theory",
+   "id": "maslow-s-hierarchy-of-needs",
+   "article": "Maslow's hierarchy of needs",
+   "qid": "Q179515",
+   "zhwiki": "马斯洛需求层次理论",
+   "desc": "Theory of developmental psychology"
+  },
+  {
+   "title": "Student-centered learning",
+   "lane": "experiential",
+   "type": "pedagogy",
+   "id": "student-centered-learning",
+   "article": "Student-centered learning",
+   "qid": "Q3622733",
+   "zhwiki": null,
+   "desc": "Methods of teaching"
+  },
+  {
+   "title": "Progressive education",
+   "lane": "experiential",
+   "type": "paradigm",
+   "id": "progressive-education",
+   "article": "Progressive education",
+   "qid": "Q834933",
+   "zhwiki": "进步主义教育",
+   "desc": "Pedagogical movement"
+  },
+  {
+   "title": "Experiential education",
+   "lane": "experiential",
+   "type": "theory",
+   "id": "experiential-education",
+   "article": "Experiential education",
+   "qid": "Q20825837",
+   "zhwiki": null,
+   "desc": "Philosophy of education"
+  },
+  {
+   "title": "Learning-by-doing",
+   "lane": "experiential",
+   "type": "pedagogy",
+   "id": "learning-by-doing",
+   "article": "Learning-by-doing",
+   "qid": "Q6510090",
+   "zhwiki": null,
+   "desc": "Theory of education advocating a hands-on approach"
+  },
+  {
+   "title": "Experiential learning",
+   "lane": "experiential",
+   "type": "theory",
+   "id": "experiential-learning",
+   "article": "Experiential learning",
+   "qid": "Q1307600",
+   "zhwiki": null,
+   "desc": "Theory and philosophy of learning"
+  },
+  {
+   "title": "Kolb's experiential learning",
+   "lane": "experiential",
+   "type": "theory",
+   "id": "kolb-s-experiential-learning",
+   "article": "Kolb's experiential learning",
+   "qid": "Q25053701",
+   "zhwiki": null,
+   "desc": "Learning theory"
+  },
+  {
+   "title": "Reflective practice",
+   "lane": "experiential",
+   "type": "concept",
+   "id": "reflective-practice",
+   "article": "Reflective practice",
+   "qid": "Q7307322",
+   "zhwiki": "反省實踐",
+   "desc": "Ability to reflect on one's actions so as to engage in a process of continuous learning"
+  },
+  {
+   "title": "Andragogy",
+   "lane": "experiential",
+   "type": "theory",
+   "id": "andragogy",
+   "article": "Andragogy",
+   "qid": "Q465899",
+   "zhwiki": null,
+   "desc": "Methods and principles in adult education"
+  },
+  {
+   "title": "Transformative learning",
+   "lane": "experiential",
+   "type": "theory",
+   "id": "transformative-learning",
+   "article": "Transformative learning",
+   "qid": "Q7834111",
+   "zhwiki": null,
+   "desc": "Type of learning powerful enough to revise worldview and self-perception"
+  },
+  {
+   "title": "Critical pedagogy",
+   "lane": "experiential",
+   "type": "theory",
+   "id": "critical-pedagogy",
+   "article": "Critical pedagogy",
+   "qid": "Q1519217",
+   "zhwiki": "批判教育學",
+   "desc": "Philosophy of education"
+  },
+  {
+   "title": "Learning styles",
+   "lane": "experiential",
+   "type": "theory",
+   "id": "learning-styles",
+   "article": "Learning styles",
+   "qid": "Q1820370",
+   "zhwiki": "学习风格",
+   "desc": "Theories that aim to account for differences in individuals' learning"
+  },
+  {
+   "title": "Social learning theory",
+   "lane": "motivation",
+   "type": "theory",
+   "id": "social-learning-theory",
+   "article": "Social learning theory",
+   "qid": "Q2337214",
+   "zhwiki": null,
+   "desc": "Theory of learning and behaviour"
+  },
+  {
+   "title": "Social cognitive theory",
+   "lane": "motivation",
+   "type": "theory",
+   "id": "social-cognitive-theory",
+   "article": "Social cognitive theory",
+   "qid": "Q383646",
+   "zhwiki": "社会认知理论",
+   "desc": "Theory in psychology"
+  },
+  {
+   "title": "Self-efficacy",
+   "lane": "motivation",
+   "type": "concept",
+   "id": "self-efficacy",
+   "article": "Self-efficacy",
+   "qid": "Q1153659",
+   "zhwiki": "自我效能",
+   "desc": "Psychology concept"
+  },
+  {
+   "title": "Observational learning",
+   "lane": "motivation",
+   "type": "concept",
+   "id": "observational-learning",
+   "article": "Observational learning",
+   "qid": "Q1143725",
+   "zhwiki": "观察学习",
+   "desc": "Learning that occurs through observing the behaviour of others"
+  },
+  {
+   "title": "Reciprocal determinism",
+   "lane": "motivation",
+   "type": "concept",
+   "id": "reciprocal-determinism",
+   "article": "Reciprocal determinism",
+   "qid": "Q7302464",
+   "zhwiki": "相互決定論",
+   "desc": "Theory in psychology on behavior"
+  },
+  {
+   "title": "Self-determination theory",
+   "lane": "motivation",
+   "type": "theory",
+   "id": "self-determination-theory",
+   "article": "Self-determination theory",
+   "qid": "Q1433910",
+   "zhwiki": "自我決定論",
+   "desc": "Macro theory of human motivation and personality"
+  },
+  {
+   "title": "Cognitive evaluation theory",
+   "lane": "motivation",
+   "type": "theory",
+   "id": "cognitive-evaluation-theory",
+   "article": "Cognitive evaluation theory",
+   "qid": "Q5141207",
+   "zhwiki": null,
+   "desc": "Psychological theory on internal motivation"
+  },
+  {
+   "title": "Overjustification effect",
+   "lane": "motivation",
+   "type": "concept",
+   "id": "overjustification-effect",
+   "article": "Overjustification effect",
+   "qid": "Q389385",
+   "zhwiki": null,
+   "desc": "Psychological phenomenon"
+  },
+  {
+   "title": "Expectancy-value theory",
+   "lane": "motivation",
+   "type": "theory",
+   "id": "expectancy-value-theory",
+   "article": "Expectancy-value theory",
+   "qid": "Q1076067",
+   "zhwiki": null,
+   "desc": "Behavioral theory"
+  },
+  {
+   "title": "Goal orientation",
+   "lane": "motivation",
+   "type": "theory",
+   "id": "goal-orientation",
+   "article": "Goal orientation",
+   "qid": "Q5575175",
+   "zhwiki": null,
+   "desc": "Social-cognitive motivational disposition"
+  },
+  {
+   "title": "Attribution (psychology)",
+   "lane": "motivation",
+   "type": "theory",
+   "id": "attribution-psychology",
+   "article": "Attribution (psychology)",
+   "qid": "Q900584",
+   "zhwiki": null,
+   "desc": "Process by which individuals explain causes of behavior and events"
+  },
+  {
+   "title": "Learned helplessness",
+   "lane": "motivation",
+   "type": "concept",
+   "id": "learned-helplessness",
+   "article": "Learned helplessness",
+   "qid": "Q618018",
+   "zhwiki": "習得性失助",
+   "desc": "Psychological behavior"
+  },
+  {
+   "title": "Flow (psychology)",
+   "lane": "motivation",
+   "type": "concept",
+   "id": "flow-psychology",
+   "article": "Flow (psychology)",
+   "qid": "Q750449",
+   "zhwiki": "心流理論",
+   "desc": "Full immersion in an activity"
+  },
+  {
+   "title": "Self-regulated learning",
+   "lane": "motivation",
+   "type": "theory",
+   "id": "self-regulated-learning",
+   "article": "Self-regulated learning",
+   "qid": "Q1424497",
+   "zhwiki": null,
+   "desc": "Educational strategy"
+  },
+  {
+   "title": "Instructional theory",
+   "lane": "instructional",
+   "type": "paradigm",
+   "id": "instructional-theory",
+   "article": "Instructional theory",
+   "qid": "Q1313234",
+   "zhwiki": null,
+   "desc": "Theory that offers explicit guidance on how to better help people learn and develop"
+  },
+  {
+   "title": "Instructional design",
+   "lane": "instructional",
+   "type": "pedagogy",
+   "id": "instructional-design",
+   "article": "Instructional design",
+   "qid": "Q667334",
+   "zhwiki": "教学设计",
+   "desc": "Process for design and development of learning resources"
+  },
+  {
+   "title": "Bloom's taxonomy",
+   "lane": "instructional",
+   "type": "theory",
+   "id": "bloom-s-taxonomy",
+   "article": "Bloom's taxonomy",
+   "qid": "Q1774565",
+   "zhwiki": "布鲁姆分类学",
+   "desc": "Classification system in education"
+  },
+  {
+   "title": "Mastery learning",
+   "lane": "instructional",
+   "type": "pedagogy",
+   "id": "mastery-learning",
+   "article": "Mastery learning",
+   "qid": "Q861413",
+   "zhwiki": "掌握学习",
+   "desc": "Instructional strategy and educational philosophy"
+  },
+  {
+   "title": "Bloom's 2 sigma problem",
+   "lane": "instructional",
+   "type": "concept",
+   "id": "bloom-s-2-sigma-problem",
+   "article": "Bloom's 2 sigma problem",
+   "qid": "Q4928133",
+   "zhwiki": null,
+   "desc": "Educational phenomenon of greatly improved performance by tutored learners"
+  },
+  {
+   "title": "Keller Plan",
+   "lane": "instructional",
+   "type": "pedagogy",
+   "id": "keller-plan",
+   "article": "Keller Plan",
+   "qid": "Q6385686",
+   "zhwiki": null,
+   "desc": "Method of instruction based on behavioral theories of Skinner"
+  },
+  {
+   "title": "Direct instruction",
+   "lane": "instructional",
+   "type": "pedagogy",
+   "id": "direct-instruction",
+   "article": "Direct instruction",
+   "qid": "Q5280349",
+   "zhwiki": "直接教學法",
+   "desc": "Teaching by lecture or demonstration"
+  },
+  {
+   "title": "Conditions of Learning",
+   "lane": "instructional",
+   "type": "theory",
+   "id": "conditions-of-learning",
+   "article": "Conditions of Learning",
+   "qid": "Q5159301",
+   "zhwiki": "学习的条件",
+   "desc": "1965 book by Robert M. Gagné"
+  },
+  {
+   "title": "ADDIE model",
+   "lane": "instructional",
+   "type": "theory",
+   "id": "addie-model",
+   "article": "ADDIE model",
+   "qid": "Q1038500",
+   "zhwiki": null,
+   "desc": "Instructional systems design framework"
+  },
+  {
+   "title": "First Principles of Instruction",
+   "lane": "instructional",
+   "type": "theory",
+   "id": "first-principles-of-instruction",
+   "article": "First Principles of Instruction",
+   "qid": "Q8563369",
+   "zhwiki": null,
+   "desc": "Instructional theory created by M. David Merrill"
+  },
+  {
+   "title": "Universal Design for Learning",
+   "lane": "instructional",
+   "type": "pedagogy",
+   "id": "universal-design-for-learning",
+   "article": "Universal Design for Learning",
+   "qid": "Q7893943",
+   "zhwiki": "全方位课程设计",
+   "desc": "Educational framework"
+  },
+  {
+   "title": "Differentiated instruction",
+   "lane": "instructional",
+   "type": "pedagogy",
+   "id": "differentiated-instruction",
+   "article": "Differentiated instruction",
+   "qid": "Q905421",
+   "zhwiki": null,
+   "desc": "Framework or philosophy for effective teaching"
+  },
+  {
+   "title": "Formative assessment",
+   "lane": "instructional",
+   "type": "concept",
+   "id": "formative-assessment",
+   "article": "Formative assessment",
+   "qid": "Q1209955",
+   "zhwiki": "評估中學習",
+   "desc": "Method in education"
+  },
+  {
+   "title": "Understanding by Design",
+   "lane": "instructional",
+   "type": "theory",
+   "id": "understanding-by-design",
+   "article": "Understanding by Design",
+   "qid": "Q7883800",
+   "zhwiki": "重視理解的課程設計",
+   "desc": "Educational planning approach"
+  },
+  {
+   "title": "Constructive alignment",
+   "lane": "instructional",
+   "type": "theory",
+   "id": "constructive-alignment",
+   "article": "Constructive alignment",
+   "qid": "Q5164487",
+   "zhwiki": null,
+   "desc": "Principle in teaching"
+  },
+  {
+   "title": "Active learning",
+   "lane": "instructional",
+   "type": "pedagogy",
+   "id": "active-learning",
+   "article": "Active learning",
+   "qid": "Q1542052",
+   "zhwiki": null,
+   "desc": "Educational technique"
+  },
+  {
+   "title": "Educational technology",
+   "lane": "edtech",
+   "type": "paradigm",
+   "id": "educational-technology",
+   "article": "Educational technology",
+   "qid": "Q1068473",
+   "zhwiki": "教育科技",
+   "desc": "Use of technology in education to enhance learning and teaching"
+  },
+  {
+   "title": "Connectivism",
+   "lane": "edtech",
+   "type": "theory",
+   "id": "connectivism",
+   "article": "Connectivism",
+   "qid": "Q1056961",
+   "zhwiki": null,
+   "desc": "Theory of learning in a digital age"
+  },
+  {
+   "title": "Rhizomatic learning",
+   "lane": "edtech",
+   "type": "theory",
+   "id": "rhizomatic-learning",
+   "article": "Rhizomatic learning",
+   "qid": "Q22908315",
+   "zhwiki": null,
+   "desc": "Post-structural pedagogical practices"
+  },
+  {
+   "title": "Technological pedagogical content knowledge",
+   "lane": "edtech",
+   "type": "theory",
+   "id": "technological-pedagogical-content-knowledge",
+   "article": "Technological pedagogical content knowledge",
+   "qid": "Q7692481",
+   "zhwiki": null,
+   "desc": "Educational technology knowledge"
+  },
+  {
+   "title": "Technology acceptance model",
+   "lane": "edtech",
+   "type": "theory",
+   "id": "technology-acceptance-model",
+   "article": "Technology acceptance model",
+   "qid": "Q112945",
+   "zhwiki": "技术接受模型",
+   "desc": "Information systems theory"
+  },
+  {
+   "title": "Unified theory of acceptance and use of technology",
+   "lane": "edtech",
+   "type": "theory",
+   "id": "unified-theory-of-acceptance-and-use-of-technology",
+   "article": "Unified theory of acceptance and use of technology",
+   "qid": "Q7884986",
+   "zhwiki": null,
+   "desc": "Information systems user theory"
+  },
+  {
+   "title": "Diffusion of innovations",
+   "lane": "edtech",
+   "type": "theory",
+   "id": "diffusion-of-innovations",
+   "article": "Diffusion of innovations",
+   "qid": "Q304994",
+   "zhwiki": "創新擴散理論",
+   "desc": "Theory on how and why new ideas spread"
+  },
+  {
+   "title": "Community of inquiry",
+   "lane": "edtech",
+   "type": "theory",
+   "id": "community-of-inquiry",
+   "article": "Community of inquiry",
+   "qid": "Q5155020",
+   "zhwiki": null,
+   "desc": "Group of people involved in a process of empirical or conceptual inquiry into a situation"
+  },
+  {
+   "title": "Transactional distance",
+   "lane": "edtech",
+   "type": "theory",
+   "id": "transactional-distance",
+   "article": "Transactional distance",
+   "qid": "Q4670984",
+   "zhwiki": null,
+   "desc": null
+  },
+  {
+   "title": "Distance education",
+   "lane": "edtech",
+   "type": "pedagogy",
+   "id": "distance-education",
+   "article": "Distance education",
+   "qid": "Q159595",
+   "zhwiki": "遙距教育",
+   "desc": "Mode of delivering education to students who are not physically present"
+  },
+  {
+   "title": "Computer-supported collaborative learning",
+   "lane": "edtech",
+   "type": "pedagogy",
+   "id": "computer-supported-collaborative-learning",
+   "article": "Computer-supported collaborative learning",
+   "qid": "Q1640981",
+   "zhwiki": "電腦支援協作學習",
+   "desc": "Pedagogical approach"
+  },
+  {
+   "title": "Blended learning",
+   "lane": "edtech",
+   "type": "pedagogy",
+   "id": "blended-learning",
+   "article": "Blended learning",
+   "qid": "Q869010",
+   "zhwiki": "混合学习",
+   "desc": "Education practice"
+  },
+  {
+   "title": "Flipped classroom",
+   "lane": "edtech",
+   "type": "pedagogy",
+   "id": "flipped-classroom",
+   "article": "Flipped classroom",
+   "qid": "Q80267",
+   "zhwiki": "翻转课堂",
+   "desc": "Instructional strategy and a type of blended learning"
+  },
+  {
+   "title": "Massive open online course",
+   "lane": "edtech",
+   "type": "pedagogy",
+   "id": "massive-open-online-course",
+   "article": "Massive open online course",
+   "qid": "Q967853",
+   "zhwiki": "大规模开放在线课堂",
+   "desc": "Education service on the web"
+  },
+  {
+   "title": "Intelligent tutoring system",
+   "lane": "edtech",
+   "type": "pedagogy",
+   "id": "intelligent-tutoring-system",
+   "article": "Intelligent tutoring system",
+   "qid": "Q3055492",
+   "zhwiki": null,
+   "desc": "Computer system to provide instruction to learners"
+  },
+  {
+   "title": "Adaptive learning",
+   "lane": "edtech",
+   "type": "pedagogy",
+   "id": "adaptive-learning",
+   "article": "Adaptive learning",
+   "qid": "Q4680749",
+   "zhwiki": "自适应学习",
+   "desc": "Educational learning method using computer algorithms and AI"
+  },
+  {
+   "id": "deliberate-practice",
+   "title": "Deliberate practice",
+   "host": "Practice (learning method)",
+   "match": [
+    "deliberate practice"
+   ],
+   "lane": "cognitivism",
+   "type": "concept",
+   "article": "Practice (learning method)",
+   "qid": null,
+   "zhwiki": null,
+   "desc": null
+  },
+  {
+   "id": "growth-mindset",
+   "title": "Growth mindset",
+   "host": "Mindset",
+   "match": [
+    "growth mindset",
+    "fixed mindset"
+   ],
+   "lane": "motivation",
+   "type": "theory",
+   "article": "Mindset",
+   "qid": null,
+   "zhwiki": null,
+   "desc": null
+  },
+  {
+   "id": "component-display-theory",
+   "title": "Component Display Theory",
+   "host": "M. David Merrill",
+   "match": [
+    "Component Display Theory",
+    "component display"
+   ],
+   "lane": "instructional",
+   "type": "theory",
+   "article": "M. David Merrill",
+   "qid": null,
+   "zhwiki": null,
+   "desc": null
+  },
+  {
+   "id": "elaboration-theory",
+   "title": "Elaboration theory",
+   "host": "Charles Reigeluth",
+   "match": [
+    "Elaboration Theory",
+    "elaboration theory"
+   ],
+   "lane": "instructional",
+   "type": "theory",
+   "article": "Charles Reigeluth",
+   "qid": null,
+   "zhwiki": null,
+   "desc": null
+  },
+  {
+   "id": "icap-framework",
+   "title": "ICAP framework",
+   "host": "Michelene Chi",
+   "match": [
+    "ICAP"
+   ],
+   "lane": "instructional",
+   "type": "theory",
+   "article": "Michelene Chi",
+   "qid": null,
+   "zhwiki": null,
+   "desc": null
+  },
+  {
+   "id": "pedagogical-content-knowledge",
+   "title": "Pedagogical content knowledge",
+   "host": "Lee Shulman",
+   "match": [
+    "pedagogical content knowledge"
+   ],
+   "lane": "instructional",
+   "type": "concept",
+   "article": "Lee Shulman",
+   "qid": null,
+   "zhwiki": null,
+   "desc": null
+  },
+  {
+   "id": "heutagogy",
+   "title": "Heutagogy",
+   "host": "Autodidacticism",
+   "match": [
+    "heutagogy"
+   ],
+   "lane": "experiential",
+   "type": "theory",
+   "article": "Autodidacticism",
+   "qid": null,
+   "zhwiki": null,
+   "desc": null
+  },
+  {
+   "title": "Self-concept",
+   "lane": "motivation",
+   "type": "concept",
+   "id": "self-concept",
+   "article": "Self-concept",
+   "qid": "Q1860557",
+   "zhwiki": "自我概念",
+   "desc": "One's internal beliefs about oneself"
+  },
+  {
+   "id": "samr-model",
+   "title": "SAMR model",
+   "lit": true,
+   "lane": "edtech",
+   "type": "theory",
+   "match": [
+    "SAMR"
+   ],
+   "article": null,
+   "qid": null,
+   "zhwiki": null,
+   "desc": null
+  },
+  {
+   "id": "advance-organizer",
+   "title": "Advance organizer",
+   "lit": true,
+   "lane": "cognitivism",
+   "type": "pedagogy",
+   "match": [
+    "advance organizer",
+    "advance organiser"
+   ],
+   "article": null,
+   "qid": null,
+   "zhwiki": null,
+   "desc": null
+  },
+  {
+   "id": "anchored-instruction",
+   "title": "Anchored instruction",
+   "lit": true,
+   "lane": "sociocultural",
+   "type": "pedagogy",
+   "match": [
+    "anchored instruction"
+   ],
+   "article": null,
+   "qid": null,
+   "zhwiki": null,
+   "desc": null
+  },
+  {
+   "id": "cognitive-flexibility-theory",
+   "title": "Cognitive flexibility theory",
+   "lit": true,
+   "lane": "constructivism",
+   "type": "theory",
+   "match": [
+    "cognitive flexibility theory",
+    "cognitive flexibility"
+   ],
+   "article": null,
+   "qid": null,
+   "zhwiki": null,
+   "desc": null
+  }
+ ],
+ "people": [
+  {
+   "id": "p-ann-brown",
+   "qid": "Q1017265",
+   "en": "Ann Brown",
+   "enwiki": "Ann Brown"
+  },
+  {
+   "id": "p-ernst-von-glasersfeld",
+   "qid": "Q112176",
+   "en": "Ernst von Glasersfeld",
+   "enwiki": "Ernst von Glasersfeld"
+  },
+  {
+   "id": "p-jerome-bruner",
+   "qid": "Q114867",
+   "en": "Jerome Bruner",
+   "enwiki": "Jerome Bruner"
+  },
+  {
+   "id": "p-jean-piaget",
+   "qid": "Q123190",
+   "en": "Jean Piaget",
+   "enwiki": "Jean Piaget"
+  },
+  {
+   "id": "p-etienne-wenger",
+   "qid": "Q124162",
+   "en": "Étienne Wenger",
+   "enwiki": "Étienne Wenger"
+  },
+  {
+   "id": "p-siegfried-engelmann",
+   "qid": "Q1316629",
+   "en": "Siegfried Engelmann",
+   "enwiki": "Siegfried Engelmann"
+  },
+  {
+   "id": "p-john-dewey",
+   "qid": "Q131805",
+   "en": "John Dewey",
+   "enwiki": "John Dewey"
+  },
+  {
+   "id": "p-punya-mishra",
+   "qid": "Q139449558",
+   "en": "Punya Mishra",
+   "enwiki": null
+  },
+  {
+   "id": "p-albert-bandura",
+   "qid": "Q153753",
+   "en": "Albert Bandura",
+   "enwiki": "Albert Bandura"
+  },
+  {
+   "id": "p-paulo-freire",
+   "qid": "Q164797",
+   "en": "Paulo Freire",
+   "enwiki": "Paulo Freire"
+  },
+  {
+   "id": "p-carl-bereiter",
+   "qid": "Q16727467",
+   "en": "Carl Bereiter",
+   "enwiki": "Carl Bereiter"
+  },
+  {
+   "id": "p-jean-lave",
+   "qid": "Q1685635",
+   "en": "Jean Lave",
+   "enwiki": "Jean Lave"
+  },
+  {
+   "id": "p-richard-m-ryan",
+   "qid": "Q16975690",
+   "en": "Richard M. Ryan",
+   "enwiki": "Richard M. Ryan"
+  },
+  {
+   "id": "p-barry-zimmerman",
+   "qid": "Q17000246",
+   "en": "Barry Zimmerman",
+   "enwiki": "Barry Zimmerman"
+  },
+  {
+   "id": "p-sidney-l-pressey",
+   "qid": "Q17355028",
+   "en": "Sidney L. Pressey",
+   "enwiki": "Sidney L. Pressey"
+  },
+  {
+   "id": "p-howard-gardner",
+   "qid": "Q176515",
+   "en": "Howard Gardner",
+   "enwiki": "Howard Gardner"
+  },
+  {
+   "id": "p-lev-vygotsky",
+   "qid": "Q180819",
+   "en": "Lev Vygotsky",
+   "enwiki": "Lev Vygotsky"
+  },
+  {
+   "id": "p-jacquelynne-eccles",
+   "qid": "Q18154355",
+   "en": "Jacquelynne Eccles",
+   "enwiki": "Jacquelynne Eccles"
+  },
+  {
+   "id": "p-malcolm-knowles",
+   "qid": "Q1887047",
+   "en": "Malcolm Knowles",
+   "enwiki": "Malcolm Knowles"
+  },
+  {
+   "id": "p-carl-rogers",
+   "qid": "Q191004",
+   "en": "Carl Rogers",
+   "enwiki": "Carl Rogers"
+  },
+  {
+   "id": "p-michael-g-moore",
+   "qid": "Q20054072",
+   "en": "Michael G. Moore",
+   "enwiki": "Michael G. Moore"
+  },
+  {
+   "id": "p-m-david-merrill",
+   "qid": "Q20888734",
+   "en": "M. David Merrill",
+   "enwiki": "M. David Merrill"
+  },
+  {
+   "id": "p-b-f-skinner",
+   "qid": "Q213195",
+   "en": "B.F. Skinner",
+   "enwiki": "B. F. Skinner"
+  },
+  {
+   "id": "p-john-b-watson",
+   "qid": "Q217477",
+   "en": "John B. Watson",
+   "enwiki": "John B. Watson"
+  },
+  {
+   "id": "p-abraham-maslow",
+   "qid": "Q23357",
+   "en": "Abraham Maslow",
+   "enwiki": "Abraham Maslow"
+  },
+  {
+   "id": "p-clark-l-hull",
+   "qid": "Q28882",
+   "en": "Clark L. Hull",
+   "enwiki": "Clark L. Hull"
+  },
+  {
+   "id": "p-carol-s-dweck",
+   "qid": "Q2939829",
+   "en": "Carol S. Dweck",
+   "enwiki": "Carol Dweck"
+  },
+  {
+   "id": "p-allan-paivio",
+   "qid": "Q3012388",
+   "en": "Allan Paivio",
+   "enwiki": "Allan Paivio"
+  },
+  {
+   "id": "p-donald-schon",
+   "qid": "Q3036094",
+   "en": "Donald Schön",
+   "enwiki": "Donald Schön"
+  },
+  {
+   "id": "p-everett-rogers",
+   "qid": "Q3061477",
+   "en": "Everett Rogers",
+   "enwiki": "Everett Rogers"
+  },
+  {
+   "id": "p-edward-thorndike",
+   "qid": "Q309765",
+   "en": "Edward Thorndike",
+   "enwiki": "Edward Thorndike"
+  },
+  {
+   "id": "p-mihaly-csikszentmihalyi",
+   "qid": "Q316147",
+   "en": "Mihaly Csikszentmihalyi",
+   "enwiki": "Mihaly Csikszentmihalyi"
+  },
+  {
+   "id": "p-martin-seligman",
+   "qid": "Q320927",
+   "en": "Martin Seligman",
+   "enwiki": "Martin Seligman"
+  },
+  {
+   "id": "p-seymour-papert",
+   "qid": "Q335027",
+   "en": "Seymour Papert",
+   "enwiki": "Seymour Papert"
+  },
+  {
+   "id": "p-david-a-kolb",
+   "qid": "Q3395288",
+   "en": "David A. Kolb",
+   "enwiki": "David A. Kolb"
+  },
+  {
+   "id": "p-stephen-downes",
+   "qid": "Q3498542",
+   "en": "Stephen Downes",
+   "enwiki": "Stephen Downes"
+  },
+  {
+   "id": "p-aleksei-n-leontiev",
+   "qid": "Q362127",
+   "en": "Aleksei N. Leontiev",
+   "enwiki": "Aleksei Leontiev"
+  },
+  {
+   "id": "p-ivan-pavlov",
+   "qid": "Q42985",
+   "en": "Ivan Pavlov",
+   "enwiki": "Ivan Pavlov"
+  },
+  {
+   "id": "p-sugata-mitra",
+   "qid": "Q4352958",
+   "en": "Sugata Mitra",
+   "enwiki": "Sugata Mitra"
+  },
+  {
+   "id": "p-benjamin-bloom",
+   "qid": "Q436017",
+   "en": "Benjamin Bloom",
+   "enwiki": "Benjamin Bloom"
+  },
+  {
+   "id": "p-elliot-aronson",
+   "qid": "Q449733",
+   "en": "Elliot Aronson",
+   "enwiki": "Elliot Aronson"
+  },
+  {
+   "id": "p-richard-c-atkinson",
+   "qid": "Q503888",
+   "en": "Richard C. Atkinson",
+   "enwiki": "Richard C. Atkinson"
+  },
+  {
+   "id": "p-carol-ann-tomlinson",
+   "qid": "Q5044235",
+   "en": "Carol Ann Tomlinson",
+   "enwiki": "Carol Ann Tomlinson"
+  },
+  {
+   "id": "p-david-ausubel",
+   "qid": "Q505706",
+   "en": "David Ausubel",
+   "enwiki": "David Ausubel"
+  },
+  {
+   "id": "p-charles-reigeluth",
+   "qid": "Q5081981",
+   "en": "Charles Reigeluth",
+   "enwiki": "Charles Reigeluth"
+  },
+  {
+   "id": "p-edward-l-deci",
+   "qid": "Q5344000",
+   "en": "Edward L. Deci",
+   "enwiki": "Edward L. Deci"
+  },
+  {
+   "id": "p-edwin-hutchins",
+   "qid": "Q5346536",
+   "en": "Edwin Hutchins",
+   "enwiki": "Edwin Hutchins"
+  },
+  {
+   "id": "p-fergus-i-m-craik",
+   "qid": "Q5444185",
+   "en": "Fergus I. M. Craik",
+   "enwiki": "Fergus I. M. Craik"
+  },
+  {
+   "id": "p-edward-c-tolman",
+   "qid": "Q548373",
+   "en": "Edward C. Tolman",
+   "enwiki": "Edward C. Tolman"
+  },
+  {
+   "id": "p-fred-s-keller",
+   "qid": "Q5496207",
+   "en": "Fred S. Keller",
+   "enwiki": "Fred S. Keller"
+  },
+  {
+   "id": "p-michelene-t-h-chi",
+   "qid": "Q55786137",
+   "en": "Michelene T. H. Chi",
+   "enwiki": "Michelene Chi"
+  },
+  {
+   "id": "p-hermann-ebbinghaus",
+   "qid": "Q57332",
+   "en": "Hermann Ebbinghaus",
+   "enwiki": "Hermann Ebbinghaus"
+  },
+  {
+   "id": "p-alan-baddeley",
+   "qid": "Q575287",
+   "en": "Alan Baddeley",
+   "enwiki": "Alan Baddeley"
+  },
+  {
+   "id": "p-jack-mezirow",
+   "qid": "Q6114102",
+   "en": "Jack Mezirow",
+   "enwiki": "Jack Mezirow"
+  },
+  {
+   "id": "p-john-d-bransford",
+   "qid": "Q6228105",
+   "en": "John D. Bransford",
+   "enwiki": "John D. Bransford"
+  },
+  {
+   "id": "p-john-h-flavell",
+   "qid": "Q6236825",
+   "en": "John H. Flavell",
+   "enwiki": "John H. Flavell"
+  },
+  {
+   "id": "p-john-seely-brown",
+   "qid": "Q6257227",
+   "en": "John Seely Brown",
+   "enwiki": "John Seely Brown"
+  },
+  {
+   "id": "p-john-sweller",
+   "qid": "Q6259805",
+   "en": "John Sweller",
+   "enwiki": "John Sweller"
+  },
+  {
+   "id": "p-k-anders-ericsson",
+   "qid": "Q6323089",
+   "en": "K. Anders Ericsson",
+   "enwiki": "K. Anders Ericsson"
+  },
+  {
+   "id": "p-lauren-resnick",
+   "qid": "Q6500350",
+   "en": "Lauren Resnick",
+   "enwiki": "Lauren Resnick"
+  },
+  {
+   "id": "p-lee-shulman",
+   "qid": "Q6515060",
+   "en": "Lee Shulman",
+   "enwiki": "Lee Shulman"
+  },
+  {
+   "id": "p-george-armitage-miller",
+   "qid": "Q670658",
+   "en": "George Armitage Miller",
+   "enwiki": "George Armitage Miller"
+  },
+  {
+   "id": "p-mark-lepper",
+   "qid": "Q6768562",
+   "en": "Mark Lepper",
+   "enwiki": "Mark Lepper"
+  },
+  {
+   "id": "p-marlene-scardamalia",
+   "qid": "Q6771750",
+   "en": "Marlene Scardamalia",
+   "enwiki": "Marlene Scardamalia"
+  },
+  {
+   "id": "p-richard-e-mayer",
+   "qid": "Q7325388",
+   "en": "Richard E. Mayer",
+   "enwiki": "Richard E. Mayer"
+  },
+  {
+   "id": "p-richard-shiffrin",
+   "qid": "Q7329020",
+   "en": "Richard Shiffrin",
+   "enwiki": "Richard Shiffrin"
+  },
+  {
+   "id": "p-robert-a-bjork",
+   "qid": "Q7341198",
+   "en": "Robert A. Bjork",
+   "enwiki": "Robert A. Bjork"
+  },
+  {
+   "id": "p-bernard-weiner",
+   "qid": "Q822772",
+   "en": "Bernard Weiner",
+   "enwiki": "Bernard Weiner"
+  },
+  {
+   "id": "p-george-siemens",
+   "qid": "Q978600",
+   "en": "George Siemens",
+   "enwiki": "George Siemens"
+  },
+  {
+   "id": "p-robert-m-gagne",
+   "qid": "Q981921",
+   "en": "Robert M. Gagné",
+   "enwiki": "Robert M. Gagné"
+  }
+ ]
+}

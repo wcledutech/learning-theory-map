@@ -1,0 +1,380 @@
+[
+ {
+  "id": "behaviorism",
+  "zh": "行为主义",
+  "zh_alt": ["行為主義", "行为主义心理学", "行为心理学", "行為學派"],
+  "type": "paradigm",
+  "lane": "behaviorism",
+  "year": 1913,
+  "year_basis": "knowledge",
+  "proposers": ["p-john-b-watson"],
+  "def_zh": "以可观察行为为研究对象，强调环境刺激与强化后果塑造行为的心理学流派。",
+  "def_en": "A psychological approach that explains learning and behavior through observable responses shaped by environmental stimuli and their consequences, setting aside unobservable mental states.",
+  "relations": [
+   {"target": "law-of-effect", "type": "builds_on", "note_zh": "行为主义源于19世纪末桑代克提出效果律等早期研究", "quote_start": "It was derived from earlier research in the", "conf": "high"},
+   {"target": "classical-conditioning", "type": "has_concept", "note_zh": "华生与巴甫洛夫研究的应答性（经典）条件作用是行为主义的基本机制之一", "quote_start": "While Watson and Ivan Pavlov investigated how (conditioned) neutral", "conf": "high"},
+   {"target": "operant-conditioning", "type": "has_concept", "note_zh": "斯金纳考察强化史对行为的作用，形成操作性条件反射这一核心机制", "quote_start": "While Watson and Ivan Pavlov investigated how (conditioned) neutral", "conf": "high"},
+   {"target": "radical-behaviorism", "type": "has_concept", "note_zh": "斯金纳的激进行为主义是对华生行为主义的扩展，将私人事件纳入分析", "quote_start": "Radical behaviorism: Skinner's philosophy is an extension of Watson's form", "conf": "high"},
+   {"target": "cognitivism-psychology", "type": "contrasts", "note_zh": "认知革命后认知心理学以内部心理状态解释行为，取代了行为主义", "quote_start": "The cognitive revolution of the late 20th century largely", "conf": "high"}
+  ]
+ },
+ {
+  "id": "classical-conditioning",
+  "zh": "经典条件反射",
+  "zh_alt": ["经典性条件作用", "经典性条件反射", "巴甫洛夫条件反射", "古典制約", "經典條件反射"],
+  "type": "theory",
+  "lane": "behaviorism",
+  "year": 1897,
+  "year_basis": "text",
+  "proposers": ["p-ivan-pavlov"],
+  "def_zh": "将中性刺激与能自然引发反射的刺激反复配对，使中性刺激单独也能引发该反应的联结学习。",
+  "def_en": "A form of associative learning in which a neutral stimulus, repeatedly paired with one that naturally triggers a reflex, comes to evoke that response by itself.",
+  "relations": [
+   {"target": "operant-conditioning", "type": "contrasts", "note_zh": "经典条件反射靠刺激联结改变反射，操作性条件反射靠行为后果改变自愿行为", "quote_start": "Pavlovian conditioning is distinct from operant conditioning", "conf": "high"},
+   {"target": "behaviorism", "type": "is_a", "note_zh": "与操作性条件反射一起成为行为主义心理学的基础", "quote_start": "Together with operant conditioning, classical conditioning became the foundation", "conf": "high"}
+  ]
+ },
+ {
+  "id": "latent-learning",
+  "zh": "潜伏学习",
+  "zh_alt": ["潜在学习", "潛伏學習", "潛在學習"],
+  "type": "concept",
+  "lane": "behaviorism",
+  "year": 1930,
+  "year_basis": "knowledge",
+  "proposers": ["p-edward-c-tolman"],
+  "def_zh": "在没有强化或明显动机时习得、直到出现动机才在行为中表现出来的学习。",
+  "def_en": "Learning acquired without reinforcement or evident motivation that stays hidden until a later incentive makes it visible in behavior, as in rats mapping a maze.",
+  "relations": [
+   {"target": "operant-conditioning", "type": "contrasts", "note_zh": "潜伏学习不依赖强化或动机，以此区别于操作性条件反射", "quote_start": "The lack of reinforcement, associations, or motivation with a stimulus", "conf": "high"},
+   {"target": "classical-conditioning", "type": "contrasts", "note_zh": "潜伏学习不涉及刺激联结与强化，以此区别于经典条件反射", "quote_start": "The lack of reinforcement, associations, or motivation with a stimulus", "conf": "high"},
+   {"target": "social-learning-theory", "type": "contrasts", "note_zh": "社会学习理论强调观察他人受奖惩，潜伏学习中则无奖惩可观察", "quote_start": "In latent learning particularly, there is no observation of", "conf": "medium"},
+   {"target": "observational-learning", "type": "related", "note_zh": "潜伏学习指通过观察而非直接经验影响日后行为，与观察学习相关", "quote_start": "Latent learning is when the observation of something,", "conf": "medium"}
+  ],
+  "flag": "term first used by Blodgett (1929); year and proposer follow Tolman & Honzik (1930)"
+ },
+ {
+  "id": "law-of-effect",
+  "zh": "效果律",
+  "zh_alt": ["桑代克效果律", "效果定律"],
+  "type": "concept",
+  "lane": "behaviorism",
+  "year": 1898,
+  "year_basis": "text",
+  "proposers": ["p-edward-thorndike"],
+  "def_zh": "桑代克提出的学习原则：带来满意后果的反应会被加强，带来烦恼后果的反应会被削弱。",
+  "def_en": "Thorndike's principle that behaviors leading to pleasant consequences are strengthened and repeated, whereas behaviors leading to unpleasant consequences are weakened, making learning a trial-and-error process.",
+  "relations": [
+   {"target": "operant-conditioning", "type": "related", "note_zh": "效果律的现代形式即操作性条件反射中的强化概念", "quote_start": "The modern version of the law of effect", "conf": "high"}
+  ]
+ },
+ {
+  "id": "operant-conditioning",
+  "zh": "操作性条件反射",
+  "zh_alt": ["操作性条件作用", "工具性条件反射", "操作制約", "操作性條件反射", "工具性制約"],
+  "type": "theory",
+  "lane": "behaviorism",
+  "year": 1938,
+  "year_basis": "knowledge",
+  "proposers": ["p-b-f-skinner"],
+  "def_zh": "个体主动发出的行为因其后果（强化或惩罚）而增强或减弱的学习过程。",
+  "def_en": "Learning in which the likelihood of a freely emitted behavior is raised or lowered by what follows it, such as rewards, penalties, or the withdrawal of either.",
+  "relations": [
+   {"target": "law-of-effect", "type": "builds_on", "note_zh": "操作性条件反射源于桑代克的效果律，即行为由其满意或烦恼的后果决定", "quote_start": "Operant conditioning originated with Edward Thorndike, whose law of effect", "conf": "high"},
+   {"target": "classical-conditioning", "type": "contrasts", "note_zh": "二者在机制和结果上不同：前者塑造自愿行为，后者引发反射行为", "quote_start": "Operant conditioning differs from classical conditioning in both mechanism", "conf": "high"},
+   {"target": "behaviorism", "type": "is_a", "note_zh": "斯金纳式操作性条件反射与经典条件反射同被视为行为主义的形式", "quote_start": "Modern military training conditions mid-brain response to combat pressure by", "conf": "high"}
+  ]
+ },
+ {
+  "id": "programmed-learning",
+  "zh": "程序教学",
+  "zh_alt": ["程序化教学", "程序学习", "编序教学", "編序教學法"],
+  "type": "pedagogy",
+  "lane": "behaviorism",
+  "year": 1954,
+  "year_basis": "knowledge",
+  "proposers": ["p-b-f-skinner", "p-sidney-l-pressey"],
+  "def_zh": "把学习内容分解为循序渐进的小步骤，学习者逐步作答并即时获得反馈的个别化教学方法。",
+  "def_en": "An instructional method that breaks content into small ordered steps, requiring a learner response at each step and giving immediate feedback, delivered via texts, machines or computers.",
+  "relations": [
+   {"target": "behaviorism", "type": "builds_on", "note_zh": "斯金纳的程序教学是其行为主义理论付诸实践的最完整范例", "quote_start": "The programmed text of Skinner's theory of behaviorism is", "conf": "high"},
+   {"target": "teaching-machine", "type": "related", "note_zh": "程序教学的材料可通过教科书、教学机器或计算机呈现", "quote_start": "The learning material is in a kind of textbook", "conf": "high"},
+   {"target": "educational-technology", "type": "related", "note_zh": "程序教学的许多理念后被开放学习和计算机辅助学习吸收", "quote_start": "Many of these ideas were picked up and used", "conf": "medium"}
+  ],
+  "flag": "text dates the first system to Pressey 1926; year uses Skinner's 1954 paper that launched the movement"
+ },
+ {
+  "id": "radical-behaviorism",
+  "zh": "激进行为主义",
+  "zh_alt": ["激進行為主義", "彻底行为主义"],
+  "type": "theory",
+  "lane": "behaviorism",
+  "year": 1945,
+  "year_basis": "knowledge",
+  "proposers": ["p-b-f-skinner"],
+  "def_zh": "斯金纳的行为科学哲学，主张思维、情感等私人事件也属于行为，同样受环境变量控制。",
+  "def_en": "Skinner's philosophy of behavior science, which treats private events such as thoughts and feelings as behavior governed by the same environmental variables as overt actions.",
+  "relations": [
+   {"target": "behaviorism", "type": "is_a", "note_zh": "作为行为主义的一种，区别于方法论行为主义，将思维情感等私人事件纳入分析", "quote_start": "It refers to the philosophy behind behavior analysis, and", "conf": "high"},
+   {"target": "classical-conditioning", "type": "contrasts", "note_zh": "斯金纳认为经典条件反射无法解释骑车、写书等人们关心的复杂行为", "quote_start": "Skinner believed that classical conditioning did not account for the", "conf": "medium"},
+   {"target": "operant-conditioning", "type": "has_concept", "note_zh": "支持者强调操作性行为作用于环境、是自发而非被诱发的，反驳被动接受论", "quote_start": "Some argue that radical behaviorism maintains the position that animals", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "shaping-psychology",
+  "zh": "行为塑造",
+  "zh_alt": ["塑造", "塑造法", "行為塑造"],
+  "type": "concept",
+  "lane": "behaviorism",
+  "year": 1953,
+  "year_basis": "knowledge",
+  "proposers": ["p-b-f-skinner"],
+  "def_zh": "对逐步接近目标行为的反应进行差别强化，从而逐渐建立新的复杂行为的方法。",
+  "def_en": "A conditioning technique that builds a new target behavior by reinforcing successively closer approximations to it while withholding reinforcement from earlier forms.",
+  "relations": [
+   {"target": "operant-conditioning", "type": "is_a", "note_zh": "通过强化连续接近的反应，可建立原本不会出现的复杂操作性行为", "quote_start": "In this way we can build complicated operants which", "conf": "medium"},
+   {"target": "classical-conditioning", "type": "contrasts", "note_zh": "塑造中奖励取决于行为，而研究经典条件反射的自动塑造中奖励与行为无关", "quote_start": "In autoshaping, in contrast to shaping, the reward comes", "conf": "medium"}
+  ],
+  "flag": "year uncertain: Skinner discovered shaping in 1943; 1953 is his canonical published account"
+ },
+ {
+  "id": "teaching-machine",
+  "zh": "教学机器",
+  "zh_alt": ["教学机", "教學機", "教學機器"],
+  "type": "pedagogy",
+  "lane": "behaviorism",
+  "year": 1926,
+  "year_basis": "knowledge",
+  "proposers": ["p-sidney-l-pressey"],
+  "def_zh": "呈现学习材料、要求学生作答并即时反馈结果的机械教学装置，允许学生按自己的进度学习。",
+  "def_en": "A mechanical device that presents instructional items, requires the student to respond, and gives immediate feedback, letting learners progress at their own pace.",
+  "relations": [
+   {"target": "programmed-learning", "type": "related", "note_zh": "教学机器与书本等其他形式的程序教学都被证明行之有效", "quote_start": "There is extensive experience that both methods worked well", "conf": "high"},
+   {"target": "educational-technology", "type": "related", "note_zh": "教学机器与程序教学理念为开放学习和计算机辅助教学奠定了基础", "quote_start": "The ideas of teaching machines and programmed learning provided", "conf": "medium"},
+   {"target": "operant-conditioning", "type": "builds_on", "note_zh": "斯金纳式教学机器依据其以正强化引导学习的思想设计", "quote_start": "Skinner was responsible for a different type of machine which", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "atkinsonshiffrin-memory-model",
+  "zh": "多重存储模型",
+  "zh_alt": ["阿特金森-希夫林记忆模型", "多存储模型", "记忆三级加工模型", "多重記憶模型", "多重儲存模型"],
+  "type": "theory",
+  "lane": "cognitivism",
+  "year": 1968,
+  "year_basis": "text",
+  "proposers": ["p-richard-c-atkinson", "p-richard-shiffrin"],
+  "def_zh": "把记忆分为感觉登记、短时存储和长时存储三个结构，并由复述等控制过程调节信息流动的模型。",
+  "def_en": "A model that divides memory into a sensory register, a short-term store and a long-term store, with control processes such as rehearsal moving information between them.",
+  "relations": [
+   {"target": "working-memory", "type": "has_concept", "note_zh": "模型中的短时存储又称工作记忆，接收来自感觉登记和长时存储的信息", "quote_start": "a short-term store, also called working memory or", "conf": "high"},
+   {"target": "levels-of-processing-model", "type": "related", "note_zh": "加工水平框架可视为对多重存储模型的扩展而非否定", "quote_start": "In this light, the levels-of-processing framework could be seen", "conf": "high"}
+  ]
+ },
+ {
+  "id": "chunking-psychology",
+  "zh": "组块",
+  "zh_alt": ["组块化", "組塊", "組塊化", "意元集組"],
+  "type": "concept",
+  "lane": "cognitivism",
+  "year": 1956,
+  "year_basis": "text",
+  "proposers": ["p-george-armitage-miller"],
+  "def_zh": "把零散信息组合成有意义的较大单元，以突破短时记忆容量限制、提高记忆效率的过程。",
+  "def_en": "The process of grouping separate pieces of information into larger meaningful units, letting people work around limited short-term memory capacity and recall more.",
+  "relations": [
+   {"target": "working-memory", "type": "related", "note_zh": "组块旨在提高短时保持，绕过工作记忆的容量限制并提升其效率", "quote_start": "The chunks, by which the information is grouped, are", "conf": "high"},
+   {"target": "modality-effect", "type": "related", "note_zh": "组块过程中存在通道效应", "quote_start": "A modality effect is present in chunking.", "conf": "medium"},
+   {"target": "cognitivism-psychology", "type": "is_a", "note_zh": "组块是认知心理学中描述信息组合记忆的过程", "quote_start": "In cognitive psychology, chunking is a process by which", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "cognitive-load",
+  "zh": "认知负荷理论",
+  "zh_alt": ["认知负荷", "認知負荷", "認知負荷理論", "认知负载理论"],
+  "type": "theory",
+  "lane": "cognitivism",
+  "year": 1988,
+  "year_basis": "knowledge",
+  "proposers": ["p-john-sweller"],
+  "def_zh": "认为工作记忆容量有限，教学设计应减少外在负荷、管理内在负荷并促进图式建构的理论。",
+  "def_en": "A theory holding that working memory is severely limited, so instruction should cut extraneous load, manage intrinsic load and support schema building.",
+  "relations": [
+   {"target": "working-memory", "type": "builds_on", "note_zh": "核心主张是重视工作记忆的作用与局限即可提升教学设计质量", "quote_start": "The fundamental tenet of cognitive load theory is that", "conf": "high"},
+   {"target": "information-processing-theory", "type": "builds_on", "note_zh": "斯威勒借用信息加工理论，强调工作记忆负荷对教学中学习的限制", "quote_start": "Sweller's theory employs aspects of information processing theory to", "conf": "high"},
+   {"target": "instructional-design", "type": "applied_as", "note_zh": "斯威勒主张通过教学设计降低学习者的认知负荷", "quote_start": "Sweller argued that instructional design can be used to reduce", "conf": "high"},
+   {"target": "split-attention-effect", "type": "has_concept", "note_zh": "相关实证研究揭示了分散注意效应等多种学习效应", "quote_start": "The empirical results from these studies led to the", "conf": "high"},
+   {"target": "modality-effect", "type": "has_concept", "note_zh": "通道效应是认知负荷研究揭示的学习效应之一", "quote_start": "The empirical results from these studies led to the", "conf": "high"},
+   {"target": "worked-example-effect", "type": "has_concept", "note_zh": "样例效应是认知负荷研究揭示的学习效应之一", "quote_start": "The empirical results from these studies led to the", "conf": "high"},
+   {"target": "schema-psychology", "type": "has_concept", "note_zh": "相关认知负荷指为建构持久知识存储（图式）所付出的努力", "quote_start": "Germane cognitive load refers to the work put into", "conf": "medium"},
+   {"target": "cognitivism-psychology", "type": "is_a", "note_zh": "认知负荷是认知心理学中关于工作记忆所耗努力的概念", "quote_start": "In cognitive psychology, cognitive load is the effort being", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "cognitivism-psychology",
+  "zh": "认知主义",
+  "zh_alt": ["認知主義", "认知主义学习理论", "认知学派"],
+  "type": "paradigm",
+  "lane": "cognitivism",
+  "year": 1956,
+  "year_basis": "knowledge",
+  "proposers": [],
+  "def_zh": "以注意、记忆、信息加工等内部心理过程解释学习与行为的心理学理论框架。",
+  "def_en": "A psychological framework that explains learning and behavior through internal mental processes such as attention, memory and information processing, rather than observable responses alone.",
+  "relations": [
+   {"target": "behaviorism", "type": "contrasts", "note_zh": "认知主义是对行为主义的回应，批评其忽视对认知的解释", "quote_start": "The movement was a response to behaviorism, which cognitivists", "conf": "high"},
+   {"target": "information-processing-theory", "type": "has_concept", "note_zh": "认知心理学本质上是一种信息加工心理学", "quote_start": "Cognitive psychology derives its name from the Latin cognoscere,", "conf": "high"},
+   {"target": "instructional-design", "type": "applied_as", "note_zh": "认知主义的若干假设与原则用于指导教学设计，如学习者主动参与、元认知训练", "quote_start": "There are some specific assumptions or principles that direct the", "conf": "high"},
+   {"target": "schema-psychology", "type": "has_concept", "note_zh": "认知理论强调知识获得与心理结构的发展", "quote_start": "Cognitive theory mainly stresses the acquisition of knowledge and growth", "conf": "medium"},
+   {"target": "situated-cognition", "type": "contrasts", "note_zh": "情境认知等后认知主义新取向对认知主义提出挑战", "quote_start": "Some of these new approaches, often influenced by phenomenological and", "conf": "medium"},
+   {"target": "distributed-cognition", "type": "contrasts", "note_zh": "分布式认知等后认知主义新取向对认知主义提出挑战", "quote_start": "Some of these new approaches, often influenced by phenomenological and", "conf": "medium"},
+   {"target": "embodied-cognition", "type": "contrasts", "note_zh": "具身认知等后认知主义新取向对认知主义提出挑战", "quote_start": "Some of these new approaches, often influenced by phenomenological and", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "deliberate-practice",
+  "zh": "刻意练习",
+  "zh_alt": ["刻意練習"],
+  "type": "concept",
+  "lane": "cognitivism",
+  "year": 1993,
+  "year_basis": "knowledge",
+  "proposers": ["p-k-anders-ericsson"],
+  "def_zh": "在明确目标和专家反馈下，针对薄弱环节、以略高于当前水平的难度进行的系统性练习。",
+  "def_en": "Structured, effortful practice that targets specific weaknesses at a level just beyond current ability, guided by goals and expert feedback, to build expert performance.",
+  "relations": [
+   {"target": "behaviorism", "type": "related", "note_zh": "行为理论认为专家反馈帮助逐步逼近目标表现，从而促进刻意练习", "quote_start": "Behavioral theory would argue that deliberate practice is facilitated by", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "desirable-difficulty",
+  "zh": "必要难度",
+  "zh_alt": ["合意困难", "理想难度"],
+  "type": "concept",
+  "lane": "cognitivism",
+  "year": 1994,
+  "year_basis": "knowledge",
+  "proposers": ["p-robert-a-bjork"],
+  "def_zh": "短期内增加学习难度与努力、却能提升长期保持与迁移的学习条件，如间隔学习与检索练习。",
+  "def_en": "Learning conditions that make acquisition feel harder and slower but strengthen long-term retention and transfer, such as spacing, retrieval practice and interleaving.",
+  "relations": [
+   {"target": "testing-effect", "type": "has_concept", "note_zh": "检索练习（测试效应）是制造必要难度的有效方法之一", "quote_start": "Also known as the testing effect, retrieval practice uses", "conf": "medium"},
+   {"target": "spacing-effect", "type": "has_concept", "note_zh": "间隔效应（分散重复学习）是制造必要难度的有效方法之一", "quote_start": "The spacing effect consists of repetitive studying while ensuring", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "dual-coding-theory",
+  "zh": "双重编码理论",
+  "zh_alt": ["双编码理论", "雙重編碼理論", "雙碼理論"],
+  "type": "theory",
+  "lane": "cognitivism",
+  "year": 1969,
+  "year_basis": "knowledge",
+  "proposers": ["p-allan-paivio"],
+  "def_zh": "认为人脑以言语和非言语（表象）两套既独立又相互联系的系统表征和加工信息的理论。",
+  "def_en": "A cognitive theory proposing that the mind represents information through two linked but separate systems, one verbal and one imagery-based, so dual encoding aids recall.",
+  "relations": [
+   {"target": "working-memory", "type": "related", "note_zh": "巴德利工作记忆的视空画板与语音环路基本对应双重编码的两个系统", "quote_start": "Working memory as proposed by Alan Baddeley includes a", "conf": "high"}
+  ]
+ },
+ {
+  "id": "e-learning-theory",
+  "zh": "数字化学习理论",
+  "zh_alt": ["e-Learning理论", "电子学习理论", "數位學習理論", "在线学习理论"],
+  "type": "theory",
+  "lane": "cognitivism",
+  "year": null,
+  "year_basis": "knowledge",
+  "proposers": ["p-richard-e-mayer", "p-john-sweller"],
+  "def_zh": "依据认知科学原理，说明如何设计多媒体与电子化学习材料以促进有效学习的理论。",
+  "def_en": "A body of cognitive-science principles for designing multimedia and electronic learning materials so that they manage cognitive load and support effective learning.",
+  "relations": [
+   {"target": "cognitive-load", "type": "builds_on", "note_zh": "在虚拟学习环境中借助测验、图示等交互元素管理认知负荷", "quote_start": "This approach is particularly advantageous in virtual learning environments", "conf": "medium"},
+   {"target": "instructional-design", "type": "applied_as", "note_zh": "数字学习平台运用多媒体教学设计原则促进在线学习", "quote_start": "In recent applications, digital learning platforms have leveraged multimedia", "conf": "medium"},
+   {"target": "educational-technology", "type": "applied_as", "note_zh": "该理论阐述借助电子教育技术开展有效多媒体学习的认知科学原理", "quote_start": "E-learning theory describes the cognitive science principles of effective", "conf": "high"},
+   {"target": "self-regulated-learning", "type": "related", "note_zh": "自我调节学习涉及多个对学习关键的概念，与数字化学习高度相关", "quote_start": "Self-regulated learning refers to several concepts that play major roles", "conf": "high"}
+  ],
+  "flag": "umbrella topic with no single founding publication; year left null"
+ },
+ {
+  "id": "forgetting-curve",
+  "zh": "遗忘曲线",
+  "zh_alt": ["艾宾浩斯遗忘曲线", "遺忘曲線", "艾賓浩斯遺忘曲線"],
+  "type": "concept",
+  "lane": "cognitivism",
+  "year": 1885,
+  "year_basis": "text",
+  "proposers": ["p-hermann-ebbinghaus"],
+  "def_zh": "描述新学内容在不复习时随时间推移先快后慢地被遗忘的记忆保持规律。",
+  "def_en": "A curve showing that newly learned material is lost rapidly at first and then more slowly over time when no effort is made to review it.",
+  "relations": [
+   {"target": "spaced-repetition", "type": "applied_as", "note_zh": "基于主动回忆的重复（尤其间隔重复）被视为增强记忆、减缓遗忘的方法", "quote_start": "repetition based on active recall (especially spaced repetition).", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "information-processing-theory",
+  "zh": "信息加工理论",
+  "zh_alt": ["信息处理理论", "訊息處理理論", "資訊處理理論"],
+  "type": "theory",
+  "lane": "cognitivism",
+  "year": 1956,
+  "year_basis": "knowledge",
+  "proposers": ["p-george-armitage-miller"],
+  "def_zh": "把人脑类比为计算机，用信息的输入、编码、存储与提取过程解释认知及其发展的理论。",
+  "def_en": "An approach that likens the mind to a computer, explaining cognition and its development through how information is attended to, encoded, stored and retrieved.",
+  "relations": [
+   {"target": "working-memory", "type": "has_concept", "note_zh": "标准信息加工模型包括注意机制、工作记忆和长时记忆三部分", "quote_start": "According to the standard information-processing model for mental development", "conf": "high"},
+   {"target": "piaget-s-theory-of-cognitive-development", "type": "contrasts", "note_zh": "强调发展的连续性，与皮亚杰认知发展阶段论形成对比", "quote_start": "The theory emphasizes a continuous pattern of development, in contrast", "conf": "high"},
+   {"target": "chunking-psychology", "type": "has_concept", "note_zh": "组块是米勒提出的一种有效的信息再编码方法", "quote_start": "A successful method of recoding is chunking.", "conf": "high"},
+   {"target": "atkinsonshiffrin-memory-model", "type": "has_concept", "note_zh": "文中将阿特金森-希夫林1968年模型列为信息加工的记忆模型", "quote_start": "The Atkinson–Shiffrin memory model was proposed in 1968 by", "conf": "medium"}
+  ],
+  "flag": "diffuse approach; year and proposer approximate (Miller 1956)"
+ },
+ {
+  "id": "levels-of-processing-model",
+  "zh": "加工水平理论",
+  "zh_alt": ["加工层次理论", "加工水平说", "加工深度理论", "處理深度效應"],
+  "type": "theory",
+  "lane": "cognitivism",
+  "year": 1972,
+  "year_basis": "text",
+  "proposers": ["p-fergus-i-m-craik"],
+  "def_zh": "认为记忆效果取决于加工深度，语义等深层加工比字形、语音等浅层加工形成更持久记忆。",
+  "def_en": "A memory theory stating that retention depends on how deeply information is processed, with meaning-based processing yielding more durable memories than surface-level processing.",
+  "relations": [
+   {"target": "atkinsonshiffrin-memory-model", "type": "contrasts", "note_zh": "该理论与多重存储模型相悖，认为单纯维持性复述不能增强长时记忆", "quote_start": "This theory contradicts the multi-store Atkinson-Shiffrin memory model", "conf": "high"}
+  ],
+  "flag": "co-proposer Robert S. Lockhart omitted (no people id; enwiki article uncertain)"
+ },
+ {
+  "id": "meaningful-learning",
+  "zh": "有意义学习",
+  "zh_alt": ["意义学习", "意義學習", "有意義學習"],
+  "type": "theory",
+  "lane": "cognitivism",
+  "year": 1963,
+  "year_basis": "knowledge",
+  "proposers": ["p-david-ausubel"],
+  "def_zh": "新知识与学习者认知结构中已有的相关观念建立实质性联系、从而被真正理解的学习。",
+  "def_en": "Learning in which new information is understood and anchored to relevant ideas already in the learner's cognitive structure, rather than memorized in isolation.",
+  "relations": [
+   {"target": "active-learning", "type": "related", "note_zh": "主动学习、深度学习、整合性学习被视为与有意义学习相近的学习类型", "quote_start": "Similar types of learning include active learning, deeper learning,", "conf": "high"},
+   {"target": "learning-styles", "type": "contrasts", "note_zh": "有学者认为不应把有意义学习与缺乏依据的学习风格理论归为一类", "quote_start": "As a note, there are those who view it as", "conf": "medium"}
+  ]
+ },
+ {
+  "id": "metacognition",
+  "zh": "元认知",
+  "zh_alt": ["后设认知", "後設認知", "元認知", "反省认知", "超认知"],
+  "type": "concept",
+  "lane": "cognitivism",
+  "year": 1976,
+  "year_basis": "knowledge",
+  "proposers": ["p-john-h-flavell"],
+  "def_zh": "个体对自身认知过程的认识与调控，即“对认知的认知”，包括元认知知识与监控。",
+  "def_en": "Awareness and regulation of one's own thinking, including knowledge about cognition and the monitoring and control of cognitive processes during learning and problem solving.",
+  "relations": [
+   {"target": "self-regulated-learning", "type": "related", "note_zh": "类元认知过程在自我调节学习的讨论中尤为普遍", "quote_start": "Metacognitive-like processes are especially ubiquitous when it comes to", "conf": "high"},
+   {"target": "reflective-practice", "type": "applied_as", "note_zh": "元认知研究促使教育和医护等专业领域重视反思性实践的培养", "quote_start": "At a professional level, this has led to emphasis", "conf": "medium"}
+  ]
+ }
+]

@@ -1,0 +1,127 @@
+{
+ "lit_people": {
+  "p-ruben-r-puentedura": {
+   "en": "Ruben R. Puentedura",
+   "zh": "普恩特杜拉",
+   "nodes": [
+    "samr-model"
+   ],
+   "ref": "10.1007/s11528-016-0091-y"
+  },
+  "p-rand-j-spiro": {
+   "en": "Rand J. Spiro",
+   "zh": "斯皮罗",
+   "nodes": [
+    "cognitive-flexibility-theory"
+   ],
+   "ref": "10.2190/4T1B-HBP0-3F7E-J4PN"
+  },
+  "p-stewart-hase": {
+   "en": "Stewart Hase",
+   "zh": "黑斯",
+   "nodes": [
+    "heutagogy"
+   ],
+   "ref": "10.29173/cmplct8766"
+  },
+  "p-chris-kenyon": {
+   "en": "Chris Kenyon",
+   "zh": "凯尼恩",
+   "nodes": [
+    "heutagogy"
+   ],
+   "ref": "10.29173/cmplct8766"
+  },
+  "p-fred-d-davis": {
+   "en": "Fred D. Davis",
+   "zh": "戴维斯",
+   "nodes": [
+    "technology-acceptance-model",
+    "unified-theory-of-acceptance-and-use-of-technology"
+   ],
+   "ref": "10.2307/249008"
+  },
+  "p-richard-p-bagozzi": {
+   "en": "Richard P. Bagozzi",
+   "zh": "巴戈齐",
+   "nodes": [
+    "technology-acceptance-model"
+   ],
+   "ref": "10.1287/mnsc.35.8.982"
+  },
+  "p-viswanath-venkatesh": {
+   "en": "Viswanath Venkatesh",
+   "zh": "文卡特什",
+   "nodes": [
+    "unified-theory-of-acceptance-and-use-of-technology"
+   ],
+   "ref": "10.2307/30036540"
+  },
+  "p-yrjo-engestrom": {
+   "en": "Yrjö Engeström",
+   "zh": "恩格斯托姆",
+   "nodes": [
+    "cultural-historical-activity-theory"
+   ],
+   "ref": "10.1080/13639080020028747"
+  },
+  "p-annemarie-sullivan-palincsar": {
+   "en": "Annemarie Sullivan Palincsar",
+   "zh": "帕林萨",
+   "nodes": [
+    "reciprocal-teaching"
+   ],
+   "ref": "10.1207/s1532690xci0102_1"
+  },
+  "p-paul-duguid": {
+   "en": "Paul Duguid",
+   "zh": "杜吉德",
+   "nodes": [
+    "situated-cognition"
+   ],
+   "ref": "10.3102/0013189X018001032"
+  },
+  "p-matthew-j-koehler": {
+   "en": "Matthew J. Koehler",
+   "zh": "科勒",
+   "nodes": [
+    "technological-pedagogical-content-knowledge"
+   ],
+   "ref": "10.1111/j.1467-9620.2006.00684.x"
+  },
+  "p-d-randy-garrison": {
+   "en": "D. Randy Garrison",
+   "zh": "加里森",
+   "nodes": [
+    "community-of-inquiry"
+   ],
+   "ref": "10.1016/S1096-7516(00)00016-6"
+  },
+  "p-terry-anderson": {
+   "en": "Terry Anderson",
+   "zh": "安德森",
+   "nodes": [
+    "community-of-inquiry"
+   ],
+   "ref": "10.1016/S1096-7516(00)00016-6"
+  },
+  "p-walter-archer": {
+   "en": "Walter Archer",
+   "zh": "阿彻",
+   "nodes": [
+    "community-of-inquiry"
+   ],
+   "ref": "10.1016/S1096-7516(00)00016-6"
+  }
+ },
+ "wiki_proposers": {
+  "advance-organizer": [
+   "David Ausubel"
+  ],
+  "anchored-instruction": [
+   "John D. Bransford"
+  ],
+  "samr-model": [],
+  "cognitive-flexibility-theory": []
+ }
+}

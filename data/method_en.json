@@ -1,0 +1,11 @@
+[
+ "Candidates: 1,547 articles collected from every link in four English Wikipedia overview articles (Learning theory (education), Educational psychology, Instructional theory, Learning sciences) and six related categories. Ranking them by link sources put navigation-box pages such as “Education in [country]” on top, so nodes were not chosen by score.",
+ "Nodes: Claude selected 133 learning and instructional theories, concepts and pedagogies and grouped them into 8 schools. Seven exist on Wikipedia only as a section of another article; four (the SAMR model, advance organizer, anchored instruction and cognitive flexibility theory) have no Wikipedia article at all.",
+ "Literature: the 11 theories without a Wikipedia article of their own are sourced from peer-reviewed English-language journal articles, and original papers were added for 7 more theories whose proposers have no Wikipedia article: 23 papers in all, each DOI checked against Crossref.",
+ "People: from Wikidata's proposer properties, a list of theorists, AI-extracted proposers and the papers above; only people who proposed at least one node are kept.",
+ "Links, part 1 (Wikidata): subclass of, part of, has part, based on, opposite of and proposer properties, plus influenced by, student of and doctoral advisor between people.",
+ "Links, part 2 (See also): when one node's article lists another under “See also”, the pair is marked “related”; if a more specific link already exists, See also is kept only as corroboration.",
+ "Links, part 3 (AI extraction): Claude read each node's lead section and the sentences that mention other nodes, plus the abstracts of the papers above where available, and extracted five kinds of links: builds on, critiques or contrasts, includes, informs, and is a kind of. Each link keeps the first words of its supporting sentence to build a link back to the source; links whose words could not be found in the source were dropped.",
+ "Chinese names: Claude chose the names most used in mainland Chinese scholarship, consulting Chinese Wikipedia titles and Wikidata labels, and listed Taiwanese, traditional-script and older translations as alternatives.",
+ "Dot size: English Wikipedia page views over the last 60 days; nodes sourced only from literature are drawn at the minimum size."
+]

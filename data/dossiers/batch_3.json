@@ -1,0 +1,2786 @@
+[
+ {
+  "id": "cognitive-apprenticeship",
+  "title": "Cognitive apprenticeship",
+  "source_article": "Cognitive apprenticeship",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "pedagogy",
+  "desc": "Theory that emphasizes the importance of the process",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "认知学徒制",
+    "zh-cn": "认知学徒制"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Cognitive apprenticeship is a theory that emphasizes the importance of the process in which a master of a skill teaches that skill to an apprentice. Constructivist approaches to human learning have led to the development of the theory of cognitive apprenticeship. This theory accounts for the problem that masters of a skill often fail to take into account the implicit processes involved in carrying out complex skills when they are teaching novices. To combat these tendencies, cognitive apprenticeships \"…are designed, among other things, to bring these tacit processes into the open, where students can observe, enact, and practice them with help from the teacher…\". This model is supported by Jhon Brix Kistadio's (1997) theory of modeling, which posits that in order for modeling to be successful, the learner must be attentive, access and retain the information presented, be motivated to learn, and be able to accurately reproduce the desired skill.",
+  "sentences": [
+   {
+    "s": "This model is supported by Jhon Brix Kistadio's (1997) theory of modeling, which posits that in order for modeling to be successful, the learner must be attentive, access and retain the information presented, be motivated to learn, and be able to accurately reproduce the desired skill.",
+    "mentions": []
+   },
+   {
+    "s": "Part of the effectiveness of the cognitive apprenticeship model comes from learning in context and is based on theories of situated cognition.",
+    "mentions": [
+     "situated-cognition"
+    ]
+   },
+   {
+    "s": "Cognitive scientists maintain that the context in which learning takes place is critical (e.g., Godden & Baddeley, 1975).",
+    "mentions": [
+     "p-alan-baddeley"
+    ]
+   },
+   {
+    "s": "Based on findings such as these, Collins, Duguid, and Brown (1989) argue that cognitive apprenticeships are less effective when skills and concepts are taught independently of their real-world context and situation.",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "Vygotsky (1978) referred to this as the Zone of Proximal Development and believed that fostering development within this zone would lead to the most rapid development.",
+    "mentions": [
+     "flow-psychology",
+     "p-lev-vygotsky",
+     "zone-of-proximal-development"
+    ]
+   },
+   {
+    "s": "The coaching process includes providing additional modeling as necessary, giving corrective feedback, and giving reminders, which all intend to bring the apprentice's performance closer to that of the master's.",
+    "mentions": []
+   },
+   {
+    "s": "Collins, Brown, and Newman developed six teaching methods rooted in cognitive apprenticeship theory and claim these methods help students attain cognitive and metacognitive strategies for \"using, managing, and discovering knowledge\".",
+    "mentions": [
+     "metacognition",
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "The first three, modeling, coaching, scaffolding, are at the core of cognitive apprenticeship and help with cognitive and metacognitive development.",
+    "mentions": [
+     "metacognition"
+    ]
+   },
+   {
+    "s": "Modeling includes demonstrating expert performances or processes in the world.",
+    "mentions": []
+   },
+   {
+    "s": "Instructional scaffolding is the act of applying strategies and methods to support the student's learning.",
+    "mentions": [
+     "instructional-scaffolding"
+    ]
+   },
+   {
+    "s": "Articulation includes \"any method of getting students to articulate their knowledge, reasoning, or problem-solving process in a domain\" (p.",
+    "mentions": []
+   },
+   {
+    "s": "Through inquiry teaching (Collins & Stevens, 1982), teachers ask students a series of questions that allow them to refine and restate their learned knowledge and form explicit conceptual models.",
+    "mentions": []
+   },
+   {
+    "s": "Students assuming a critical role monitor others in cooperative activities and draw conclusions based on the problem-solving activities.",
+    "mentions": []
+   },
+   {
+    "s": "Articulation is described by McLellan as consisting of two aspects: separating component knowledge from skills to learn more effectively, and more commonly verbalizing or demonstrating knowledge and thinking processes in order to expose and clarify ideas.",
+    "mentions": []
+   }
+  ]
+ },
+ {
+  "id": "collaborative-learning",
+  "title": "Collaborative learning",
+  "source_article": "Collaborative learning",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "pedagogy",
+  "desc": "Situation in which two or more people learn or attempt to learn something together",
+  "zh_candidates": {
+   "zhwiki_title": "协作学习",
+   "wikidata_labels": {
+    "zh-hans": "合作学习",
+    "zh-hant": "合作學習",
+    "zh-hk": "合作學習",
+    "zh": "合作学习"
+   },
+   "wikidata_aliases": [
+    "协作学习"
+   ]
+  },
+  "lead": "Collaborative learning is a situation in which two or more people learn or attempt to learn something together. Unlike individual learning, people engaged in collaborative learning capitalize on one another's resources and skills (asking one another for information, evaluating one another's ideas, monitoring one another's work, etc.). More specifically, collaborative learning is based on the model that knowledge can be created within a population where members actively interact by sharing experiences and take on asymmetric roles. Put differently, collaborative learning refers to methodologies and environments in which learners engage in a common task where each individual depends on and is accountable to each other. These include both face-to-face conversations and computer discussions (online forums, chat rooms, etc.). Methods for examining collaborative learning processes include conversation analysis and statistical discourse analysis. Thus, collaborative learning is commonly illustrated when groups of students work together to search for understanding, meaning, or solutions or to create an artifact or product of their learning. Furthermore, collaborative learning redefines the traditional student-teacher relationship in the classroom which results in controversy over whether this paradigm is more beneficial than harmful. Collaborative learning activities can include collaborative writing, group projects, joint problem solving, debates, study teams, and other activities. The approach is closely related to cooperative learning.",
+  "sentences": [
+   {
+    "s": "Collaborative learning is a situation in which two or more people learn or attempt to learn something together.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Unlike individual learning, people engaged in collaborative learning capitalize on one another's resources and skills (asking one another for information, evaluating one another's ideas, monitoring one another's work, etc.).",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "More specifically, collaborative learning is based on the model that knowledge can be created within a population where members actively interact by sharing experiences and take on asymmetric roles.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Put differently, collaborative learning refers to methodologies and environments in which learners engage in a common task where each individual depends on and is accountable to each other.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Methods for examining collaborative learning processes include conversation analysis and statistical discourse analysis.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Thus, collaborative learning is commonly illustrated when groups of students work together to search for understanding, meaning, or solutions or to create an artifact or product of their learning.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Furthermore, collaborative learning redefines the traditional student-teacher relationship in the classroom which results in controversy over whether this paradigm is more beneficial than harmful.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Collaborative learning activities can include collaborative writing, group projects, joint problem solving, debates, study teams, and other activities.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "The approach is closely related to cooperative learning.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Collaborative learning is rooted in Lev Vygotsky's concept of learning called zone of proximal development.",
+    "mentions": [
+     "cooperative-learning",
+     "flow-psychology",
+     "p-lev-vygotsky",
+     "zone-of-proximal-development"
+    ]
+   },
+   {
+    "s": "In Vygotsky's definition of zone of proximal development, he highlighted the importance of learning through communication and interactions with others rather than just through independent work.",
+    "mentions": [
+     "flow-psychology",
+     "p-lev-vygotsky",
+     "zone-of-proximal-development"
+    ]
+   },
+   {
+    "s": "Another proposed differentiation is that cooperative learning is typically used for children because it is used to understand the foundations of knowledge while collaborative learning applies to college and university students because it is used to teach non-foundations of learning.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Collaborative learning is extremely helpful because it uses past experiences from prior employees to help new trainees get over different challenges.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Become better equipped to design, implement and evaluate collaborative learning environment",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "The shared endeavors model is a form of collaborative learning because everyone learns from one another and are able to hear and share others' ideas.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Participation of learner is a key component to collaborative learning as it functions as the method by which the learning process occurs.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "In addition, Indigenous communities consider observation to be a part of the collaborative learning process.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Adapting strategically based on applied learning.",
+    "mentions": [
+     "experiential-learning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "community-of-practice",
+  "title": "Community of practice",
+  "source_article": "Community of practice",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "concept",
+  "desc": "Community",
+  "zh_candidates": {
+   "zhwiki_title": "實踐社群",
+   "wikidata_labels": {
+    "zh-hans": "实践社群",
+    "zh-hant": "實踐社群",
+    "zh-hk": "實踐社群",
+    "zh": "實踐社群"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "A community of practice (CoP), also called a vertical community, is a group of people who \"share a concern or a passion for something they do and learn how to do it better as they interact regularly\". The concept was first proposed by cognitive anthropologist Jean Lave and educational theorist Etienne Wenger in their 1991 book Situated Learning. Wenger significantly expanded on this concept in his 1998 book Communities of Practice. A CoP can form around members' shared interests or goals. Through being part of a CoP, the members learn from each other and develop their identities. CoP members can engage with one another in physical settings (for example, in a lunchroom at work, an office, a factory floor), but CoP members are not necessarily co-located. They can form a virtual community of practice (VCoP) where the CoP is primarily located in an online community such as a discussion board, newsgroup, or on a social networking service. Communities of practice have existed for as long as people have been learning and sharing their experiences through storytelling. The idea is rooted in American pragmatism, especially C. S. Peirce's concept of the \"community of inquiry\", as well as John Dewey's principle of learning through occupation.",
+  "sentences": [
+   {
+    "s": "The concept was first proposed by cognitive anthropologist Jean Lave and educational theorist Etienne Wenger in their 1991 book Situated Learning.",
+    "mentions": [
+     "p-etienne-wenger",
+     "p-jean-lave",
+     "situated-learning"
+    ]
+   },
+   {
+    "s": "Wenger significantly expanded on this concept in his 1998 book Communities of Practice.",
+    "mentions": [
+     "p-etienne-wenger"
+    ]
+   },
+   {
+    "s": "Through being part of a CoP, the members learn from each other and develop their identities.",
+    "mentions": []
+   },
+   {
+    "s": "Peirce's concept of the \"community of inquiry\", as well as John Dewey's principle of learning through occupation.",
+    "mentions": [
+     "community-of-inquiry",
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "For Etienne Wenger, learning in a CoP is central to identity because learning is conceptualized as social participation – the individual actively participates in the practices of social communities, thus developing their role and identity within the community.",
+    "mentions": [
+     "p-etienne-wenger"
+    ]
+   },
+   {
+    "s": "Because knowledge management is seen \"primarily as a problem of capturing, organizing, and retrieving information, evoking notions of databases, documents, query languages, and data mining\", the community of practice is viewed as a potential rich source for helpful information in the form of actual experiences; in other words, best practices.",
+    "mentions": []
+   },
+   {
+    "s": "Wenger identified seven actions to cultivate communities of practice:",
+    "mentions": [
+     "p-etienne-wenger"
+    ]
+   },
+   {
+    "s": "Welcome and allow different levels of participation – Wenger identifies 3 main levels of participation.",
+    "mentions": [
+     "p-etienne-wenger"
+    ]
+   },
+   {
+    "s": "Wenger notes that the third group typically represents the majority of the community.",
+    "mentions": [
+     "p-etienne-wenger"
+    ]
+   },
+   {
+    "s": "Since the publication of \"Situated Learning: Legitimate Peripheral Participation\", communities of practice have been the focus of attention, first as a theory of learning and later as part of the field of knowledge management.",
+    "mentions": [
+     "legitimate-peripheral-participation",
+     "situated-learning"
+    ]
+   },
+   {
+    "s": "The process by which a community member becomes part of a community occurs through legitimate peripheral participation.",
+    "mentions": [
+     "legitimate-peripheral-participation"
+    ]
+   },
+   {
+    "s": "Lave and Wenger's research examined how a community and its members learn within apprenticeships.",
+    "mentions": [
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "Lave and Wenger described this socialization process as legitimate peripheral participation.",
+    "mentions": [
+     "legitimate-peripheral-participation",
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "Lave and Wenger referred to a \"community of practice\" as a group that shares a common interest and desire to learn from and contribute to the community.",
+    "mentions": [
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "In his later work, Wenger shifted his focus from legitimate peripheral participation toward tensions that emerge from dualities.",
+    "mentions": [
+     "legitimate-peripheral-participation",
+     "p-etienne-wenger"
+    ]
+   },
+   {
+    "s": "Wenger describes three dimensions of practice that support community cohesion: mutual engagement, negotiation of a joint enterprise and shared repertoire.",
+    "mentions": [
+     "p-etienne-wenger"
+    ]
+   },
+   {
+    "s": "The communities Lave and Wenger studied were naturally forming as practitioners of craft and skill-based activities met to share experiences and insights.",
+    "mentions": [
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "Lave and Wenger observed situated learning within a community of practice among Yucatán midwives, Liberian tailors, navy quartermasters and meat cutters, and insurance claims processors.",
+    "mentions": [
+     "p-etienne-wenger",
+     "p-jean-lave",
+     "situated-learning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cooperative-learning",
+  "title": "Cooperative learning",
+  "source_article": "Cooperative learning",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "pedagogy",
+  "desc": "Educational approach which arranges students into cooperative groups",
+  "zh_candidates": {
+   "zhwiki_title": "合作学习",
+   "wikidata_labels": {
+    "zh": "合作学习"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Cooperative learning is an educational approach which aims to organize classroom activities into academic and social learning experiences. There is much more to cooperative learning than merely arranging students into groups, and it has been described as \"structuring positive interdependence.\" Students must work in groups to complete tasks collectively toward academic goals. Unlike individual learning, which can be competitive in nature, students learning cooperatively can capitalize on one another's resources and skills (asking one another for information, evaluating one another's ideas, monitoring one another's work, etc.). Furthermore, the teacher's role changes from giving information to facilitating students' learning. Everyone succeeds when the group succeeds. Ross and Smyth (1995) describe successful cooperative learning tasks as intellectually demanding, creative, open-ended, and involve higher-order thinking tasks. Cooperative learning has also been linked to increased levels of student satisfaction. Five essential elements are identified for the successful incorporation of cooperative learning in the classroom: positive interdependence individual and group accountability promotive interaction (face to face) teaching the students the required interpersonal and small group skills group processing. According to Johnson and Johnson's meta-analysis, students in cooperative learning settings compared to those in individualistic or competitive learning settings, achieve more, reason better, gain higher self-esteem, like classmates and the learning tasks more and have more perceived social support.",
+  "sentences": [
+   {
+    "s": "Cooperative learning is an educational approach which aims to organize classroom activities into academic and social learning experiences.",
+    "mentions": [
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "Prior to World War II, social theorists such as Allport, Watson, Shaw, and Mead began establishing cooperative learning theory after finding that group work was more effective and efficient in quantity, quality, and overall productivity when compared to working alone.",
+    "mentions": [
+     "p-john-b-watson"
+    ]
+   },
+   {
+    "s": "Philosophers and psychologists in the 1930s and 1940s such as John Dewey, Kurt Lewin, and Morton Deutsh also influenced the cooperative learning theory practiced today.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Dewey believed it was important that students develop knowledge and social skills that could be used outside of the classroom, and in the democratic society.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Lewin's contributions to cooperative learning were based on the ideas of establishing relationships between group members in order to successfully carry out and achieve the learning goal.",
+    "mentions": []
+   },
+   {
+    "s": "Social helplessness exists when neither the person nor other can influence goal achievement.",
+    "mentions": []
+   },
+   {
+    "s": "Jigsaw activities are wonderful because the student assumes the role of the teacher on a given topic and is in charge of teaching the topic to a classmate.",
+    "mentions": [
+     "jigsaw-teaching-technique"
+    ]
+   },
+   {
+    "s": "Brown & Ciuffetelli Parker (2009) and Siltala (2010) discuss the 5 basic and essential elements to cooperative learning: The first element is positive interdependence.",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "Among the easy to implement structures are think-pair-share, think-pair-write, variations of Round Robin, and the reciprocal teaching technique.",
+    "mentions": [
+     "reciprocal-teaching"
+    ]
+   },
+   {
+    "s": "A well known cooperative learning technique is the Jigsaw, Jigsaw II and Reverse Jigsaw.",
+    "mentions": [
+     "jigsaw-teaching-technique"
+    ]
+   },
+   {
+    "s": "Jigsaw II is Robert Slavin's (1980) variation of Jigsaw in which members of the home group are assigned the same material, but focus on separate portions of the material.",
+    "mentions": [
+     "jigsaw-teaching-technique"
+    ]
+   },
+   {
+    "s": "This variation was created by Timothy Hedeen (2003) It differs from the original Jigsaw during the teaching portion of the activity.",
+    "mentions": [
+     "jigsaw-teaching-technique"
+    ]
+   },
+   {
+    "s": "In the Reverse Jigsaw technique, students in the expert groups teach the whole class rather than return to their home groups to teach the content.",
+    "mentions": [
+     "jigsaw-teaching-technique"
+    ]
+   },
+   {
+    "s": "Brown and Paliscar (1982) developed reciprocal teaching, which — as currently practiced — pertains to the form of guided, cooperative learning that features a collaborative learning setting between learning leaders and listeners; expert scaffolding by an adult teacher; and direct instruction, modeling, and practice in the use of simple strategies that facilitate a dialogue structure.",
+    "mentions": [
+     "collaborative-learning",
+     "direct-instruction",
+     "p-ann-brown",
+     "p-john-seely-brown",
+     "reciprocal-teaching"
+    ]
+   },
+   {
+    "s": "This approach enables students to use important metacognitive techniques such as clarifying, questioning, predicting, and summarizing.",
+    "mentions": [
+     "metacognition"
+    ]
+   },
+   {
+    "s": "There are empirical studies that show the efficacy of reciprocal teaching even in subjects such as mathematics.",
+    "mentions": [
+     "reciprocal-teaching"
+    ]
+   },
+   {
+    "s": "Student perceptions of each other are enhanced when given the opportunity to work with one another, it increases self-esteem and self-concept, and ethnic and disability barriers are broken down, allowing for positive interactions and friendships to occur.",
+    "mentions": [
+     "self-concept"
+    ]
+   },
+   {
+    "s": "Cooperative learning results in increased higher level reasoning and generation of new ideas and solutions, and greater transfer of learning between situations.",
+    "mentions": [
+     "transfer-of-learning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cultural-historical-activity-theory",
+  "title": "Cultural-historical activity theory",
+  "source_article": "Cultural-historical activity theory",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "theory",
+  "desc": "Theoretical framework in psychology",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "Cultural-historical activity theory (CHAT) is a theoretical framework to conceptualize and analyse the relationship between cognition (what people think and feel) and activity (what people do). The theory was founded by L. S. Vygotsky and Aleksei N. Leontiev, who were part of the cultural-historical school of Russian psychology. The Soviet philosopher of psychology, S.L. Rubinshtein, developed his own variant of activity as a philosophical and psychological theory, independent from Vygotsky's work. Political restrictions in Stalin's Russia had suppressed the cultural-historical psychology – also known as the Vygotsky School – in the mid-thirties. This meant that the core \"activity\" concept remained confined to the field of psychology. Vygotsky's insight into the dynamics of consciousness was that it is essentially subjective and shaped by the history of each individual's social and cultural experiences. Since the 1990s, CHAT has attracted a growing interest among academics worldwide. Elsewhere CHAT has been described as \"a cross-disciplinary framework for studying how humans transform natural and social reality, including themselves, as an ongoing culturally and historically situated, materially and socially mediated process\". CHAT explicitly incorporates the mediation of activities by society, which means that it can be used to link concerns normally independently examined by sociologists of education and (social) psychologists. Core ideas are: 1) humans act collectively, learn by doing, and communicate in and via actions; 2) humans make, employ, and adapt tools to learn and …",
+  "sentences": [
+   {
+    "s": "Leontiev, who were part of the cultural-historical school of Russian psychology.",
+    "mentions": [
+     "cultural-historical-psychology",
+     "p-aleksei-n-leontiev"
+    ]
+   },
+   {
+    "s": "Rubinshtein, developed his own variant of activity as a philosophical and psychological theory, independent from Vygotsky's work.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Political restrictions in Stalin's Russia had suppressed the cultural-historical psychology – also known as the Vygotsky School – in the mid-thirties.",
+    "mentions": [
+     "cultural-historical-psychology",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "The term CHAT was coined by Michael Cole and popularized by Yrjö Engeström to promote the unity of what, by the 1990s, had become a variety of currents harking back to Vygotsky's work.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Prominent among those currents are Cultural-historical psychology, in use since the 1930s, and Activity theory in use since the 1960s.",
+    "mentions": [
+     "activity-theory",
+     "cultural-historical-psychology"
+    ]
+   },
+   {
+    "s": "In a radical departure from the behaviorism and reflexology that dominated much of psychology in the early 1920s, they formulated, in the spirit of Karl Marx's Theses on Feuerbach, the concept of activity, i.e., \"artifact-mediated and object-oriented action\".",
+    "mentions": [
+     "behaviorism"
+    ]
+   },
+   {
+    "s": "Lev Vygotsky, who developed the foundation of cultural-historical psychology based on the concept of mediation, published six books on psychology topics during a working life which spanned only ten years.",
+    "mentions": [
+     "cultural-historical-psychology",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Whilst the first generation built on Vygotsky's notion of mediated action from the individual's perspective, the second generation built on Leont'ev's notion of activity system, with emphasis on the collective.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "The first generation emerges from Vygotsky's theory of cultural mediation, which was a response to behaviorism's explanation of consciousness, or the development of the human mind, by reducing the human \"mind\" to atomic components or structures associated with \"stimulus – response\" (S-R) processes.",
+    "mentions": [
+     "behaviorism",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "While Vygotsky formulated practical human activity as the general explanatory category in human psychology, he did not fully clarify its nature.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Leontiev developed the second generation of activity theory, which is a collective model.",
+    "mentions": [
+     "activity-theory",
+     "p-aleksei-n-leontiev"
+    ]
+   },
+   {
+    "s": "While the unit of analysis, for Vygotsky, is \"individual activity\" and, for Leontiev, the \"collective activity system\", for Jean Lave and others working around situated cognition the unit of analysis is \"practice\", \"community of practice\", and \"participation\".",
+    "mentions": [
+     "community-of-practice",
+     "p-aleksei-n-leontiev",
+     "p-jean-lave",
+     "p-lev-vygotsky",
+     "situated-cognition"
+    ]
+   },
+   {
+    "s": "In Leontiev's understanding, thought and cognition were understood as a part of social life – as a part of the means of production and systems of social relations on one hand, and the intentions of individuals in certain social conditions on the other.",
+    "mentions": [
+     "p-aleksei-n-leontiev"
+    ]
+   },
+   {
+    "s": "After Vygotsky's foundational work on individuals' higher psychological functions and Leontiev's extension of these insights to collective activity systems, questions of diversity and dialogue between different traditions or perspectives became increasingly serious challenges.",
+    "mentions": [
+     "p-aleksei-n-leontiev",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Third-generation activity theory is the application of Activity Systems Analysis (ASA) in developmental research where investigators take a participatory and interventionist role in the participants' activities and change their experiences.",
+    "mentions": [
+     "activity-theory"
+    ]
+   },
+   {
+    "s": "It is based on Vygotsky's concept of mediated action and captures human activity in a triangle model that includes the subject, tool, object, rule, community, and division of labor.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "In Part 2 of her video \"Using Activity Theory to understand human behaviour\", van der Riet 2010 shows how activity theory is applied to the problem of behavior change and HIV and AIDs (in South Africa).",
+    "mentions": [
+     "activity-theory"
+    ]
+   },
+   {
+    "s": "Other uses of ASA include summarizing organizational change; identifying guidelines for designing constructivist learning environments; identifying contradictions and tensions that shape developments in educational settings; demonstrating historical developments in organizational learning, and evaluating K–12 school and university partnership relations.",
+    "mentions": [
+     "constructivism-philosophy-of-education"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cultural-historical-psychology",
+  "title": "Cultural-historical psychology",
+  "source_article": "Cultural-historical psychology",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "paradigm",
+  "desc": "Branch of psychology",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "文化歷史心理學"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Cultural-historical psychology is a branch of psychological theory and practice associated with Lev Vygotsky and Alexander Luria and their Circle, who initiated it in the mid-1920s–1930s. The phrase \"cultural-historical psychology\" never occurs in the writings of Vygotsky, and was subsequently ascribed to him by his critics and followers alike, yet it is under this title that this intellectual movement is now widely known. The main goal of Vygotsky–Luria project was the establishment of a \"new psychology\" that would account for the inseparable unity of mind, brain and culture in their development (and/or degradation) in concrete socio-historical settings (in case of individuals) and throughout the history of humankind as socio-biological species. In its most radical forms, the theory that Vygotsky and Luria were attempting to build was expressed in terms of a \"science of Superman\", and was closely linked with the pronouncement for the need in a new psychological theory of consciousness and its relationship to the development of higher psychological functions. All this theoretical (mostly, speculative) and experimental empirical work was attempted by the members of the Vygotsky Circle (also referred to as \"Vygotsky–Luria Circle\").",
+  "sentences": [
+   {
+    "s": "Cultural-historical psychology is a branch of psychological theory and practice associated with Lev Vygotsky and Alexander Luria and their Circle, who initiated it in the mid-1920s–1930s.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "The phrase \"cultural-historical psychology\" never occurs in the writings of Vygotsky, and was subsequently ascribed to him by his critics and followers alike, yet it is under this title that this intellectual movement is now widely known.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "The main goal of Vygotsky–Luria project was the establishment of a \"new psychology\" that would account for the inseparable unity of mind, brain and culture in their development (and/or degradation) in concrete socio-historical settings (in case of individuals) and throughout the history of humankind as socio-biological species.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "In its most radical forms, the theory that Vygotsky and Luria were attempting to build was expressed in terms of a \"science of Superman\", and was closely linked with the pronouncement for the need in a new psychological theory of consciousness and its relationship to the development of higher psychological functions.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "All this theoretical (mostly, speculative) and experimental empirical work was attempted by the members of the Vygotsky Circle (also referred to as \"Vygotsky–Luria Circle\").",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Cultural-historical psychology never existed as such during Vygotsky's lifetime.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Vygotsky believed in the \"new man\" that he referred to as a \"superman\" of the future Communist society and advocated for a psychological theory that would account for the development from the actual level of human development to the potential one of a \"superman\".",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "This idea was well known at least fifty years before Vygotsky, was advocated for by a number of other psychologists, and is frequently discussed under the label of \"sociogenesis\".",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "In contradistinction to Freud's and Freudian \"depth psychology\" and the behaviorists (and many others) \"surface psychologies\" of the average people in their everyday environment, Vygotsky postulated \"peak psychology\" of his own, which would focus on the highest, \"peak\" performance of people in their actual life and potential, future \"superman\" capacity.",
+    "mentions": [
+     "behaviorism",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "The larger project of the new psychology of Vygotsky and Luria failed, and no universal integrative theory of human mind and development was built by the time of Vygotsky's death in 1934 or afterwards.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "However, the earlier intellectual effort and the legacy of the Soviet scholars of the 1920s-1930s produced a range of specialized, loosely-related fields of psychological theory and practice including cultural and child psychology and education (most notably, in the subfields of dynamic assessment (which stems from Vygotsky's speculations on the so-called Zone of proximal development, the ZPD) and the so-called developmental education), neuropsychology, or psycholinguistics.",
+    "mentions": [
+     "flow-psychology",
+     "p-lev-vygotsky",
+     "zone-of-proximal-development"
+    ]
+   },
+   {
+    "s": "Other notable areas of theory and practice that are in the dialogue with the cultural-historical tradition of Vygotsky and Luria are psychotherapy, theory of art, \"dialogical science\", cognitive science, semiotics and, in the words of Oliver Sacks, somewhat vague perspective, mindset and philosophy of \"romantic science\".",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "The major influences on cultural-historical psychology were the mechanist neurophysiology of Ivan Pavlov and Vladimir Bekhterev (during the so-called \"instrumental period\" of the 1920s), philosophy of language and culture of Wilhelm von Humboldt and his followers, socio-economic philosophy of Karl Marx and Friedrich Engels, and, primarily, holistic German-American Gestalt psychology—specifically, the works of Max Wertheimer and Kurt Lewin.",
+    "mentions": [
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "The holism of the German-American Gestaltists gradually became the dominant theoretical framework of cultural-historical psychology of Vygotsky and Luria in the 1930s and virtually totally eradicated Vygotsky's physiological mechanism and reductionism of the 1920s.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Thus, cultural-historical psychology understood as the Vygotsky–Luria project, originally intended by its creators as an integrative and, later, holistic \"new psychology\" of socio-biological and cultural development should not be confused with later self-proclaimed \"Vygotskian\" theories and fields of studies, ignorant of the historical roots and the intended breadth and depth of the original proposal and its consistent emphasis on the need in a new theory of consciousness.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "These include such as sociocultural psychology, socio-historical psychology, activity theory, cultural psychology, or cultural-historical activity theory (CHAT).",
+    "mentions": [
+     "activity-theory",
+     "cultural-historical-activity-theory"
+    ]
+   },
+   {
+    "s": "Vygotsky and Luria informally collaborated with other psychologists, educationalists, medical specialists, physiologists, and neuroscientists.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "There were around three dozen people involved in the research for Vygotsky's theory, at different periods of time.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "distributed-cognition",
+  "title": "Distributed cognition",
+  "source_article": "Distributed cognition",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "theory",
+  "desc": "Psychologic theory",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "社会分布认知",
+    "zh-hant": "分散式認知",
+    "zh-cn": "分佈式認知",
+    "zh-hans": "分佈式認知"
+   },
+   "wikidata_aliases": [
+    "分佈式認知",
+    "分布式认知"
+   ]
+  },
+  "lead": "Distributed cognition is an approach to cognitive science research that was developed by cognitive anthropologist Edwin Hutchins during the 1990s. Hutchins argues that mental representations, which classical cognitive science held are within the individual brain, are actually distributed in sociocultural systems that constitute the tools to think and perceive the world. Thus, an individual can perceive the specific environment and organize his perceptions following typical mental representations of his sociocultural system. According to Hutchins, cognition involves not only the brain but also external artifacts, work teams made up of several people, and cultural systems for interpreting reality (mythical, scientific, or otherwise). Hutchins' distributed cognition theory explains mental processes by taking as the fundamental unit of analysis \"a collection of individuals and artifacts and their relations to each other in a particular work practice\". Distributed cognition theory is part of the interdisciplinary field of embodied cognitive science, also called embodied cognition. Hutchins' distributed cognition theory influenced philosopher Andy Clark, who shortly after proposed his own version of the theory, calling it \"extended cognition\" (see, for example, the paper The Extended Mind).",
+  "sentences": [
+   {
+    "s": "Distributed cognition is an approach to cognitive science research that was developed by cognitive anthropologist Edwin Hutchins during the 1990s.",
+    "mentions": [
+     "p-edwin-hutchins"
+    ]
+   },
+   {
+    "s": "Hutchins argues that mental representations, which classical cognitive science held are within the individual brain, are actually distributed in sociocultural systems that constitute the tools to think and perceive the world.",
+    "mentions": [
+     "p-edwin-hutchins"
+    ]
+   },
+   {
+    "s": "According to Hutchins, cognition involves not only the brain but also external artifacts, work teams made up of several people, and cultural systems for interpreting reality (mythical, scientific, or otherwise).",
+    "mentions": [
+     "p-edwin-hutchins"
+    ]
+   },
+   {
+    "s": "Hutchins' distributed cognition theory explains mental processes by taking as the fundamental unit of analysis \"a collection of individuals and artifacts and their relations to each other in a particular work practice\".",
+    "mentions": [
+     "p-edwin-hutchins"
+    ]
+   },
+   {
+    "s": "Distributed cognition theory is part of the interdisciplinary field of embodied cognitive science, also called embodied cognition.",
+    "mentions": [
+     "embodied-cognition"
+    ]
+   },
+   {
+    "s": "Hutchins' distributed cognition theory influenced philosopher Andy Clark, who shortly after proposed his own version of the theory, calling it \"extended cognition\" (see, for example, the paper The Extended Mind).",
+    "mentions": [
+     "p-edwin-hutchins"
+    ]
+   },
+   {
+    "s": "The distributed cognition approach uses insights from cultural anthropology, sociology, embodied cognitive science, and the psychology of Lev Vygotsky (cf. cultural-historical psychology).",
+    "mentions": [
+     "cultural-historical-psychology",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Mental content is considered to be non-reducible to individual cognition and is more properly understood as off-loaded and extended into the environment, where information is also made available to other agents (Heylighen, Heath, & Overwalle, 2003).",
+    "mentions": []
+   },
+   {
+    "s": "It is often understood as an approach in specific opposition to earlier and still prevalent \"brain in a vat\" models which ignore \"situatedness, embodiment and enaction\" as key to any cognitive act (Ibid.).",
+    "mentions": []
+   },
+   {
+    "s": "Schwartz (1978) proposed a distribution of cognition through culture and the distribution of beliefs across the members of a society.",
+    "mentions": []
+   },
+   {
+    "s": "In 1985, researcher Dan Sperber introduced an epidemiological approach to the distribution of cultural representations.",
+    "mentions": []
+   },
+   {
+    "s": "Cognition is said to be \"socially distributed\" when it is applied to demonstrate how interpersonal processes can be used to coordinate activity within a social group.",
+    "mentions": []
+   },
+   {
+    "s": "Shared cognition is that which is shared among people through common activity such as conversation where there is a constant change of cognition based on the other person's responses.",
+    "mentions": []
+   },
+   {
+    "s": "In 2024, Latvian professor Igor Val Danilov proposed a new era in research on distributed cognition by introducing the Mother-Fetus Neurocognitive Model.",
+    "mentions": []
+   },
+   {
+    "s": "Based on evidence in hyperscanning research and psychophysiological research studies, Research Professor Igor Val Danilov developed the Shared intentionality notion first introduced by Professor of psychology Michael Tomasello.",
+    "mentions": []
+   },
+   {
+    "s": "Distributed cognition as a theory of learning, i.e. one in which the development of knowledge is attributed to the system of thinking agents interacting dynamically with artifacts, has been widely applied in the field of distance learning, especially in relation to computer-supported collaborative learning (CSCL) and other computer-supported learning tools.",
+    "mentions": [
+     "collaborative-learning",
+     "computer-supported-collaborative-learning",
+     "cooperative-learning",
+     "distance-education"
+    ]
+   },
+   {
+    "s": "Hutchins also examined  another scene of distributed cognition within the context of navigating a US navy vessel.",
+    "mentions": [
+     "p-edwin-hutchins"
+    ]
+   },
+   {
+    "s": "In this work, he showed how an information processing approach can be applied by carrying a detailed analysis of the background of the study - goals and resources, inputs and outputs, representations and processes, and transformational activity, \"how information was transformed from the design drawings and site onto tables of measurements (different representations)\" and then onto \"a graphical representation\" which provided a clearer demonstration of the relationship between the two …",
+    "mentions": [
+     "observational-learning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "embodied-cognition",
+  "title": "Embodied cognition",
+  "source_article": "Embodied cognition",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "theory",
+  "desc": "Interdisciplinary theory",
+  "zh_candidates": {
+   "zhwiki_title": "體化認知",
+   "wikidata_labels": {
+    "zh-hant": "具身認知",
+    "zh-cn": "具身认知",
+    "zh-hans": "具身认知",
+    "zh": "體現哲學"
+   },
+   "wikidata_aliases": [
+    "具身认知"
+   ]
+  },
+  "lead": "Embodied cognition represents a diverse group of theories which investigate how cognition is shaped by the bodily state and capacities of the organism. These embodied factors include the motor system, the perceptual system, bodily interactions with the environment (situatedness), and the assumptions about the world that shape the functional structure of the brain and body of the organism. Embodied cognition suggests that these elements are essential to a wide spectrum of cognitive functions, such as perception biases, memory recall, comprehension and high-level mental constructs (such as meaning attribution and categories) and performance on various cognitive tasks (reasoning or judgment). The embodied mind thesis challenges other theories, such as cognitivism, computationalism, and Cartesian dualism. It is closely related to the extended mind thesis, situated cognition, and enactivism. The modern version depends on understandings drawn from up-to-date research in psychology, linguistics, cognitive science, dynamical systems, artificial intelligence, robotics, animal cognition, plant cognition, and neurobiology.",
+  "sentences": [
+   {
+    "s": "These embodied factors include the motor system, the perceptual system, bodily interactions with the environment (situatedness), and the assumptions about the world that shape the functional structure of the brain and body of the organism.",
+    "mentions": []
+   },
+   {
+    "s": "Embodied cognition suggests that these elements are essential to a wide spectrum of cognitive functions, such as perception biases, memory recall, comprehension and high-level mental constructs (such as meaning attribution and categories) and performance on various cognitive tasks (reasoning or judgment).",
+    "mentions": [
+     "attribution-psychology"
+    ]
+   },
+   {
+    "s": "The embodied mind thesis challenges other theories, such as cognitivism, computationalism, and Cartesian dualism.",
+    "mentions": [
+     "cognitivism-psychology"
+    ]
+   },
+   {
+    "s": "It is closely related to the extended mind thesis, situated cognition, and enactivism.",
+    "mentions": [
+     "situated-cognition"
+    ]
+   },
+   {
+    "s": "Proponents of the embodied cognition thesis emphasize the active and significant role the body plays in the shaping of cognition and in the understanding of an agent's mind and cognitive capacities.",
+    "mentions": [
+     "operant-conditioning",
+     "shaping-psychology"
+    ]
+   },
+   {
+    "s": "In philosophy, embodied cognition holds that an agent's cognition, rather than being the product of mere (innate) abstract representations of the world, is strongly influenced by aspects of an agent's body beyond the brain itself.",
+    "mentions": []
+   },
+   {
+    "s": "The theses of extended cognition and situated cognition, for example, are usually intertwined and not always carefully separated.",
+    "mentions": [
+     "situated-cognition"
+    ]
+   },
+   {
+    "s": "The following narrower view of embodiment avoids any compromises to external sources other than the body and allows differentiating between embodied cognition, extended cognition, and situated cognition.",
+    "mentions": [
+     "situated-cognition"
+    ]
+   },
+   {
+    "s": "This thesis points out the core idea that an agent's body plays a significant role in shaping different features of cognition, such as perception, attention, memory, reasoning—among others.",
+    "mentions": [
+     "operant-conditioning",
+     "shaping-psychology"
+    ]
+   },
+   {
+    "s": "The thesis omits direct mention of some aspects of the \"more encompassing biological, psychological and cultural context\" included in the enactive definition, making it possible to separate embodied cognition, extended cognition, and situated cognition.",
+    "mentions": [
+     "situated-cognition"
+    ]
+   },
+   {
+    "s": "Situated cognition emphasizes that this extension is not just a matter of including resources outside the head but stressing the role of probing and changing interactions with the agent's world.",
+    "mentions": [
+     "situated-cognition"
+    ]
+   },
+   {
+    "s": "The first three are working memory, episodic memory, and implicit memory; the fourth is mental imagery, and finally, the fifth concerns reasoning and problem solving.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "This basic idea of (qualitative) experience as the product of an individual's active perception–action interactions with its surrounding is also traceable to the American contextualist or pragmatist tradition in works such as Art As Experience by American psychologist John Dewey.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "For Dewey, experiences affect people's personal lives as they are the by-product of continuous and commutative interactions of a biological and organic self (an incarnated body) with the world.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "The earlier version of the concept of embodiment in cognition was offered in 1997-1999 by Irina Trofimova who called the experimentally proven effects of embodiment in meaning attribution as \"projection through capacities\".",
+    "mentions": [
+     "attribution-psychology"
+    ]
+   },
+   {
+    "s": "The work of cognitive neuroscientists such as Francisco Varela and Walter Freeman seeks to explain embodied and situated cognition in terms of dynamical systems theory and neurophenomenology, rejecting the idea that the brain merely uses representations to cognise (a position also espoused by Gerhard Werner).",
+    "mentions": [
+     "situated-cognition"
+    ]
+   },
+   {
+    "s": "The body has an essential role in shaping the mind.",
+    "mentions": [
+     "operant-conditioning",
+     "shaping-psychology"
+    ]
+   },
+   {
+    "s": "Similar patterns were also found in working memory tasks, with the ability to remember movements being significantly disrupted by a secondary verbal task in controls and by a motor task in motor experts, suggesting the involvement of different mechanisms to encode movements based on either verbal or on motor processes.",
+    "mentions": [
+     "working-memory"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gradual-release-of-responsibility",
+  "title": "Gradual release of responsibility",
+  "source_article": "Gradual release of responsibility",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "pedagogy",
+  "desc": "Style of teaching",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "The gradual release of responsibility (GRR) model is a structured method of pedagogy centred on devolving responsibility within the learning process from the teacher to the learner. This approach requires the teacher to initially take on all the responsibility for a task, transitioning in stages to the students assuming full independence in carrying it out. The goal is to cultivate confident learners and thinkers who are capable of handling tasks even in areas where they have not yet gained expertise.",
+  "sentences": [
+   {
+    "s": "Loosely basing their model on the ideas of the Russian educational theorist Lev Vygotsky, Pearson and Gallagher envisioned instruction that moved from explicit modeling and instruction to guided practice and then to activities that incrementally positioned students into becoming independent learners.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "One element which is crucial to the success of the GRR model is the notion related to 'instructional scaffolding', which is grounded in Vygotsky's concept of the \"zone of proximal development\" (ZPD).",
+    "mentions": [
+     "flow-psychology",
+     "instructional-scaffolding",
+     "p-lev-vygotsky",
+     "zone-of-proximal-development"
+    ]
+   },
+   {
+    "s": "The zone of proximal development can be applied as an umbrella over the entire GRR model.",
+    "mentions": [
+     "flow-psychology",
+     "zone-of-proximal-development"
+    ]
+   },
+   {
+    "s": "Vygotsky (1978) believed that guided interactions, with an adult, or a more skilled peer, could facilitate a higher level of thinking within the zone.",
+    "mentions": [
+     "flow-psychology",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "In Vygotsky's theory, this person is referred to as the \"More Knowledgeable Other (MKO)\".",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Rogoff (1990) recognised that this could be achieved through guided participation, and this is similar to the concept of Tharp and Gallimore's theory (1991), of \"means of assisting\" and to that of the practice of reciprocal teaching recognised by Brown and Palincsar.",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-seely-brown",
+     "reciprocal-teaching"
+    ]
+   },
+   {
+    "s": "Others have recognised the similarities between this method of instruction and the integrated approach of collaboration in conceptual change (Rochelle, 1992) and the cognitive apprenticeship model of Collins, Brown, and Newman (1989).",
+    "mentions": [
+     "cognitive-apprenticeship",
+     "conceptual-change",
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "Although based on the work of Piaget, the influence of Vygotsky's 'constructivist theory' and  learning in the classroom has become more popular because it considers the influence of group processes and social contexts that are, in themselves, influenced by such constructs as cultural diversity and stages of development.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "p-jean-piaget",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Teachers meet with needs based groups which are created based on the feedback from formative assessment with the aim being for students to progress toward completing the outcome or skill independently.",
+    "mentions": [
+     "formative-assessment"
+    ]
+   },
+   {
+    "s": "Formative assessments are planned in accordance with specific outcomes, which make it easier for teachers to group students.",
+    "mentions": [
+     "formative-assessment"
+    ]
+   },
+   {
+    "s": "The teacher chooses the instructional goals based on observation and formative assessment.",
+    "mentions": [
+     "formative-assessment"
+    ]
+   },
+   {
+    "s": "Collaborative learning is the third component of the gradual release of responsibility model where students work in small heterogeneous groups on activities that allow them to deepen their understanding through application of the concept being learned.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "The collaborative learning component requires that each student is accountable for their participation by producing an independent product while engaged with his peers.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Positive interdependence within a collaborative learning environment means that each member of the group contributes an individual effort to the task which is necessary for the whole group's success.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Face-to-face interaction is another key component of collaborative learning where students interact within their group about their task, providing support, encouragement and praise as needed to reach the goal.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "A skill set that includes leadership, active listening, decision making, turn taking and trust making are useful in collaborative learning.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "The final key of collaborative learning is group processing.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "This refers to the members reflecting on how they are as a group reaching the collaborative learning task, and how as individuals they are learning.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "instructional-scaffolding",
+  "title": "Instructional scaffolding",
+  "source_article": "Instructional scaffolding",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "pedagogy",
+  "desc": "Support given to a student by an instructor",
+  "zh_candidates": {
+   "zhwiki_title": "鷹架理論",
+   "wikidata_labels": {
+    "zh": "鷹架理論"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Instructional scaffolding is the support given to a student by an instructor throughout the learning process. This support is specifically tailored to each student; this instructional approach allows students to experience student-centered learning, which tends to facilitate more efficient learning than teacher-centered learning. This learning process promotes a deeper level of learning than many other common teaching strategies. Instructional scaffolding provides sufficient support to promote learning when concepts and skills are being first introduced to students. These supports may include resource, compelling task, templates and guides, and/or guidance on the development of cognitive and social skills. Instructional scaffolding could be employed through modeling a task, giving advice, and/or providing coaching. These supports are gradually removed as students develop autonomous learning strategies, thus promoting their own cognitive, affective and psychomotor learning skills and knowledge. Teachers help the students master a task or a concept by providing support. The support can take many forms such as outlines, recommended documents, storyboards, or key questions.",
+  "sentences": [
+   {
+    "s": "Scaffolding theory was first introduced in the late 1950s by Jerome Bruner, a cognitive psychologist.",
+    "mentions": [
+     "p-jerome-bruner"
+    ]
+   },
+   {
+    "s": "Scaffolding is inspired by Lev Vygotsky's concept of an expert assisting a novice, or an apprentice.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "A construct that is critical for scaffolding instruction is Vygotsky's concept of the zone of proximal development (ZPD).",
+    "mentions": [
+     "flow-psychology",
+     "p-lev-vygotsky",
+     "zone-of-proximal-development"
+    ]
+   },
+   {
+    "s": "Vygotsky was convinced that a child could be taught any subject efficiently using scaffolding practices by implementing the scaffolds through the zone of proximal development.",
+    "mentions": [
+     "flow-psychology",
+     "p-lev-vygotsky",
+     "zone-of-proximal-development"
+    ]
+   },
+   {
+    "s": "According to constructivism, minimal guidance in the form of process or task related information should be provided to learners upon request and direct instruction of learning strategies should not be used because it impedes the natural processes learners use to recall prior experiences.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "direct-instruction",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "An example of an application of constructivist learning is science instruction, where students are asked to discover the principles of science by imitating the steps and actions of researchers.",
+    "mentions": [
+     "constructivism-philosophy-of-education"
+    ]
+   },
+   {
+    "s": "Instructionism is often contrasted with constructivism.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "An example of application of instructionism in the classroom is direct instruction.",
+    "mentions": [
+     "direct-instruction"
+    ]
+   },
+   {
+    "s": "In order to engage in meaningful student talk, we need to break this hierarchy.Minimal guidance is a general term applied to a variety of pedagogical approaches such as inquiry learning, learner-centered pedagogy, student-centered learning, project-based learning, and discovery learning.",
+    "mentions": [
+     "discovery-learning",
+     "inquiry-based-learning",
+     "project-based-learning",
+     "student-centered-learning"
+    ]
+   },
+   {
+    "s": "One strand of criticism of the minimal guidance approach originating in cognitive load theory is that it does not align with human cognitive architecture making it an inefficient approach to learning for beginner learners in particular.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "Further more specific criticisms include the following: minimal guidance is inefficient compared to explicit instruction due to a lack of worked examples, minimal guidance leads to reduced opportunities for student practice, and minimal guidance happens inevitably in project-based learning as a result of the teacher having to manage too many student projects at one time.",
+    "mentions": [
+     "direct-instruction",
+     "project-based-learning"
+    ]
+   },
+   {
+    "s": "One of the consequences of this reconceptualization is abandoning the rigid explicit instruction versus minimal guidance dichotomy and replacing it with a more flexible approach based on differentiating specific goals of various learner activities in complex learning.There have been several attempts to move beyond the minimal guidance versus fully guided instruction controversy.",
+    "mentions": [
+     "direct-instruction"
+    ]
+   },
+   {
+    "s": "These are often developed by introducing the variable of learner expertise and using that to suggest adapting instructional styles depending on the level of expertise of the learner, with more expert learners generally requiring less direct instruction.",
+    "mentions": [
+     "direct-instruction"
+    ]
+   },
+   {
+    "s": "For example, despite providing many of the criticisms of minimal guidance, cognitive load theory does also suggest a role for less direct guidance from the teacher as learners become more expert due to the expertise reversal effect.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "MKOs are central part of the process of learning in the ZPD, or Zone of Proximal Development.",
+    "mentions": [
+     "flow-psychology",
+     "zone-of-proximal-development"
+    ]
+   },
+   {
+    "s": "Technology for scaffolding continues to evolve in use, but notable examples include video games, computer-supported collaborative learning, online learning, and AI in education.",
+    "mentions": [
+     "collaborative-learning",
+     "computer-supported-collaborative-learning",
+     "cooperative-learning",
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "It has grown to include various contextually relevant technologies, such as personalized computer tutoring services in the 1980s and collaborative learning spaces on Facebook in the early 2010s.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "The recent surge of technology used in education has opened up the learning environment to include AI-based methods, hypermedia, hypertext, collaborative learning environments, and web-based learning environments.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning",
+     "educational-technology"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "jigsaw-teaching-technique",
+  "title": "Jigsaw (teaching technique)",
+  "source_article": "Jigsaw (teaching technique)",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "pedagogy",
+  "desc": "teaching method",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "The jigsaw technique is a method of organizing classroom activity that makes students dependent on each other to succeed. It breaks classes into groups that each assemble a piece of an assignment and synthesize their work when finished. It was designed by social psychologist Elliot Aronson to help weaken racial cliques in forcibly integrated schools. A study by John Hattie found that the jigsaw method benefits students' learning. The technique splits classes into mixed groups to work on small problems that the group collates into an outcome. For example, an in-class assignment is divided into topics. Students are then split into groups with one member assigned to each topic. Working individually, each student learns about their topic and presents it to their group. Next, students gather into groups divided by topic. Each member presents again to the topic group. In same-topic groups, students reconcile points of view and synthesize information. They create a final report. Finally, the original groups reconvene and listen to presentations from each member. The final presentations provide all group members with an understanding of their own material, as well as the findings that have emerged from topic-specific group discussion. The jigsaw technique is a cooperative learning method that brings about both individual accountability and achievement of the team goals. The process derives its name from the jigsaw puzzle because it involves putting the parts of the …",
+  "sentences": [
+   {
+    "s": "It was designed by social psychologist Elliot Aronson to help weaken racial cliques in forcibly integrated schools.",
+    "mentions": [
+     "p-elliot-aronson"
+    ]
+   },
+   {
+    "s": "The jigsaw technique is a cooperative learning method that brings about both individual accountability and achievement of the team goals.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "The process derives its name from the jigsaw puzzle because it involves putting the parts of the assignment together to form a whole picture.",
+    "mentions": []
+   },
+   {
+    "s": "Elliot Aronson was hired to advise an Austin, Texas school district on how to defuse the problems of hostile classrooms and distrust between the students.",
+    "mentions": [
+     "p-elliot-aronson"
+    ]
+   },
+   {
+    "s": "Aronson was a psychologist at the University of Texas at Austin at the time, and took a psychological approach to help fix the problems in the classrooms.",
+    "mentions": [
+     "p-elliot-aronson"
+    ]
+   },
+   {
+    "s": "Aronson created an atmosphere for increased collaboration and reduction of the resistance to work with one another.",
+    "mentions": [
+     "p-elliot-aronson"
+    ]
+   },
+   {
+    "s": "Aronson created assignments that made every member of the group equally important.",
+    "mentions": [
+     "p-elliot-aronson"
+    ]
+   },
+   {
+    "s": "The first experiment with the jigsaw classroom was by Blaney, Stephan, Rosenfield, Aronson, and Sikes in 1977.",
+    "mentions": [
+     "p-elliot-aronson"
+    ]
+   },
+   {
+    "s": "They took eight 12th-grade classes and randomly assigned them to either the jigsaw technique or direct instruction.",
+    "mentions": [
+     "direct-instruction"
+    ]
+   },
+   {
+    "s": "Students were assessed for academic performance and completed a questionnaire looking at personality variables (goal orientation, self-concept, and uncertainty orientation).",
+    "mentions": [
+     "goal-orientation",
+     "self-concept"
+    ]
+   },
+   {
+    "s": "The topics (motion of electrons and electromagnetic oscillations and waves) were introduced through direct instruction in both branches.",
+    "mentions": [
+     "direct-instruction"
+    ]
+   },
+   {
+    "s": "They noted that a part of class instruction was doing worksheets.",
+    "mentions": []
+   },
+   {
+    "s": "Drawbacks include students' uneven readiness the substantial time required to complete.",
+    "mentions": []
+   },
+   {
+    "s": "Walker and Crogan looked at the effects of a cooperative learning environment, the jigsaw method and traditional classes on academic performance, self-esteem, liking of school, liking of peers and racial prejudice in Australia.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Cooperative learning was used as a baseline measure for the effects of cooperation.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "At the private school, students in the experimental class received the cooperative learning program for 90 minutes each day, twice a week, for four weeks.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Self-esteem was measured by the Piers-Harris Children's Self-concept Scale (CSCS).",
+    "mentions": [
+     "self-concept"
+    ]
+   },
+   {
+    "s": "Cooperative learning on the other hand produced generally negative results.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knowledge-building",
+  "title": "Knowledge building",
+  "source_article": "Knowledge building",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "theory",
+  "desc": "Learning theory",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "知識建立"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "The Knowledge Building (KB) theory was created and developed by Carl Bereiter and Marlene Scardamalia for describing what a community of learners needs to accomplish in order to create knowledge. The theory addresses the need to educate people for the knowledge age society, in which knowledge and innovation are pervasive. Knowledge building may be defined simply as \"the creation, testing, and improvement of conceptual artifacts. It is not confined to education but applies to creative knowledge work of all kinds\".",
+  "sentences": [
+   {
+    "s": "The Knowledge Building (KB) theory was created and developed by Carl Bereiter and Marlene Scardamalia for describing what a community of learners needs to accomplish in order to create knowledge.",
+    "mentions": [
+     "p-carl-bereiter",
+     "p-marlene-scardamalia"
+    ]
+   },
+   {
+    "s": "Scardamalia & Bereiter distinguish between knowledge building and learning.",
+    "mentions": [
+     "p-carl-bereiter",
+     "p-marlene-scardamalia"
+    ]
+   },
+   {
+    "s": "By contrast, KB is seen as creating or modifying public knowledge.",
+    "mentions": []
+   },
+   {
+    "s": "Furthermore, Bereiter in his book on Education and Mind (2002) based his observation of the educational value of KB on Karl Popper's ontological analysis of our existence as made up of three interacting worlds: World 1 (the physical), World 2 (the subjective) and World 3 (the locus of cultural products).",
+    "mentions": [
+     "p-carl-bereiter"
+    ]
+   },
+   {
+    "s": "Knowledge building can be considered as deep constructivism  that involves making a collective inquiry into a specific topic, and coming to a deeper understanding through interactive questioning, dialogue, and continuing improvement of ideas.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Bereiter and colleagues  state that Knowledge building projects focus on understanding rather than on accomplishing tasks, and on collaboration rather than on controversy.",
+    "mentions": [
+     "p-carl-bereiter"
+    ]
+   },
+   {
+    "s": "Scardamalia (2002) identifies twelve principles of KB as follows:",
+    "mentions": [
+     "p-marlene-scardamalia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "legitimate-peripheral-participation",
+  "title": "Legitimate peripheral participation",
+  "source_article": "Legitimate peripheral participation",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "concept",
+  "desc": "how newcomers become old-timers in a community of practice",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "Legitimate peripheral participation (LPP) describes how newcomers become experienced members and eventually old timers of a community of practice or collaborative project. LPP identifies learning as a contextual social phenomenon, achieved through participation in a community practice. According to LPP, newcomers become members of a community initially by participating in simple and low-risk tasks that are nonetheless productive and necessary and further the goals of the community. Through peripheral activities, novices become acquainted with the tasks, vocabulary, and organizing principles of the community's practitioners. Gradually, as newcomers become old timers and gain a recognized level of mastery, their participation takes forms that are more and more central to the functioning of the community. LPP suggests that membership in a community of practice is mediated by the possible forms of participation to which newcomers have access, both physically and socially. In the case of a mentor-mentee relationship between older timers and newcomers, the old timer has both the power to confer legitimacy to the newcomer, and to control the newcomer's level of access to different community practices and experiences. If newcomers can directly observe the practices of experts, they understand the broader context into which their own efforts fit. Conversely LPP suggests that newcomers who are separated from the experts have limited access to their tools and community and therefore have limited growth. As participation increases, situations arise that allow the …",
+  "sentences": [
+   {
+    "s": "Legitimate peripheral participation (LPP) describes how newcomers become experienced members and eventually old timers of a community of practice or collaborative project.",
+    "mentions": [
+     "community-of-practice"
+    ]
+   },
+   {
+    "s": "LPP suggests that membership in a community of practice is mediated by the possible forms of participation to which newcomers have access, both physically and socially.",
+    "mentions": [
+     "community-of-practice"
+    ]
+   },
+   {
+    "s": "For example, O'Donovan and Kirk suggest that young people's participation in sport can be compared to a Community of Practice related to physical education.",
+    "mentions": [
+     "community-of-practice"
+    ]
+   },
+   {
+    "s": "In his later work on communities of practice, Wenger abandoned the concept of legitimate peripheral participation and introduced the idea of a duality instead; however, the term is still widely used in relation to situated learning.",
+    "mentions": [
+     "community-of-practice",
+     "p-etienne-wenger",
+     "situated-learning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "reciprocal-teaching",
+  "title": "Reciprocal teaching",
+  "source_article": "Reciprocal teaching",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "pedagogy",
+  "desc": "Instructional method",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "互惠教学",
+    "zh-cn": "互惠教学"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Reciprocal teaching is an instructional method designed to foster reading comprehension through collaborative dialogue between educators and students. Rooted in the work of Annemarie Palincsar, this approach aims to improve reading in students using specific reading strategies, such as Questioning, Clarifying, Summarizing, and Predicting, to actively construct meaning from text. Research indicates that reciprocal teaching promotes students' reading comprehension by encouraging active engagement and critical thinking during the reading process. By engaging in dialogue with teachers and peers, students deepen their understanding of text and develop essential literacy skills. Reciprocal teaching unfolds as a collaborative dialogue where teachers and students take turns assuming the role of teacher (Palincsar, 1986). This interactive approach is most effective in small-group settings, facilitated by educators or reading tutors who guide students through the comprehension process. In practice, reciprocal teaching empowers students to become active participants in their own learning, fostering a sense of ownership and responsibility for their academic success. By engaging in meaningful dialogue and employing specific reading strategies, students develop the skills necessary to comprehend and analyze complex texts effectively. Reciprocal teaching is best represented as a dialogue between teachers and students in which participants take turns assuming the role of teacher. Reciprocal teaching stands as a valuable tool for educators seeking to enhance students' reading comprehension skills. By fostering collaboration, critical thinking, and active engagement, this approach equips students with the …",
+  "sentences": [
+   {
+    "s": "By incorporating active engagement, dialogue, and metacognitive strategies, reciprocal teaching equips students with the skills they need to comprehend and analyze complex texts effectively.",
+    "mentions": [
+     "metacognition"
+    ]
+   },
+   {
+    "s": "Mayer notes in his paper on Learning Strategies that reciprocal teaching can help even novice learners become more adept at utilizing learning strategies and furthering their understanding of a subject.",
+    "mentions": [
+     "p-richard-e-mayer"
+    ]
+   },
+   {
+    "s": "Mayer also notes that the reciprocal teaching process gives the students the chance to learn more by having the teachers as role models, and that the reciprocal teaching process gives beginners in an academic field a chance to learn from the experts by taking turns leading the class.",
+    "mentions": [
+     "p-richard-e-mayer"
+    ]
+   },
+   {
+    "s": "Reciprocal teaching, a cognitive strategy instruction approach introduced by Palincsar and Brown, offers a structured framework for guiding students through comprehension processes during reading.",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "The four fundamental strategies identified by Palincsar and Brown are:",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "By systematically integrating these comprehension-fostering and comprehension-monitoring strategies into their reading practices, students develop metacognitive awareness and become more adept at regulating their understanding of texts.",
+    "mentions": [
+     "metacognition"
+    ]
+   },
+   {
+    "s": "In the questioning phase of reciprocal teaching, readers engage in metacognitive reflection by monitoring their own comprehension and actively interrogating the text to deepen their understanding.",
+    "mentions": [
+     "metacognition"
+    ]
+   },
+   {
+    "s": "The clarifying phase not only fosters metacognitive awareness but also motivates students to actively engage in the process of comprehension repair.",
+    "mentions": [
+     "metacognition"
+    ]
+   },
+   {
+    "s": "The clarifying strategy promotes the development of strategic reading habits, such as chunking text for better comprehension, utilizing spelling patterns for decoding, and employing fix-up strategies to maintain concentration.",
+    "mentions": [
+     "chunking-psychology"
+    ]
+   },
+   {
+    "s": "Students learn as apprentices within a cooperative learning group that is working together on a task.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Reciprocal teaching aligns closely with  Lev Vygotsky's theories on the interconnectedness of language, cognition, and learning, as outlined in his seminal work \"Thought and Language\".",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Vygotsky emphasized the profound connection between oral language development and cognitive growth, highlighting the pivotal role of social interactions in shaping individuals' thinking processes.",
+    "mentions": [
+     "operant-conditioning",
+     "p-lev-vygotsky",
+     "shaping-psychology"
+    ]
+   },
+   {
+    "s": "Central to Vygotsky's framework is the notion of the zone of proximal development (ZPD)., which represents the space between what learners can achieve independently and what they can accomplish with guidance and support from more knowledgeable individuals.",
+    "mentions": [
+     "flow-psychology",
+     "p-lev-vygotsky",
+     "zone-of-proximal-development"
+    ]
+   },
+   {
+    "s": "Reciprocal teaching operates within this zone by providing structured support and scaffolding to help students bridge the gap between their current abilities and the desired comprehension level.",
+    "mentions": [
+     "flow-psychology"
+    ]
+   },
+   {
+    "s": "This process mirrors Vygotsky's idea of scaffolding, wherein temporary assistance is provided to learners as they engage in tasks just beyond their current level of competence, with the ultimate goal of fostering independent mastery.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "The iterative nature of reciprocal teaching, characterized by the gradual reduction of teacher support as students gain proficiency, reflects the principles of cognitive apprenticeship proposed by Collins, Brown, and Newman.",
+    "mentions": [
+     "cognitive-apprenticeship",
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "The researchers, Miriam Alfassi, Itzhak Weiss, and Hefziba Lifshitz, developed a study based on Palincsar and Brown's design of reciprocal teaching for students who were considered academically too low for the complex skills of reading comprehension.",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "The study compared two styles of teaching, remediation/direct instruction to Palincsar/Brown reciprocal teaching.",
+    "mentions": [
+     "direct-instruction",
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "situated-cognition",
+  "title": "Situated cognition",
+  "source_article": "Situated cognition",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "theory",
+  "desc": "Hypothesis that knowing is inseparable from doing",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "情境認知"
+   },
+   "wikidata_aliases": [
+    "情境式認知",
+    "情境认知"
+   ]
+  },
+  "lead": "Situated cognition is a theory that posits that knowing is inseparable from doing by arguing that all knowledge is situated in activity bound to social, cultural and physical contexts. Situativity theorists suggest a model of knowledge and learning that requires thinking on the fly rather than the storage and retrieval of conceptual knowledge. In essence, cognition cannot be separated from the context. Instead, knowing exists in situ, inseparable from context, activity, people, culture, and language. Therefore, learning is seen in terms of an individual's increasingly effective performance across situations rather than in terms of an accumulation of knowledge, since what is known is co-determined by the agent and the context.",
+  "sentences": [
+   {
+    "s": "While situated cognition gained recognition in the field of educational psychology in the late twentieth century, it shares many principles with older fields such as critical theory, anthropology (Jean Lave & Etienne Wenger, 1991), philosophy (Martin Heidegger, 1968), critical discourse analysis (Fairclough, 1989), and sociolinguistics theories (Bakhtin, 1981) that rejected the notion of truly objective knowledge and the principles of Kantian empiricism.",
+    "mentions": [
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "According to Jean Lave and Wenger (1991) legitimate peripheral participation (LPP) provides a framework to describe how individuals ('newcomers') become part of a community of learners.",
+    "mentions": [
+     "legitimate-peripheral-participation",
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "Legitimate peripheral participation was central to Lave and Wenger's take on situated cognition (referred to as \"situated activity\") because it introduced socio-cultural and historical realizations of power and access to the way thinking and knowing are legitimated.",
+    "mentions": [
+     "legitimate-peripheral-participation",
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "They stated, \"Hegemony over resources for learning and alienation from full participation are inherent in the shaping of the legitimacy and peripherality of participation in its historical realizations\" (p.",
+    "mentions": [
+     "operant-conditioning",
+     "shaping-psychology"
+    ]
+   },
+   {
+    "s": "Lave and Wenger's (1991) research on the phenomenon of apprenticeship in communities of practice not only provided a unit of analysis for locating an individual's multiple, changing levels and ways of participation, but also implied that all participants, through increased involvement, have access to, acquire, and use resources available to their particular community.",
+    "mentions": [
+     "community-of-practice",
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "To illustrate the role of LPP in situated activity, Lave and Wenger (1991) examined five apprenticeship scenarios (Yucatec midwives, Vai and Gola tailors, naval quartermasters, meat cutters, and non-drinking alcoholics involved in AA).",
+    "mentions": [
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "An example of embodied cognition is seen in the area of robotics, where movements are not based on internal representations, rather, they are based on the robot's direct and immediate interaction with its environment.",
+    "mentions": [
+     "embodied-cognition"
+    ]
+   },
+   {
+    "s": "First, curriculum requires instructional design that draws on apprenticeship models common in real life.",
+    "mentions": [
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "Classroom practices such as project-based learning and problem-based learning would qualify as consistent with the situated learning perspective, as would techniques such as Case-Based Learning, Anchored Instruction, and cognitive apprenticeship.",
+    "mentions": [
+     "anchored-instruction",
+     "cognitive-apprenticeship",
+     "problem-based-learning",
+     "project-based-learning",
+     "situated-learning"
+    ]
+   },
+   {
+    "s": "Cognitive apprenticeships were one of the earliest pedagogical designs to incorporate the theories of situated cognition (Brown, Collins, & Duguid, 1989).",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "Cognitive apprenticeship uses four dimensions (e.g., content, methods, sequence, sociology) to embed learning in activity and make deliberate the use of the social and physical contexts present in the classroom (Brown, Collins, & Duguid, 1989; Collins, Brown, & Newman, 1989).",
+    "mentions": [
+     "cognitive-apprenticeship",
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "Cognitive apprenticeship includes the enculturation of students into authentic practices through activity and social interaction (Brown, Collins, & Duguid, 1989).",
+    "mentions": [
+     "cognitive-apprenticeship",
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "The technique draws on the principles of Legitimate Peripheral Participation (Lave & Wenger, 1991) and reciprocal teaching (Palincsar & Brown, 1984; 1989) in that a more knowledgeable other, i.e. a teacher, engages in a task with a more novice other, i.e. a learner, by describing their own thoughts as they work on the task, providing \"just in time\" scaffolding, modeling expert behaviors, and encouraging reflection.",
+    "mentions": [
+     "legitimate-peripheral-participation",
+     "p-ann-brown",
+     "p-etienne-wenger",
+     "p-jean-lave",
+     "p-john-seely-brown",
+     "reciprocal-teaching"
+    ]
+   },
+   {
+    "s": "The reflection process includes having students alternate between novice and expert strategies in a problem-solving context, sensitizing them to specifics of an expert performance, and adjustments that may be made to their own performance to get them to the expert level (Collins & Brown, 1988; Collins, Brown, & Newman, 1989).",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-seely-brown",
+     "reflective-practice"
+    ]
+   },
+   {
+    "s": "Collins, Brown, and Newman (1989) emphasized six critical features of a cognitive apprenticeship that included observation, coaching, scaffolding, modeling, fading, and reflection.",
+    "mentions": [
+     "cognitive-apprenticeship",
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "Using these critical features, expert(s) guided students on their journey to acquire the cognitive and metacognitive processes and skills necessary to handle a variety of tasks, in a range of situations Reciprocal teaching, a form of cognitive apprenticeship, involves the modeling and coaching of various comprehension skills as teacher and students take turns in assuming the role of instructor.",
+    "mentions": [
+     "cognitive-apprenticeship",
+     "metacognition",
+     "reciprocal-teaching"
+    ]
+   },
+   {
+    "s": "Lave and Wenger recognized this in their ironic comment, \"How can we purport to be working out a theoretical conception of learning without engaging in the project of abstraction [decontextualized knowledge] rejected above?",
+    "mentions": [
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "Collins, Allan; Brown, John Seely (1988).",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "situated-learning",
+  "title": "Situated learning",
+  "source_article": "Situated learning",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "theory",
+  "desc": "Theory of learning",
+  "zh_candidates": {
+   "zhwiki_title": "情境式學習",
+   "wikidata_labels": {
+    "zh": "情境式學習"
+   },
+   "wikidata_aliases": [
+    "情境学习"
+   ]
+  },
+  "lead": "Situated learning is a theory that explains an individual's acquisition of professional skills and includes research on apprenticeship into how legitimate peripheral participation leads to membership in a community of practice. Situated learning \"takes as its focus the relationship between learning and the social situation in which it occurs\". The theory is distinguished from alternative views of learning which define learning as the acquisition of propositional knowledge. Lave and Wenger see situated learning in certain forms of social co-participation and instead of asking what kinds of cognitive processes and conceptual structures are involved, they focus on the kinds of social engagements that provide the proper context and facilitate learning.",
+  "sentences": [
+   {
+    "s": "Situated learning is a theory that explains an individual's acquisition of professional skills and includes research on apprenticeship into how legitimate peripheral participation leads to membership in a community of practice.",
+    "mentions": [
+     "community-of-practice",
+     "legitimate-peripheral-participation"
+    ]
+   },
+   {
+    "s": "Lave and Wenger see situated learning in certain forms of social co-participation and instead of asking what kinds of cognitive processes and conceptual structures are involved, they focus on the kinds of social engagements that provide the proper context and facilitate learning.",
+    "mentions": [
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "Situated learning was first proposed by Jean Lave and Etienne Wenger as a model of learning in a community of practice.",
+    "mentions": [
+     "community-of-practice",
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "Lave and Wenger (1991) argues that learning is a social process whereby knowledge is co-constructed; they suggest that such learning is situated in a specific context and embedded within a particular social and physical environment.",
+    "mentions": [
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "Against the prevalent view of learning that involves the cognitive process in which individuals are respectively engaged in as learners, Lave and Wenger viewed learning as participation in the social world, suggesting learning as an integral and inseparable aspect of social practice.",
+    "mentions": [
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "In their view, learning is the process by which newcomers become part of a community of practice and move toward full participation in it.",
+    "mentions": [
+     "community-of-practice"
+    ]
+   },
+   {
+    "s": "Lave and Wenger assert that situated learning \"is not an educational form, much less a pedagogical strategy\".",
+    "mentions": [
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "Many of the original examples from Lave and Wenger concerned adult learners, and situated learning still has a particular resonance for adult education.",
+    "mentions": [
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "The seminal paper \"Situated Cognition and the Culture of Learning\" by John Seely Brown, Allan Collins, and Paul Duguid brought situated cognition to the forefront as an emerging instruction model.",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-seely-brown",
+     "situated-cognition"
+    ]
+   },
+   {
+    "s": "In this paper, the authors criticize public schooling for separating the \"knowing and doing\" and for treating knowledge \"as an integral, self-sufficient substance, theoretically independent of the situations in which it is learned and used.\"Other theorists (Jean Lave, Etienne Wenger, Lev Vygotsky, John Dewey, and J.",
+    "mentions": [
+     "p-etienne-wenger",
+     "p-jean-lave",
+     "p-john-dewey",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "There is every reason to believe that as research in cognitive psychology progresses and increasingly addresses itself to educational issues, even closer and more productive links can be formed between psychology and mathematics education.However, there is a tendency now to present all manner of educational opinion as bearing a stamp of approval from cognitive psychology.... as in many recent publications in mathematics education, much of what is described in that …",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Vincini (2003) continued to explain, that \"the social interaction that occurs in communities of practice between experts and novices is crucial to the theory of situated cognition or learning.",
+    "mentions": [
+     "community-of-practice",
+     "situated-cognition"
+    ]
+   },
+   {
+    "s": "In Situated Learning: Legitimate Peripheral Participation, Lave and Wenger emphasize that novices begin learning by observing members of the community and then slowly move from the periphery of the community to fully participating members.\"",
+    "mentions": [
+     "legitimate-peripheral-participation",
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "Situated learning was first projected by Jean Lave and Etienne Wenger as a model of learning in a community of practice.",
+    "mentions": [
+     "community-of-practice",
+     "p-etienne-wenger",
+     "p-jean-lave"
+    ]
+   },
+   {
+    "s": "While theoretical knowledge provides a foundation, the insights and skills developed through authentic practice can lead to more meaningful learning.",
+    "mentions": [
+     "meaningful-learning"
+    ]
+   },
+   {
+    "s": "Inquiry-based learning describes approaches to learning that are based on the investigation of questions, scenarios, or problems-often assisted by a facilitator.",
+    "mentions": [
+     "inquiry-based-learning"
+    ]
+   },
+   {
+    "s": "It includes problem-based learning and is used in small-scale investigation and projects as well as research.",
+    "mentions": [
+     "problem-based-learning"
+    ]
+   },
+   {
+    "s": "In contrast with other learning technologies burdened with implementation challenges and costs, web-based learning tools are readily accessible over the net and teachers need not worry about extra cost or not having the latest version.",
+    "mentions": [
+     "educational-technology"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "social-constructivism",
+  "title": "Social constructivism",
+  "source_article": "Social constructivism",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "theory",
+  "desc": "Sociological theory of knowledge",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh-hans": "社会建构主义",
+    "zh-hant": "社會建構主義",
+    "zh-hk": "社會建構主義",
+    "zh": "社会建构主义"
+   },
+   "wikidata_aliases": [
+    "社會建構主義"
+   ]
+  },
+  "lead": "Social constructivism is a sociological theory of knowledge according to which human development is socially situated, and knowledge is constructed through interaction with others. Like social constructionism, social constructivism states that people work together to actively construct artifacts. But while social constructionism focuses on ontology, social constructivism focuses on epistemology. A very simple example is an object like a cup. The object can be used for many things, but its shape does suggest some 'knowledge' about carrying liquids (see also Affordance). A more complex example is an online course—not only do the 'shapes' of the software tools indicate certain things about the way online courses should work, but the activities and texts produced within the group as a whole will help shape how each person behaves within that group. A person's cognitive development will also be influenced by the culture that they are involved in, such as the language, history, and social context.",
+  "sentences": [
+   {
+    "s": "Social constructivism is a sociological theory of knowledge according to which human development is socially situated, and knowledge is constructed through interaction with others.",
+    "mentions": [
+     "constructivism-philosophy-of-education"
+    ]
+   },
+   {
+    "s": "Like social constructionism, social constructivism states that people work together to actively construct artifacts.",
+    "mentions": [
+     "constructionism-learning-theory",
+     "constructivism-philosophy-of-education"
+    ]
+   },
+   {
+    "s": "But while social constructionism focuses on ontology, social constructivism focuses on epistemology.",
+    "mentions": [
+     "constructionism-learning-theory",
+     "constructivism-philosophy-of-education"
+    ]
+   },
+   {
+    "s": "A more complex example is an online course—not only do the 'shapes' of the software tools indicate certain things about the way online courses should work, but the activities and texts produced within the group as a whole will help shape how each person behaves within that group.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Strong social constructivism as a philosophical approach tends to suggest that \"the natural world has a small or non-existent role in the construction of scientific knowledge\".",
+    "mentions": [
+     "constructivism-philosophy-of-education"
+    ]
+   },
+   {
+    "s": "One characteristic of social constructivism is that it rejects the role of superhuman necessity in either the invention/discovery of knowledge or its justification.",
+    "mentions": [
+     "constructivism-philosophy-of-education"
+    ]
+   },
+   {
+    "s": "Social constructivism has been studied by many educational psychologists, who are concerned with its implications for teaching and learning.",
+    "mentions": [
+     "constructivism-philosophy-of-education"
+    ]
+   },
+   {
+    "s": "Social constructivism extends constructivism by incorporating the role of other actors and culture in development.",
+    "mentions": [
+     "constructivism-philosophy-of-education"
+    ]
+   },
+   {
+    "s": "In this sense it can also be contrasted with social learning theory by stressing interaction over observation.",
+    "mentions": [
+     "observational-learning",
+     "social-learning-theory"
+    ]
+   },
+   {
+    "s": "For more on the psychological dimensions of social constructivism, see the work of A.",
+    "mentions": [
+     "constructivism-philosophy-of-education"
+    ]
+   },
+   {
+    "s": "Psychological tools are one of the key concepts in Lev Vygotsky's sociocultural perspective.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Studies on increasing the use of student discussion in the classroom both support and are grounded in theories of social constructivism.",
+    "mentions": [
+     "constructivism-philosophy-of-education"
+    ]
+   },
+   {
+    "s": "Discussion and interactive discourse promote learning because they afford students the opportunity to use language as a demonstration of their independent thoughts.",
+    "mentions": [
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "The act of citing others’ work is more than accurate attribution; it is an important exercise in critical thinking in the construction of an authorial self.",
+    "mentions": [
+     "attribution-psychology"
+    ]
+   },
+   {
+    "s": "\"The Epistemic Predicament of a Pseudoscience: Social Constructivism Confronts Freudian Psychoanalysis\".",
+    "mentions": [
+     "constructivism-philosophy-of-education"
+    ]
+   },
+   {
+    "s": "Social constructivism as a philosophy of mathematics: Radical constructivism rehabilitated?.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "radical-constructivism"
+    ]
+   },
+   {
+    "s": "Social Constructivism and the World Wide Web – A Paradigm for Learning.",
+    "mentions": [
+     "constructivism-philosophy-of-education"
+    ]
+   },
+   {
+    "s": "Social Constructivism, Moral Reasoning and the Liberal Peace: From Kant to Kohlberg.",
+    "mentions": [
+     "constructivism-philosophy-of-education"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "zone-of-proximal-development",
+  "title": "Zone of proximal development",
+  "source_article": "Zone of proximal development",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "concept",
+  "desc": "Concept in educational psychology",
+  "zh_candidates": {
+   "zhwiki_title": "近側發展區間",
+   "wikidata_labels": {
+    "zh-hans": "近侧发展区间",
+    "zh-hant": "近側發展區間",
+    "zh-hk": "近側發展區間",
+    "zh": "近側發展區間"
+   },
+   "wikidata_aliases": [
+    "可發展區域",
+    "可能發展區",
+    "最近发展区"
+   ]
+  },
+  "lead": "The zone of proximal development (ZPD) is a concept in educational psychology that represents the space between what a learner is capable of doing unsupported and what the learner cannot do even with support. It is the range where the learner is able to perform, but only with support from a teacher or a peer with more knowledge or expertise. This person is known as the \"more knowledgable other.\" The concept was introduced, but not fully developed, by psychologist Lev Vygotsky (1896–1934) during the last three years of his life. Vygotsky argued that a child gets involved in a dialogue with the \"more knowledgeable other\" and gradually, through social interaction and sense-making, develops the ability to solve problems independently and do certain tasks without help. Following Vygotsky, some educators believe that the role of education is to give children experiences that are within their zones of proximal development, thereby encouraging and advancing their individual learning skills and strategies.",
+  "sentences": [
+   {
+    "s": "The zone of proximal development (ZPD) is a concept in educational psychology that represents the space between what a learner is capable of doing unsupported and what the learner cannot do even with support.",
+    "mentions": [
+     "flow-psychology"
+    ]
+   },
+   {
+    "s": "The concept was introduced, but not fully developed, by psychologist Lev Vygotsky (1896–1934) during the last three years of his life.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Vygotsky argued that a child gets involved in a dialogue with the \"more knowledgeable other\" and gradually, through social interaction and sense-making, develops the ability to solve problems independently and do certain tasks without help.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Following Vygotsky, some educators believe that the role of education is to give children experiences that are within their zones of proximal development, thereby encouraging and advancing their individual learning skills and strategies.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "The concept of the zone of proximal development was originally developed by Vygotsky to argue against the use of academic, knowledge-based tests as a means to gauge students' intelligence.",
+    "mentions": [
+     "flow-psychology",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "He also created ZPD to further develop Jean Piaget's theory of children being lone and autonomous learners.",
+    "mentions": [
+     "p-jean-piaget",
+     "piaget-s-theory-of-cognitive-development"
+    ]
+   },
+   {
+    "s": "Vygotsky spent a lot of time studying the impact of school instruction on children and noted that children grasp language concepts quite naturally, but that math and writing did not come as naturally.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Piaget believed that there was a clear distinction between development and teaching.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "Piaget was a proponent of independent thinking and critical of the standard teacher-led instruction that was common practice in schools.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "However, Vygotsky's untimely death interrupted his work on the zone of proximal development, and it remained mostly incomplete.",
+    "mentions": [
+     "flow-psychology",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Since Vygotsky's original conception, the definition for the zone of proximal development has been expanded and modified.",
+    "mentions": [
+     "flow-psychology",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Any function within the zone of proximal development matures within a particular internal context that includes not only the function's actual level but also how susceptible the child is to types of help, the sequence in which these types of help are offered, the flexibility or rigidity of previously formed stereotypes, how willing the child is to collaborate, along with other factors.",
+    "mentions": [
+     "flow-psychology"
+    ]
+   },
+   {
+    "s": "Although Vygotsky himself never mentioned the term, scaffolding was first developed by Jerome Bruner, David Wood, and Gail Ross, while applying Vygotsky's concept of ZPD to various educational contexts.",
+    "mentions": [
+     "p-jerome-bruner",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "This concept has been further developed by Mercedes Chaves Jaime, Ann Brown, among others.",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "Several instructional programs were developed based on this interpretation of the ZPD, including reciprocal teaching and dynamic assessment.",
+    "mentions": [
+     "reciprocal-teaching"
+    ]
+   },
+   {
+    "s": "Ultimately students must find library resources or a tutor when presented with challenges beyond the zone.",
+    "mentions": [
+     "flow-psychology"
+    ]
+   },
+   {
+    "s": "Various investigations, using different approaches and research frameworks have proved collaborative learning to be effective in many kinds of settings and contexts.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Especially in the context of collaborative learning, group members who have higher levels of understanding can help the less advanced members learn within their zone of proximal development.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning",
+     "flow-psychology"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "andragogy",
+  "title": "Andragogy",
+  "source_article": "Andragogy",
+  "section_level": false,
+  "lane": "experiential",
+  "type": "theory",
+  "desc": "Methods and principles in adult education",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "Andragogy refers to methods and principles used in adult education. The word comes from the Greek ἀνδρ- (andr-), meaning \"adult male\", and ἀγωγός (agogos), meaning \"leader of\". Therefore, andragogy literally means \"leading men (adult males)\", whereas \"pedagogy\" literally means \"leading children\".",
+  "sentences": [
+   {
+    "s": "Although Malcolm Knowles proposed andragogy as a theory, others posit that there is no single theory of adult learning or andragogy.",
+    "mentions": [
+     "p-malcolm-knowles"
+    ]
+   },
+   {
+    "s": "In the literature where adult learning theory is often identified as a principle or an assumption, there are a variety of different approaches and theories that are also evolving in view of evolving higher education instruction, workplace training, new technology and online learning (Omoregie, 2021).",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "Malcolm Knowles identified these adult learner characteristics related to the motivation of adult learning.",
+    "mentions": [
+     "p-malcolm-knowles"
+    ]
+   },
+   {
+    "s": "Self-concept: Adults need to be responsible for their decisions on education; involvement in the planning and evaluation of their instruction.",
+    "mentions": [
+     "self-concept"
+    ]
+   },
+   {
+    "s": "Blaschke (2012) described Malcolm Knowles' 1973 theory as \"self-directed\" learning.",
+    "mentions": [
+     "p-malcolm-knowles"
+    ]
+   },
+   {
+    "s": "The goals include helping learners develop the capacity for self-direction, supporting transformational learning and promoting \"emancipatory learning and social action\" (Blaschke, 2019, p.",
+    "mentions": [
+     "transformative-learning"
+    ]
+   },
+   {
+    "s": "Although Knowles' andragogy is a well-known theory in the English-speaking world, his theory has an ancillary role internationally.",
+    "mentions": [
+     "p-malcolm-knowles"
+    ]
+   },
+   {
+    "s": "Further, the definition of andragogy and its application to adult learning is more variable currently due to both the impact of globalization and the rapid expansion of adult online learning.",
+    "mentions": [
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "It later became very popular in the US by the American educator Malcolm Knowles.",
+    "mentions": [
+     "p-malcolm-knowles"
+    ]
+   },
+   {
+    "s": "Knowles asserted that andragogy (Greek: \"man-leading\") should be distinguished from the more commonly used term pedagogy (Greek: \"child-leading\").",
+    "mentions": [
+     "p-malcolm-knowles"
+    ]
+   },
+   {
+    "s": "Knowles collected ideas about a theory of adult education from the end of World War II until he was introduced to the term \"androgogy\".",
+    "mentions": [
+     "p-malcolm-knowles"
+    ]
+   },
+   {
+    "s": "In 1966, Knowles met Dušan Savićević in Boston.",
+    "mentions": [
+     "p-malcolm-knowles"
+    ]
+   },
+   {
+    "s": "Savićević was the one who shared the term andragogy with Knowles and explained how it was used in the European context.",
+    "mentions": [
+     "p-malcolm-knowles"
+    ]
+   },
+   {
+    "s": "In 1967, Knowles made use of the term \"andragogy\" to explain his theory of adult education.",
+    "mentions": [
+     "p-malcolm-knowles"
+    ]
+   },
+   {
+    "s": "A new educational strategy has evolved in response to globalization that identifies learners as self-determined, especially in higher education and work-place settings: heutagogy, a process where students learn on their own with some guidance from the teacher.",
+    "mentions": [
+     "heutagogy"
+    ]
+   },
+   {
+    "s": "Differences between pedagogy, andragogy, and heutagogy include:",
+    "mentions": [
+     "heutagogy"
+    ]
+   },
+   {
+    "s": "Knowles himself changed his position on whether andragogy applied only to adults and came to believe that \"pedagogy-andragogy represents a continuum ranging from teacher-directed to student-directed learning and that both approaches are appropriate with children and adults, depending on the situation.",
+    "mentions": [
+     "p-malcolm-knowles"
+    ]
+   },
+   {
+    "s": "In another critique of Knowles' work, Knowles was not able to use one of his principles (Self-concept) with adult learners to the extent that he describes in his practices.",
+    "mentions": [
+     "p-malcolm-knowles",
+     "self-concept"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "critical-pedagogy",
+  "title": "Critical pedagogy",
+  "source_article": "Critical pedagogy",
+  "section_level": false,
+  "lane": "experiential",
+  "type": "theory",
+  "desc": "Philosophy of education",
+  "zh_candidates": {
+   "zhwiki_title": "批判教育學",
+   "wikidata_labels": {
+    "zh-hans": "批判性教学",
+    "zh-hant": "批判性教學",
+    "zh-hk": "批判性教學",
+    "zh": "批判性教學"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Critical pedagogy is a philosophy of education and social movement that developed and applied concepts from critical theory and related traditions to the field of education and the study of culture. It insists that issues of social justice and democracy are not distinct from acts of teaching and learning. The goal of critical pedagogy is emancipation from oppression through an awakening of the critical consciousness, based on the Portuguese term conscientização. Critical pedagogy was founded by the Brazilian philosopher and educator Paulo Freire, who promoted it through his 1968 book, Pedagogy of the Oppressed. It subsequently spread internationally, developing a particularly strong base in the United States, where proponents sought to develop means of using teaching to combat racism, sexism, and oppression. As it grew, it incorporated elements from fields like the Human rights movement, Civil rights movement, Disability rights movement, Indigenous rights movement, postmodern theory, feminist theory, postcolonial theory, and queer theory.",
+  "sentences": [
+   {
+    "s": "Critical pedagogy was founded by the Brazilian philosopher and educator Paulo Freire, who promoted it through his 1968 book, Pedagogy of the Oppressed.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "More recently, critical pedagogy can also be traced back to Paulo Freire's best-known 1968 work, The Pedagogy of the Oppressed.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Freire, a professor of history and the philosophy of education at the Federal University of Pernambuco in Brazil, sought in this and other works to develop a philosophy of adult education that demonstrated a solidarity with the poor in their common struggle to survive by engaging them in a dialog of greater awareness and analysis.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "His intimate discovery of class and their borders \"led, invariably, to Freire's radical rejection of a class-based society\".",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "While prominent figures within Critical Pedagogy include Paulo Freire, Henry Giroux, Peter McLaren, bell hooks, and others, their work on critical pedagogy varies in focus.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Paulo Freire, on the other hand, writes about how critical pedagogy can lead to liberty and freedom of the oppressed and marginalized. bell hooks applies a feminist perspective to critical pedagogy and Ira Shor, for example, advocates for the need of moving the theoretical framework of critical pedagogy to a more practical one.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "The influential works of Freire made him arguably the most celebrated critical educator.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Freire's pedagogy revolved around an anti-authoritarian and interactive approach aimed to examine issues of relational power for students and workers.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Freire's praxis required implementation of a range of educational practices and processes with the goal of creating not only a better learning environment but also a better world.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Freire himself maintained that this was not merely an educational technique but a way of living in our educative practice.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Freire endorses students' ability to think critically about their education situation; this method of thinking is thought by practitioners of critical pedagogy to allow them to \"recognize connections between their individual problems and experiences and the social contexts in which they are embedded\".",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Critical pedagogue Ira Shor, who was mentored by and worked closely with Freire from 1980 until Freire's death in 1997, defines critical pedagogy as:",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Freire wrote the introduction to his 1988 work, Teachers as Intellectuals: Toward a Critical Pedagogy of Learning.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Another leading critical pedagogy theorist who Freire called his \"intellectual cousin\", Peter McLaren, wrote the foreword.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Postmodern, anti-racist, feminist, postcolonial, queer, and environmental  theories all play a role in further expanding and enriching Freire's original ideas about a critical pedagogy, shifting its main focus on social class to include issues pertaining to religion, military identification, race, gender, sexuality, nationality, ethnicity, and age.",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Much of the work also draws on anarchism, György Lukács, Wilhelm Reich, postcolonialism, and the discourse theories of Edward Said, Antonio Gramsci, Gilles Deleuze (rhizomatic learning) and Michel Foucault.",
+    "mentions": [
+     "rhizomatic-learning"
+    ]
+   },
+   {
+    "s": "Furthermore, bell hooks, who is greatly influenced by Freire, points out the importance of engaged pedagogy and the responsibility that teachers, as well as students, must have in the classroom:",
+    "mentions": [
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "These varying moral perspectives of what is right are to be found in what John Dewey has referred to as the tensions between traditional and progressive education.",
+    "mentions": [
+     "p-john-dewey",
+     "progressive-education"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "experiential-education",
+  "title": "Experiential education",
+  "source_article": "Experiential education",
+  "section_level": false,
+  "lane": "experiential",
+  "type": "theory",
+  "desc": "Philosophy of education",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "體驗教育"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Experiential education is a philosophy of education that describes the process that occurs between a teacher and student that infuses direct experience with the learning environment and content. Sometimes, this could be as simple as a field trip, laboratory experiment, simulation, clinical study, or Socratic seminar. The Association for Experiential Education regards experiential education as \"a philosophy that informs many methodologies in which educators purposefully engage with learners in direct experience and focused reflection in order to increase knowledge, develop skills, clarify values, and develop people's capacity to contribute to their communities\". The Journal of Experiential Education publishes peer-reviewed empirical and theoretical academic research within the field.",
+  "sentences": [
+   {
+    "s": "John Dewey was the most famous proponent of hands-on learning or experiential education, which was discussed in his book Experience and Education, published in 1938.",
+    "mentions": [
+     "experiential-learning",
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Dewey's fame during that period rested on relentlessly critiquing public education and pointing out that the authoritarian, strict, pre-ordained knowledge approach of modern traditional education was too concerned with delivering knowledge, and not enough with understanding students' experiences.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Dewey advocated that education be based upon the quality of experience.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "For an experience to be educational, Dewey believed that certain parameters had to be met, the most important of which is that the experience has continuity and interaction.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Dewey also categorizes experiences as possibly being mis-educative and non-educative.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Dewey's work influenced dozens of other prominent experiential models and advocates in the later 20th century, including Foxfire, service learning, Kurt Hahn and Outward Bound, and Paulo Freire, who is often cited in works on experiential education.",
+    "mentions": [
+     "p-john-dewey",
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "John Dewey was in China in the early 1900s and his ideas were extremely popular.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "In addition to the notions raised by Dewey, recent research has shown that experiential learning does not replace traditional methods of learning but supplements it to offer additional skills, perspectives, and understanding of relationships.",
+    "mentions": [
+     "experiential-learning",
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Yet, a well-planned curriculum is still necessary to ensure experiential learning results in meaningful student learning.",
+    "mentions": [
+     "experiential-learning"
+    ]
+   },
+   {
+    "s": "At the University Heights Alternative School in the Bronx, the Project Adventure experiential learning program has led the faculty to adopt an all-day time block as an alternative to the traditional 45-minute periods.",
+    "mentions": [
+     "experiential-learning"
+    ]
+   },
+   {
+    "s": "The methodologies reflected in experiential education have evolved since the time of Hahn and Dewey.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Adding reflective practice allows for consolidation of key learnings.",
+    "mentions": [
+     "reflective-practice"
+    ]
+   },
+   {
+    "s": "Active learning, a term popular in US education circles in the 1980s, encourages learners to take responsibility for their learning, requiring their experience in education to inform their process of learning.",
+    "mentions": [
+     "active-learning"
+    ]
+   },
+   {
+    "s": "Examples of experiential learning methods used include:",
+    "mentions": [
+     "experiential-learning"
+    ]
+   },
+   {
+    "s": "Cooperative learning -  students work on tasks in interdependent groupings.",
+    "mentions": [
+     "cooperative-learning"
+    ]
+   },
+   {
+    "s": "Problem-based learning – Provides a structure for discovery that helps students internalize learning and leads to greater comprehension.",
+    "mentions": [
+     "problem-based-learning"
+    ]
+   },
+   {
+    "s": "Project-based learning – An instructional method that uses projects as the central focus of instruction in a variety of disciplines.",
+    "mentions": [
+     "project-based-learning"
+    ]
+   },
+   {
+    "s": "Experience Builders connect work to learning by helping students gain real-world work experience and experiential knowledge within a mentored project-based learning environment.",
+    "mentions": [
+     "project-based-learning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "experiential-learning",
+  "title": "Experiential learning",
+  "source_article": "Experiential learning",
+  "section_level": false,
+  "lane": "experiential",
+  "type": "theory",
+  "desc": "Theory and philosophy of learning",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "體驗性學習"
+   },
+   "wikidata_aliases": [
+    "体验式学习",
+    "作中學"
+   ]
+  },
+  "lead": "Experiential learning (ExL) is the process of learning through experience, and is more narrowly defined as \"learning through reflection on doing\". Hands-on learning can be a form of experiential learning, but does not necessarily involve students reflecting on their product. Experiential learning is distinct from rote or didactic learning, in which the learner plays a comparatively passive role. It is related to, but not synonymous with, other forms of active learning such as action learning, adventure learning, free-choice learning, cooperative learning, service-learning, and situated learning. Experiential learning is often used synonymously with the term \"experiential education\", but while experiential education is a broader philosophy of education, experiential learning considers the individual learning process. As such, compared to experiential education, experiential learning is concerned with more concrete issues related to the learner and the learning context. Experiences \"stick out\" in the mind and assist with information retention. The general concept of learning through experience is ancient. Around 350 BC, Aristotle wrote in the Nicomachean Ethics \"for the things we have to learn before we can do them, we learn by doing them\". But as an articulated educational approach, experiential learning is of much more recent origin. Beginning in the 1970s, David A. Kolb helped develop the modern theory of experiential learning, drawing heavily on the work of John Dewey, Kurt Lewin, and Jean Piaget. Experiential learning has significant teaching advantages. Peter …",
+  "sentences": [
+   {
+    "s": "It is related to, but not synonymous with, other forms of active learning such as action learning, adventure learning, free-choice learning, cooperative learning, service-learning, and situated learning.",
+    "mentions": [
+     "active-learning",
+     "cooperative-learning",
+     "situated-learning"
+    ]
+   },
+   {
+    "s": "Experiential learning is often used synonymously with the term \"experiential education\", but while experiential education is a broader philosophy of education, experiential learning considers the individual learning process.",
+    "mentions": [
+     "experiential-education"
+    ]
+   },
+   {
+    "s": "As such, compared to experiential education, experiential learning is concerned with more concrete issues related to the learner and the learning context.",
+    "mentions": [
+     "experiential-education"
+    ]
+   },
+   {
+    "s": "Around 350 BC, Aristotle wrote in the Nicomachean Ethics \"for the things we have to learn before we can do them, we learn by doing them\".",
+    "mentions": [
+     "learning-by-doing"
+    ]
+   },
+   {
+    "s": "Kolb helped develop the modern theory of experiential learning, drawing heavily on the work of John Dewey, Kurt Lewin, and Jean Piaget.",
+    "mentions": [
+     "p-david-a-kolb",
+     "p-jean-piaget",
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "A third example of experiential learning involves learning how to ride a bike, a process which can illustrate the four-step experiential learning model (ELM) as set forth by Kolb and outlined in Figure 1 below.",
+    "mentions": [
+     "p-david-a-kolb"
+    ]
+   },
+   {
+    "s": "Figure 1 – David Kolb's Experiential Learning Model (ELM)",
+    "mentions": [
+     "kolb-s-experiential-learning",
+     "p-david-a-kolb"
+    ]
+   },
+   {
+    "s": "According to Kolb, knowledge is continuously gained through both personal and environmental experiences.",
+    "mentions": [
+     "p-david-a-kolb"
+    ]
+   },
+   {
+    "s": "Kolb states that in order to gain genuine knowledge from an experience, the learner must have four abilities:",
+    "mentions": [
+     "p-david-a-kolb"
+    ]
+   },
+   {
+    "s": "Kolb's cycle of experiential learning can be used as a framework for considering the different stages involved.",
+    "mentions": [
+     "p-david-a-kolb"
+    ]
+   },
+   {
+    "s": "Dewey wrote that \"successive portions of reflective thought grow out of one another and support one another\", creating a scaffold for further learning, and allowing for further experiences and reflection.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Jacobson and Ruddy, building on Kolb's four-stage Experiential Learning Model and Pfeiffer and Jones's five stage Experiential Learning Cycle, took these theoretical frameworks and created a simple, practical questioning model for facilitators to use in promoting critical reflection in experiential learning.",
+    "mentions": [
+     "p-david-a-kolb"
+    ]
+   },
+   {
+    "s": "Although the questions are simple, they allow a relatively inexperienced facilitator to apply the theories of Kolb, Pfeiffer, and Jones, and deepen the learning of the group.",
+    "mentions": [
+     "p-david-a-kolb"
+    ]
+   },
+   {
+    "s": "Hyper Island is a global, constructivist school originally from Sweden, with a range of school and executive education programs grounded in experience-based learning, and with reflection taught as key skill to learn for life.",
+    "mentions": [
+     "experiential-education"
+    ]
+   },
+   {
+    "s": "Kolb positions four learning styles, Diverger, Assimilator, Accommodator  and Converger, atop the Experiential Learning Model, using the four experiential learning stages to carve out \"four quadrants\", one for each learning style.",
+    "mentions": [
+     "learning-styles",
+     "p-david-a-kolb"
+    ]
+   },
+   {
+    "s": "An individual's dominant learning style can be identified by taking Kolb's Learning Style Inventory (LSI).",
+    "mentions": [
+     "learning-styles",
+     "p-david-a-kolb"
+    ]
+   },
+   {
+    "s": "Robert Loo (2002) undertook a meta-analysis of 8 studies which revealed that Kolb's learning styles were not equally distributed among business majors in the sample.",
+    "mentions": [
+     "learning-styles",
+     "p-david-a-kolb"
+    ]
+   },
+   {
+    "s": "Carl Rogers – American psychologist (1902–1987)",
+    "mentions": [
+     "p-carl-rogers",
+     "p-everett-rogers"
+    ]
+   }
+  ]
+ }
+]

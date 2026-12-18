@@ -1,0 +1,2486 @@
+[
+ {
+  "id": "modality-effect",
+  "title": "Modality effect",
+  "source_article": "Modality effect",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "concept",
+  "desc": "term used in experimental psychology",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "模態效應"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "The modality effect is a term used in experimental psychology, most often in the fields dealing with memory and learning, to refer to how learner performance depends on the presentation mode of studied items.",
+  "sentences": [
+   {
+    "s": "The to-be-remembered number was derived from the number of dots or beeps counted.",
+    "mentions": []
+   },
+   {
+    "s": "In his book about teaching Mathematics, Craig Barton refers to the Modality Effect, arguing that students learn better when images or narrations are presented alongside verbal narration, as opposed to being presented with on screen text.",
+    "mentions": []
+   },
+   {
+    "s": "In contrast, the narration is dealt with by the 'Phonological Loop' while the 'Visuospatial Sketchpad' deals separately with the original image and hence both pieces of information can be processed simultaneously.",
+    "mentions": []
+   }
+  ]
+ },
+ {
+  "id": "schema-psychology",
+  "title": "Schema (psychology)",
+  "source_article": "Schema (psychology)",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "concept",
+  "desc": "Pattern of thought or behavior",
+  "zh_candidates": {
+   "zhwiki_title": "基模 (心理學)",
+   "wikidata_labels": {
+    "zh": "基模"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "In psychology and cognitive science, a schema (pl.: schemata or schemas) describes a pattern of thought or behavior that organizes categories of information and the relationships among them. It can also be described as a mental structure of preconceived ideas, a framework representing some aspect of the world, or a system of organizing and perceiving new information, such as a mental schema or conceptual model. Schemata influence attention and the absorption of new knowledge: people are more likely to notice things that fit into their schema, while reinterpreting contradictions to the schema as exceptions or distorting them to fit. Schemata have a tendency to remain unchanged, even in the face of contradictory information. This is because schemas are shaped in early childhood, leading to inflexible belief from their foundation at a young age. Schemata can help in understanding the world and the rapidly changing environment. People can organize new perceptions into schemata quickly as most situations do not require complex thought when using schema, since automatic thought is all that is required. People use schemata to organize current knowledge and provide a framework for future understanding. Examples of schemata include mental models, social schemas, stereotypes, social roles, scripts, worldviews, heuristics, and archetypes. In Piaget's theory of development, children construct a series of schemata, based on the interactions they experience, to help them understand the world.",
+  "sentences": [
+   {
+    "s": "Schemata influence attention and the absorption of new knowledge: people are more likely to notice things that fit into their schema, while reinterpreting contradictions to the schema as exceptions or distorting them to fit.",
+    "mentions": []
+   },
+   {
+    "s": "Examples of schemata include mental models, social schemas, stereotypes, social roles, scripts, worldviews, heuristics, and archetypes.",
+    "mentions": []
+   },
+   {
+    "s": "In Piaget's theory of development, children construct a series of schemata, based on the interactions they experience, to help them understand the world.",
+    "mentions": [
+     "p-jean-piaget",
+     "piaget-s-theory-of-cognitive-development"
+    ]
+   },
+   {
+    "s": "For instance, \"schemata\" (especially \"transcendental schemata\") are crucial to the architectonic system devised by Immanuel Kant in his Critique of Pure Reason.",
+    "mentions": []
+   },
+   {
+    "s": "Early developments of the idea in psychology emerged with the gestalt psychologists (founded originally by Max Wertheimer) and Jean Piaget.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "The term schéma was introduced by Piaget in 1923.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "In Piaget's later publications, action (operative or procedural) schémes were distinguished from figurative (representational) schémas, although together they may be considered a schematic duality.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "In subsequent discussions of Piaget in English, schema was often a mistranslation of Piaget's original French schéme.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "The distinction has been of particular importance in theories of embodied cognition and ecological psychology.",
+    "mentions": [
+     "embodied-cognition"
+    ]
+   },
+   {
+    "s": "This concept was first described in the works of British psychologist Frederic Bartlett, who drew on the term body schema used by neurologist Henry Head in 1932.",
+    "mentions": []
+   },
+   {
+    "s": "In 1952, Jean Piaget, who was credited with the first cognitive development theory of schemas, popularized this ideology.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "Nevertheless, schemata can influence and hamper the uptake of new information, such as when existing stereotypes, giving rise to limited or biased discourses and expectations, leads an individual to \"see\" or \"remember\" something that has not happened because it is more believable in terms of their schema.",
+    "mentions": []
+   },
+   {
+    "s": "Schemata are interrelated and multiple conflicting schemata can be applied to the same information.",
+    "mentions": []
+   },
+   {
+    "s": "Schemata have also been viewed from a sociocultural perspective with contributions from Lev Vygotsky, in which there is a transactional relationship between the development of a schema and the environment that influences it, such that the schema does not develop independently as a construct in the mind, but carries all the aspects of the history, social, and cultural meaning which influences its development.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Jean Piaget (1896–1980) was known best for his work with development of human knowledge.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "Piaget thought that schemata are applied to everyday life and therefore people accommodate and assimilate information naturally.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "Piaget describes equilibrium as a state of cognition that is balanced when schema are capable of explaining what it sees and perceives.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "Memories are framed in the light of one's self-conception.",
+    "mentions": [
+     "self-concept"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "spaced-repetition",
+  "title": "Spaced repetition",
+  "source_article": "Spaced repetition",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "pedagogy",
+  "desc": "Learning technique performed with flashcards",
+  "zh_candidates": {
+   "zhwiki_title": "间隔重复",
+   "wikidata_labels": {
+    "zh-hant": "間隔重複",
+    "zh-cn": "间隔重复",
+    "zh": "间隔重复"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Spaced repetition is an evidence-based learning technique that is usually performed with flashcards. Newly introduced and more difficult flashcards are shown more frequently, while older and less difficult flashcards are shown less frequently in order to exploit the psychological spacing effect. The use of spaced repetition has been proven to increase the rate of learning. Although the principle is useful in many contexts, spaced repetition is commonly applied in contexts in which a learner must acquire many items and retain them indefinitely in memory. It is, therefore, well suited for the problem of vocabulary acquisition in the course of second-language learning. A number of spaced repetition software programs have been developed to aid the learning process. It is also possible to perform spaced repetition with physical flashcards using the Leitner system. The testing effect and spaced repetition can be combined to improve long-term memory. Therefore, memorization can be easier to do.",
+  "sentences": [
+   {
+    "s": "Newly introduced and more difficult flashcards are shown more frequently, while older and less difficult flashcards are shown less frequently in order to exploit the psychological spacing effect.",
+    "mentions": [
+     "spacing-effect"
+    ]
+   },
+   {
+    "s": "Although the principle is useful in many contexts, spaced repetition is commonly applied in contexts in which a learner must acquire many items and retain them indefinitely in memory.",
+    "mentions": []
+   },
+   {
+    "s": "A number of spaced repetition software programs have been developed to aid the learning process.",
+    "mentions": []
+   },
+   {
+    "s": "The testing effect and spaced repetition can be combined to improve long-term memory.",
+    "mentions": [
+     "testing-effect"
+    ]
+   },
+   {
+    "s": "The method of spaced repetition was first conceived of in the 1880s by German scientist Hermann Ebbinghaus.",
+    "mentions": [
+     "p-hermann-ebbinghaus"
+    ]
+   },
+   {
+    "s": "Ebbinghaus created the 'forgetting curve'—a graph portraying the loss of learned information over time—and postulated that it can be curbed by reviewing such information at several intervals over a period of time.",
+    "mentions": [
+     "forgetting-curve",
+     "p-hermann-ebbinghaus"
+    ]
+   },
+   {
+    "s": "Bjork in 1978; they gathered a group of psychology students, showing the students pictures of a certain individual followed by that individual's name.",
+    "mentions": [
+     "p-robert-a-bjork"
+    ]
+   },
+   {
+    "s": "Schacter, Rich, and Stampp in 1985 expanded the research to include people who have amnesia and other memory disorders.",
+    "mentions": []
+   },
+   {
+    "s": "The notion that spaced repetition could be used for improving learning was first proposed in the book Psychology of Study by C.",
+    "mentions": []
+   },
+   {
+    "s": "Spitzer tested the effects of a type of spaced repetition on sixth-grade students in Iowa who were learning science facts.",
+    "mentions": []
+   },
+   {
+    "s": "This early work went unnoticed, and the field was relatively quiet until the late 1960s when cognitive psychologists, including Melton and Landauer and Bjork, explored manipulation of repetition timing as a means to improve recall.",
+    "mentions": [
+     "p-robert-a-bjork"
+    ]
+   },
+   {
+    "s": "Around the same time, Pimsleur language courses pioneered the practical application of spaced repetition theory to language learning, and in 1973 Sebastian Leitner devised his \"Leitner system\", an all-purpose spaced repetition learning system based on flashcards.",
+    "mentions": []
+   },
+   {
+    "s": "With the increase in access to personal computers in the 1980s, spaced repetition began to be implemented with computer-assisted language learning software-based solutions (see § Software), enabling automated scheduling and statistic gathering, scaling to thousands of cards scheduled individually.",
+    "mentions": []
+   },
+   {
+    "s": "Although expanding retrieval is commonly associated with spaced repetition, a uniform retrieval schedule is also a form of spaced repetition procedure.",
+    "mentions": []
+   },
+   {
+    "s": "(2013) examined how the advantages of spaced repetition can be influenced by the difference in working memory and the complexity of tasks that occurs between the repetitions.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "The researchers found participants with a higher working memory benefited from spaced repetition and showed better performance on challenging tasks.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Traditionally speaking, it has not been applied to fields that required some manipulation or thought beyond simple factual/semantic information.",
+    "mentions": []
+   },
+   {
+    "s": "These researchers also found that it is beneficial for feedback to be applied when administering the tests.",
+    "mentions": []
+   }
+  ]
+ },
+ {
+  "id": "spacing-effect",
+  "title": "Spacing effect",
+  "source_article": "Spacing effect",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "concept",
+  "desc": "Psychological effect that people learn more by spreading studying out in time",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "間隔效應"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "The spacing effect demonstrates that learning is more effective when study sessions are spaced out. This effect shows that more information is encoded into long-term memory by spaced study sessions, also known as spaced repetition or spaced presentation, than by massed presentation (\"cramming\"). The phenomenon was first identified by Hermann Ebbinghaus, and his detailed study of it was published in the 1885 book Über das Gedächtnis. Untersuchungen zur experimentellen Psychologie (Memory: A Contribution to Experimental Psychology), which suggests that active recall with increasing time intervals reduces the probability of forgetting information. This robust finding has been supported by studies of many explicit memory tasks such as free recall, recognition, cued-recall, and frequency estimation (for reviews see Crowder 1976; Greene, 1989). Researchers have offered several possible explanations of the spacing effect, and much research has been conducted that supports its impact on recall. In spite of these findings, the robustness of this phenomenon and its resistance to experimental manipulation have made empirical testing of its parameters difficult. While many others have contributed important research regarding the spacing effect, Robert Bjork and his associates in the Bjork Learning and Forgetting Lab and Cogfog group at UCLA have performed much research into various aspects of this phenomenon as well as into its practical application for education.",
+  "sentences": [
+   {
+    "s": "This effect shows that more information is encoded into long-term memory by spaced study sessions, also known as spaced repetition or spaced presentation, than by massed presentation (\"cramming\").",
+    "mentions": [
+     "spaced-repetition"
+    ]
+   },
+   {
+    "s": "The phenomenon was first identified by Hermann Ebbinghaus, and his detailed study of it was published in the 1885 book Über das Gedächtnis.",
+    "mentions": [
+     "p-hermann-ebbinghaus"
+    ]
+   },
+   {
+    "s": "Untersuchungen zur experimentellen Psychologie (Memory: A Contribution to Experimental Psychology), which suggests that active recall with increasing time intervals reduces the probability of forgetting information.",
+    "mentions": [
+     "testing-effect"
+    ]
+   },
+   {
+    "s": "This robust finding has been supported by studies of many explicit memory tasks such as free recall, recognition, cued-recall, and frequency estimation (for reviews see Crowder 1976; Greene, 1989).",
+    "mentions": []
+   },
+   {
+    "s": "While many others have contributed important research regarding the spacing effect, Robert Bjork and his associates in the Bjork Learning and Forgetting Lab and Cogfog group at UCLA have performed much research into various aspects of this phenomenon as well as into its practical application for education.",
+    "mentions": [
+     "p-robert-a-bjork"
+    ]
+   },
+   {
+    "s": "(1998) proposed that with cued memory of unfamiliar stimuli, a short-term perceptually-based repetition priming mechanism supports the spacing effect.",
+    "mentions": []
+   },
+   {
+    "s": "This resistance to the font manipulation is expected with this two-factor account, as semantic processing of words at study determines performance on a later memory test, and the font manipulation is irrelevant to this form of processing.",
+    "mentions": []
+   },
+   {
+    "s": "According to this view, spaced repetition typically entails some variability in presentation contexts, resulting in a greater number of retrieval cues.",
+    "mentions": [
+     "spaced-repetition"
+    ]
+   },
+   {
+    "s": "Contrastingly, massed repetitions have limited presentations and therefore fewer retrieval cues.",
+    "mentions": []
+   },
+   {
+    "s": "Greene (1989) proposed a two-factor account of the spacing effect, combining deficient processing and study-phase retrieval accounts.",
+    "mentions": []
+   },
+   {
+    "s": "Greene (1989) proposed this to be the case in cued-memory tasks (e.g. recognition memory, frequency estimation tasks), which rely more on item information and less on contextual information.",
+    "mentions": []
+   },
+   {
+    "s": "If encoding variability  is an important mechanism of the spacing effect, then a good advertising strategy might include a distributed presentation of different versions of the same ad.",
+    "mentions": []
+   },
+   {
+    "s": "Appleton-Knapp, Bjork and Wickens (2005) examined the effects of spacing on advertising.",
+    "mentions": [
+     "p-robert-a-bjork"
+    ]
+   },
+   {
+    "s": "In the second part of the experiment, practice problems were either grouped by type or mixed randomly.",
+    "mentions": []
+   },
+   {
+    "s": "The desirable difficulties encountered by the randomly mixed problems were effective, and the performance by students who solved the randomly mixed problems was vastly superior to the students who solved the problems grouped by type.",
+    "mentions": [
+     "desirable-difficulty"
+    ]
+   },
+   {
+    "s": "For all three difficulty rankings of the foreign words, recall was highest for the 56-day interval as opposed to a 28-day or a 14-day interval.",
+    "mentions": []
+   },
+   {
+    "s": "In 2008, Kornell and Bjork published a study that suggested inductive learning is more effective when spaced than massed.",
+    "mentions": [
+     "observational-learning",
+     "p-robert-a-bjork"
+    ]
+   },
+   {
+    "s": "Inductive learning is learning through observation of exemplars, so the participants did not actively take notes or solve problems.",
+    "mentions": [
+     "observational-learning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "split-attention-effect",
+  "title": "Split attention effect",
+  "source_article": "Split attention effect",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "concept",
+  "desc": "Learning effect inherent within some poorly designed instructional material safe",
+  "zh_candidates": {
+   "zhwiki_title": "注意力分散效应",
+   "wikidata_labels": {
+    "zh": "分散注意力效應"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "The split-attention effect is a learning effect inherent within some poorly designed instructional materials. It is apparent when the same modality (e.g. visual) is used for various types of information within the same display. Users must split their attention between the materials, for example, an image and text, to understand the information being conveyed. The split-attention effect can occur physically through visual and auditory splits and temporally when time distances two pieces of information that should be connected.",
+  "sentences": [
+   {
+    "s": "Consider the graphic below from Tarmizi and Sweller.",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "Ward and Sweller advise instructional designers to be careful when they direct a learner's attention.",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "In several studies and experiments, Sweller and his associates found that learners had difficulty following some worked examples with diagrams separated from formulas, whereas learners using integrated diagrams were better able to process that information, and significantly improved their performance relative to their peers.",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "Chandler and Sweller found that this effect extends to a variety of other disciplines, due to it being a limitation in human information processing.",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "This is the result of high visual cognitive load due to poor instructional design.",
+    "mentions": [
+     "cognitive-load",
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "The split-attention effect is an important form of extraneous cognitive load that instructional material designers should avoid.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "Chandler and Sweller found through empirical study that the integration of text and diagrams reduces cognitive load and facilitates learning.",
+    "mentions": [
+     "cognitive-load",
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "A study done in 1979 by Egan and Schwartz revealed the importance of chunking in the recall process of symbolic images.",
+    "mentions": [
+     "chunking-psychology"
+    ]
+   },
+   {
+    "s": "Chunking has been proven to be a successful aid in long-term memory and image recall.",
+    "mentions": [
+     "chunking-psychology"
+    ]
+   },
+   {
+    "s": "Egan and Schwartz's study also suggests that chunking cannot adequately be implemented when the information and an image produce a split-attention effect.",
+    "mentions": [
+     "chunking-psychology"
+    ]
+   },
+   {
+    "s": "Split attention is important evidence of the cognitive load theory as it demonstrates that the working memory load of instructional materials is important in the design of instructional materials.",
+    "mentions": [
+     "cognitive-load",
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Chandler and Sweller also found that students viewing integrated instruction spent less time processing the materials and outperformed students in the split attention condition.",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "Pociask and Morrison found in another study that integrated materials resulted in higher test scores and reduces extraneous cognitive load.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "An auditory split-attention effect can occur when audio material and visual material result in an additional cognitive load.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "Moreno and Mayer found evidence for auditory split attention when they tested learners with both ambient environmental sounds and music as they learned from instructional materials.",
+    "mentions": [
+     "p-richard-e-mayer"
+    ]
+   },
+   {
+    "s": "The extraneous cognitive load imposed by music or environmental sounds were not conducive to learning.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "The redundancy effect is the idea that instruction materials that are not integrated properly produce and present information in a repetitive way, making it more likely to process unnecessary information and increase cognitive load.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "The Split-Attention Principle in Multimedia Learning",
+    "mentions": [
+     "e-learning-theory",
+     "educational-technology"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "testing-effect",
+  "title": "Testing effect",
+  "source_article": "Testing effect",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "concept",
+  "desc": "Memory effect in educational psychology",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "考試效應"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "The testing effect (also known as retrieval practice, active recall, practice testing, or test-enhanced learning) suggests long-term memory is increased when part of the learning period is devoted to retrieving information from memory. It is different from the more general practice effect, defined in the APA Dictionary of Psychology as \"any change or improvement that results from practice or repetition of task items or activities.\" Cognitive psychologists are working with educators to look at how to take advantage of tests—not as an assessment tool, but as a teaching tool since testing prior knowledge is more beneficial for learning when compared to only reading or passively studying material (even more so when the test is more challenging for memory).",
+  "sentences": [
+   {
+    "s": "The testing effect (also known as retrieval practice, active recall, practice testing, or test-enhanced learning) suggests long-term memory is increased when part of the learning period is devoted to retrieving information from memory.",
+    "mentions": []
+   },
+   {
+    "s": "Cognitive psychologists are working with educators to look at how to take advantage of tests—not as an assessment tool, but as a teaching tool since testing prior knowledge is more beneficial for learning when compared to only reading or passively studying material (even more so when the test is more challenging for memory).",
+    "mentions": []
+   },
+   {
+    "s": "Towards the end of the 19th century, Harvard psychologist William James described the testing effect in the following section of his 1890 book \"The Principles of Psychology\" \"A curious peculiarity of our memory is that things are impressed better by active than by passive repetition.",
+    "mentions": []
+   },
+   {
+    "s": "The first documented empirical studies on the testing effect were published in 1909 by Edwina E.",
+    "mentions": []
+   },
+   {
+    "s": "In his 1932 book Psychology of Study, C.",
+    "mentions": []
+   },
+   {
+    "s": "Studies in retrieval practice started in 1987 by John.",
+    "mentions": []
+   },
+   {
+    "s": "This could support findings that individual differences in personality traits or with working memory capacity, don't seem to have any negative impacts of the testing effect, with a greater impact for lower ability individuals.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Despite some doubting knowledge transfer across a topic when testing with some studies showing contradictory evidence suggesting recognition was better than recall, inferential thinking has been supported and the transfer of learning is at its strongest with application of theory to practice, inference questions, medical education, and problems involving medical diagnosis.",
+    "mentions": [
+     "transfer-of-learning"
+    ]
+   },
+   {
+    "s": "Using spaced repetition has shown an increase on the testing effect with a greater impact with a delay in testing, but the delay could lead to forgetting or retrieval-induced forgetting.",
+    "mentions": [
+     "spaced-repetition"
+    ]
+   },
+   {
+    "s": "The rate of forgetting is not affected by the speed or degree of learning but by the type of practice involved.",
+    "mentions": []
+   },
+   {
+    "s": "According to the retrieval effort hypothesis, \"difficult but successful retrievals are better for memory than easier successful retrievals\" which supports the idea of finding a desirable difficulty within the retrieval practice considering our memory biases.",
+    "mentions": [
+     "desirable-difficulty"
+    ]
+   },
+   {
+    "s": "Getting feedback helps with learning but finding a desirable difficulty for the test combined with feedback is more beneficial than studying or testing without feedback.",
+    "mentions": [
+     "desirable-difficulty"
+    ]
+   },
+   {
+    "s": "The Read, Recite, Review method has been proposed as a method to combine retrieval practice with feedback.",
+    "mentions": []
+   },
+   {
+    "s": "Learning using retrieval practice appears to be one of the most effective methods for promoting transfer of learning.",
+    "mentions": [
+     "transfer-of-learning"
+    ]
+   },
+   {
+    "s": "In particular the following three techniques have been identified as particularly beneficial for transfer especially when combined with feedback: i) Implementing broad rather than narrow retrieval exercises ii) Encouraging meaningful explanations of concepts or topics iii) Using a variety of complexity and formats with questions such as retrieval questions that require inference.",
+    "mentions": []
+   },
+   {
+    "s": "Some researchers have applied aspects of cognitive load theory to suggest the testing effect may disappear with increasing task difficulty due to increased element interactivity.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "Further research has demonstrated that higher-order retrieval does not need to be based on a lower-level factual recall, and that from the beginning of the learning period, both should be combined for best effect.",
+    "mentions": []
+   }
+  ]
+ },
+ {
+  "id": "theory-of-multiple-intelligences",
+  "title": "Theory of multiple intelligences",
+  "source_article": "Theory of multiple intelligences",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "theory",
+  "desc": "Educational model of human intelligence",
+  "zh_candidates": {
+   "zhwiki_title": "多元智能理論",
+   "wikidata_labels": {
+    "zh": "多元智能理論"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "The theory of multiple intelligences (MI) posits that human intelligence is not a single general ability but comprises various distinct modalities, such as linguistic, logical-mathematical, musical, and spatial intelligences. Introduced in Howard Gardner's book Frames of Mind: The Theory of Multiple Intelligences (1983), this framework has gained popularity among educators who accordingly develop varied teaching strategies purported to cater to different student strengths. Despite its educational impact, MI has faced criticism from the psychological and scientific communities. A primary point of contention is Gardner's use of the term \"intelligences\" to describe these modalities. Critics argue that labeling these abilities as separate intelligences expands the definition of intelligence beyond its traditional scope, leading to debates over its scientific validity. While empirical research often supports a general intelligence factor (or g-factor), Gardner contends that his model offers a more nuanced understanding of human cognitive abilities. This difference in defining and interpreting \"intelligence\" has fueled ongoing discussions about the theory's scientific robustness.",
+  "sentences": [
+   {
+    "s": "Introduced in Howard Gardner's book Frames of Mind: The Theory of Multiple Intelligences (1983), this framework has gained popularity among educators who accordingly develop varied teaching strategies purported to cater to different student strengths.",
+    "mentions": [
+     "p-howard-gardner"
+    ]
+   },
+   {
+    "s": "A primary point of contention is Gardner's use of the term \"intelligences\" to describe these modalities.",
+    "mentions": [
+     "p-howard-gardner"
+    ]
+   },
+   {
+    "s": "While empirical research often supports a general intelligence factor (or g-factor), Gardner contends that his model offers a more nuanced understanding of human cognitive abilities.",
+    "mentions": [
+     "p-howard-gardner"
+    ]
+   },
+   {
+    "s": "Gardner elaborates to say that this also includes a sense of timing, a clear sense of the goal of a physical action, along with the ability to train responses.",
+    "mentions": [
+     "p-howard-gardner"
+    ]
+   },
+   {
+    "s": "Gardner believes that careers that suit those with high bodily-kinesthetic intelligence include: athletes, dancers, musicians, actors, craftspeople, builders, technicians, and firefighters.",
+    "mentions": [
+     "p-howard-gardner"
+    ]
+   },
+   {
+    "s": "The ability to control the physical body and the mind-body connection is part of a much broader range of human potential as set out in Gardner's theory of multiple intelligences.",
+    "mentions": [
+     "p-howard-gardner"
+    ]
+   },
+   {
+    "s": "Gardner believes that careers that suit those with high interpersonal intelligence include leaders, politicians, managers, teachers, clergy, counselors, social workers, and sales persons.",
+    "mentions": [
+     "p-howard-gardner"
+    ]
+   },
+   {
+    "s": "Not part of Gardner's original seven, naturalistic intelligence was proposed by him in 1995: If I were to rewrite Frames of Mind today, I would probably add an eighth intelligence—the intelligence of the naturalist.",
+    "mentions": [
+     "p-howard-gardner"
+    ]
+   },
+   {
+    "s": "Adams argues that based on Gardner's definition of multiple intelligences, digital intelligence—a meta-intelligence composed of many other identified intelligences and stemmed from human interactions with digital computers—now exists.",
+    "mentions": [
+     "p-howard-gardner"
+    ]
+   },
+   {
+    "s": "Although the distinction between intelligences has been set out in great detail, Gardner opposes the idea of labelling learners to a specific intelligence.",
+    "mentions": [
+     "p-howard-gardner"
+    ]
+   },
+   {
+    "s": "According to a 2006 study, each of the domains proposed by Gardner involves a blend of the general g factor, cognitive abilities other than g, and, in some cases, non-cognitive abilities or personality characteristics.",
+    "mentions": [
+     "p-howard-gardner"
+    ]
+   },
+   {
+    "s": "While learning style theories are fundamentally different from the eight intelligences, there is a model proposed by Richard Strong and others that integrates a person’s preference with the eight intelligences to produce a descriptive tapestry of a person’s intellectual dispositions.",
+    "mentions": [
+     "learning-styles"
+    ]
+   },
+   {
+    "s": "A major criticism of the theory is that it is ad hoc: that Gardner is not expanding the definition of the word \"intelligence\", but rather denies the existence of intelligence as traditionally understood, and instead uses the word \"intelligence\" where other people have traditionally used words like \"ability\" and \"aptitude\".",
+    "mentions": [
+     "p-howard-gardner"
+    ]
+   },
+   {
+    "s": "White (2006) points out that Gardner's selection and application of criteria for his \"intelligences\" is subjective and arbitrary, and that a different researcher would likely have come up with different criteria.",
+    "mentions": [
+     "p-howard-gardner"
+    ]
+   },
+   {
+    "s": "Some criticisms arise from the fact that Gardner has not provided a test of his multiple intelligences.",
+    "mentions": [
+     "p-howard-gardner"
+    ]
+   },
+   {
+    "s": "In Demetriou's theory, one of the neo-Piagetian theories of cognitive development, Gardner is criticized for underestimating the effects exerted on the various domains of intelligences by the various subprocesses that define overall processing efficiency, such as speed of processing, executive functions, working memory, and meta-cognitive processes underlying self-awareness and self-regulation.",
+    "mentions": [
+     "p-howard-gardner",
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Many of Gardner's \"intelligences\" correlate with the g factor, supporting the idea of a single dominant type of intelligence.",
+    "mentions": [
+     "p-howard-gardner"
+    ]
+   },
+   {
+    "s": "Each of the domains proposed by Gardner involved a blend of g, of cognitive abilities other than g, and, in some cases, of non-cognitive abilities or of personality characteristics.",
+    "mentions": [
+     "p-howard-gardner"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "transfer-of-learning",
+  "title": "Transfer of learning",
+  "source_article": "Transfer of learning",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "concept",
+  "desc": "Educational psychology concept",
+  "zh_candidates": {
+   "zhwiki_title": "学习迁移",
+   "wikidata_labels": {
+    "zh": "学习迁移"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Transfer of learning occurs when people apply information, strategies, and skills they have learned to a new situation or context. Transfer is not a discrete activity, but is rather an integral part of the learning process. Researchers attempt to identify when and how transfer occurs and to offer strategies to improve transfer.",
+  "sentences": [
+   {
+    "s": "Transfer is not a discrete activity, but is rather an integral part of the learning process.",
+    "mentions": []
+   },
+   {
+    "s": "The formal discipline (or mental discipline) approach to learning believed that specific mental faculties could be strengthened by particular courses of training and that these strengthened faculties transferred to other situations, based on faculty psychology which viewed the mind as a collection of separate modules or faculties assigned to various mental tasks.",
+    "mentions": []
+   },
+   {
+    "s": "Disputing formal discipline, Edward Thorndike and Robert S.",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "The notion was originally introduced as transfer of practice.",
+    "mentions": []
+   },
+   {
+    "s": "They explored how individuals would transfer learning in one context to another similar context and how \"improvement in one mental function\" could influence a related one.",
+    "mentions": []
+   },
+   {
+    "s": "Their theory implied that transfer of learning depends on how similar the learning task and transfer tasks are, or where \"identical elements are concerned in the influencing and influenced function\", now known as the identical element theory.",
+    "mentions": []
+   },
+   {
+    "s": "Thorndike urged schools to design curricula with tasks similar to those students would encounter outside of school to facilitate the transfer of learning.",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "In contrast to Thorndike, Edwin Ray Guthrie's law of contiguity expected little transfer of learning.",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "Skinner's concept of a response to a stimulus occurring to other stimuli.",
+    "mentions": [
+     "p-b-f-skinner"
+    ]
+   },
+   {
+    "s": "When new information enters the working memory, long-term memory is searched for associations which combine with the new information in working memory.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "When Thorndike refers to similarity of elements between learning and transfer, the elements can be conditions or procedures.",
+    "mentions": [
+     "p-edward-thorndike"
+    ]
+   },
+   {
+    "s": "Procedures include sequences of events or information.",
+    "mentions": []
+   },
+   {
+    "s": "Although the theory is that the similarity of elements facilitates transfer, there is a challenge in identifying which specific elements had an effect on the learner at the time of learning.",
+    "mentions": []
+   },
+   {
+    "s": "Factors that can affect transfer include:",
+    "mentions": []
+   },
+   {
+    "s": "Methods for abstracting knowledge include seeking the underlying principles in what is learned, creating models, and identifying analogies and metaphors, all of which assist with creating associations and encouraging transfer.",
+    "mentions": []
+   },
+   {
+    "s": "Teachers, being part of the learning environment, can be an instrument of transfer (both positive and negative).",
+    "mentions": []
+   },
+   {
+    "s": "Recommendations for teaching for transfer include the hugging and bridging strategies; providing authentic environment and activities within a conceptual framework; encouraging problem-based learning; community of practice; cognitive apprenticeship; and game-based learning.",
+    "mentions": [
+     "cognitive-apprenticeship",
+     "community-of-practice",
+     "problem-based-learning"
+    ]
+   },
+   {
+    "s": "Some methods for bridging include brainstorming, developing analogies, and metacognition.",
+    "mentions": [
+     "metacognition"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "worked-example-effect",
+  "title": "Worked-example effect",
+  "source_article": "Worked-example effect",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "concept",
+  "desc": "Aspect of cognitive load theory",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "The worked-example effect is a learning effect predicted by cognitive load theory. Specifically, it refers to improved learning observed when worked examples are used as part of instruction, compared to other instructional techniques such as problem-solving:233 and discovery learning. According to Sweller: \"The worked example effect is the best known and most widely studied of the cognitive load effects\". Worked examples improve learning by reducing cognitive load during skill acquisition, and \"is one of the earliest and probably the best known cognitive load reducing technique\". In particular, worked examples provide instructions to reduce extraneous cognitive load and increase germane cognitive load for the learner initially when few schemas are available. Intrinsic cognitive load is a third type of cognitive load that provides a base load that is irreducible. Extraneous load is reduced by scaffolding of worked examples at the beginning of skill acquisition. Finally, worked examples can also increase germane load when prompts for self-explanations are used. Renkl suggests that worked examples are best used in \"sequences of faded examples for certain problem types in order to foster understanding in skill acquisition,\" and that prompts, help system, and/or training be used to facilitate the learners' self-explanations. This view is supported by experimental findings comparing a faded worked-example procedure and a well-supported problem-solving approach. \"Studying [worked examples] loses its effectiveness with increasing expertise\", an effect known as the expertise reversal effect. …",
+  "sentences": [
+   {
+    "s": "The worked-example effect is a learning effect predicted by cognitive load theory.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "Specifically, it refers to  improved learning observed when worked examples are used as part of instruction, compared to other instructional techniques such as problem-solving:233 and discovery learning.",
+    "mentions": [
+     "discovery-learning"
+    ]
+   },
+   {
+    "s": "According to Sweller: \"The worked example effect is the best known and most widely studied of the cognitive load effects\".",
+    "mentions": [
+     "cognitive-load",
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "Worked examples improve learning by reducing cognitive load during skill acquisition, and \"is one of the earliest and probably the best known cognitive load reducing technique\".",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "In particular, worked examples provide instructions to reduce extraneous cognitive load and increase germane cognitive load for the learner initially when few schemas are available.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "Intrinsic cognitive load is a third type of cognitive load that provides a base load that is irreducible.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "Addressing such restrictions in multimedia learning environments remains an area of active research.",
+    "mentions": [
+     "e-learning-theory",
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "\"A worked example is a step-by-step demonstration of how to perform a task or how to solve a problem\".",
+    "mentions": [
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "Sweller and Cooper were not the first to use this form of instruction, but certainly they were the first to describe it from a cognitive load perspective.",
+    "mentions": [
+     "cognitive-load",
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "While studying problem-solving tactics, Sweller and Cooper used worked examples as a substitute for conventional problem-solving for those learning algebra.",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "Sweller and Cooper had developed worked examples as a means of limiting problem solving search.",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "Importantly, Sweller and Cooper used worked-out example-problem pairs as opposed to individual worked examples.",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "Gog, Kester and Paas (2011) investigated the effectiveness of three strategies of example-based learning to problem solving on novices' cognitive load and learning, using electrical circuit troubleshooting tasks.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "It was also observed that higher performance was reached with significantly lower investment of mental effort during the training.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "Another issue regarding worked examples was observed by Quilici and Mayer, who found that providing learners with three examples of each problem type, as opposed to one, did not result in any differences in students' ability to sort subsequent problems into the appropriate types.",
+    "mentions": [
+     "p-richard-e-mayer"
+    ]
+   },
+   {
+    "s": "Ward and Sweller suggest that under some conditions \"worked examples are no more effective, and possibly less effective, than solving problems\".",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "Thus it is important that worked examples be structured effectively, so that extraneous cognitive load does not impact learners.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "On the other hand, worked-out examples may constitute cognitive load and cause redundancy for learners with prior knowledge, in contrast with novice learners for whom worked-out examples rather serve as a compass that provides a direct guide to solving similar problems.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "working-memory",
+  "title": "Working memory",
+  "source_article": "Working memory",
+  "section_level": false,
+  "lane": "cognitivism",
+  "type": "concept",
+  "desc": "Cognitive system for temporarily holding information",
+  "zh_candidates": {
+   "zhwiki_title": "工作记忆",
+   "wikidata_labels": {
+    "zh": "工作记忆"
+   },
+   "wikidata_aliases": [
+    "注意力不足過動症與工作記憶的關係",
+    "注意力與工作記憶的關係"
+   ]
+  },
+  "lead": "Working memory is a cognitive system with a limited capacity that can hold information temporarily. It is important for reasoning and the guidance of decision-making and behavior. Working memory is often used synonymously with short-term memory, but some theorists consider the two forms of memory distinct, assuming that working memory allows for the manipulation of stored information, whereas short-term memory only refers to the short-term storage of information. Working memory is a theoretical concept central to cognitive psychology, neuropsychology, and neuroscience.",
+  "sentences": [
+   {
+    "s": "The term \"working memory\" was coined by Miller, Galanter, and Pribram, and was used in the 1960s in the context of theories that likened the mind to a computer.",
+    "mentions": [
+     "p-george-armitage-miller"
+    ]
+   },
+   {
+    "s": "In 1968, Atkinson and Shiffrin used the term to describe their \"short-term store\".",
+    "mentions": [
+     "p-richard-c-atkinson",
+     "p-richard-shiffrin"
+    ]
+   },
+   {
+    "s": "Other suggested names were short-term memory, primary memory, immediate memory, operant memory, and provisional memory.",
+    "mentions": [
+     "operant-conditioning"
+    ]
+   },
+   {
+    "s": "The term working memory became dominant in the field after Baddeley and Hitch showed in 1974 that a single module could not account for all kinds of temporary memory.",
+    "mentions": [
+     "p-alan-baddeley"
+    ]
+   },
+   {
+    "s": "Working memory is not completely distinct from short-term memory, and it has been defined in three slightly different ways: as short-term memory applied to cognitive tasks, as a multi-component system that holds and manipulates information in short-term memory, and as the use of attention to manage short-term memory.",
+    "mentions": []
+   },
+   {
+    "s": "Numerous models have been proposed for how working memory functions, both anatomically and cognitively.",
+    "mentions": []
+   },
+   {
+    "s": "In 1974 Baddeley and Hitch introduced the multicomponent model of working memory.",
+    "mentions": [
+     "p-alan-baddeley"
+    ]
+   },
+   {
+    "s": "In 2000 Baddeley extended the model by adding a fourth component, the episodic buffer, which holds representations that integrate phonological, visual, and spatial information, and possibly information not covered by the subordinate systems (e.g., semantic information, musical information).",
+    "mentions": [
+     "p-alan-baddeley"
+    ]
+   },
+   {
+    "s": "The episodic buffer also helps explain how information from separate working memory systems can be combined into meaningful episodes and supports complex cognitive tasks that require information from multiple memory task (Baddeley, A.D.",
+    "mentions": [
+     "p-alan-baddeley"
+    ]
+   },
+   {
+    "s": "Anders Ericsson and Walter Kintsch have introduced the notion of \"long-term working memory\", which they define as a set of \"retrieval structures\" in long-term memory that enable seamless access to the information relevant for everyday tasks.",
+    "mentions": [
+     "p-k-anders-ericsson"
+    ]
+   },
+   {
+    "s": "An early quantification of the capacity limit associated with short-term memory was the \"magical number seven\" suggested by Miller in 1956.",
+    "mentions": [
+     "p-george-armitage-miller"
+    ]
+   },
+   {
+    "s": "Miller claimed that the information-processing capacity of young adults is around seven elements, referred to as \"chunks\", regardless of whether the elements are digits, letters, words, or other units.",
+    "mentions": [
+     "p-george-armitage-miller"
+    ]
+   },
+   {
+    "s": "One person studied by Ericsson and his colleagues, for example, used an extensive knowledge of racing times from the history of sports in the process of coding chunks: several such chunks could then be combined into a higher-order chunk, forming a hierarchy of chunks.",
+    "mentions": [
+     "p-k-anders-ericsson"
+    ]
+   },
+   {
+    "s": "Practicing memory skills such as these does not expand working memory capacity proper: it is the capacity to transfer (and retrieve) information from long-term memory that is improved, according to Ericsson and Kintsch (1995; see also Gobet & Simon, 2000).",
+    "mentions": [
+     "p-k-anders-ericsson"
+    ]
+   },
+   {
+    "s": "The theory therefore predicts that the amount of forgetting depends on the temporal density (rate and duration) of attentional demands of the processing task—this density is called cognitive load.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "The cognitive load depends on two variables, the rate at which the processing task requires individual steps to be carried out, and the duration of each step.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "For example, if the processing task consists of adding digits, then having to add another digit every half-second places a higher cognitive load on the system than having to add another digit every two seconds.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "In a series of experiments, Barrouillet and colleagues have shown that memory for lists of letters depends neither on the number of processing steps nor the total time of processing but on cognitive load.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conceptual-change",
+  "title": "Conceptual change",
+  "source_article": "Conceptual change",
+  "section_level": false,
+  "lane": "constructivism",
+  "type": "theory",
+  "desc": null,
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "Conceptual change is the process whereby concepts and relationships between them change over the course of an individual person's lifetime or over the course of history. Research in four different fields – cognitive psychology, cognitive developmental psychology, science education, and history and philosophy of science - has sought to understand this process. Indeed, the convergence of these four fields, in their effort to understand how concepts change in content and organization, has led to the emergence of an interdisciplinary sub-field in its own right. This sub-field is referred to as \"conceptual change\" research.",
+  "sentences": [
+   {
+    "s": "Within cognitive developmental psychology, the interest in conceptual change was motivated by problems identified in the stage theory of cognitive development proposed by Jean Piaget.",
+    "mentions": [
+     "p-jean-piaget",
+     "piaget-s-theory-of-cognitive-development"
+    ]
+   },
+   {
+    "s": "Piaget claimed that the developing child passed through a series of four distinct stages of thought and that concept development reflected these broad transitions between stages.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "These developments in cognitive studies of resistance to conceptual change, cognitive developmental psychology and science education occurred against a background of (and were influenced by) developments within the history and philosophy of science.",
+    "mentions": []
+   },
+   {
+    "s": "He pointed out that it is sometimes very difficult to characterize how a more recent concept is better than a predecessor.",
+    "mentions": []
+   },
+   {
+    "s": "Thus, the content of the two concepts and relationships to others can be so different that it is inappropriate to compare the two successor concepts directly with one another.",
+    "mentions": []
+   },
+   {
+    "s": "However, one sense seems to have had the most influence on what came to be referred to as \"conceptual change research.",
+    "mentions": []
+   },
+   {
+    "s": "Kuhn's work, and that of other philosophers and historians of science, had a substantial influence on cognitive developmental and science education research.",
+    "mentions": []
+   },
+   {
+    "s": "This perspective was the most directly inspired by Kuhn's work.",
+    "mentions": []
+   },
+   {
+    "s": "This \"framework theory\" view suggests that when new ideas are encountered, basic ontological commitments influence how they are ignored, resisted, or assimilated.",
+    "mentions": []
+   },
+   {
+    "s": "These are sub-conceptual in that they are of a smaller \"grain size\" than meanings associated with words and often can be seen to originate from abstractions from sensorimotor schemas.",
+    "mentions": []
+   },
+   {
+    "s": "The reorganization is seen as involving the gradual increase in the degree of coherence and consistency in the application of knowledge systems composed of a heterogeneous collection of resources.",
+    "mentions": []
+   },
+   {
+    "s": "In addition, theoretical accounts of conceptual change have varied on another dimension – the extent to which the process of change should be seen as a \"rational\" or purely \"cognitive\" process, as opposed to one involving emotional, motivational and sociocultural elements.",
+    "mentions": []
+   },
+   {
+    "s": "Despite the various points of disagreement, there has been a great deal of consensus around the idea that successful conceptual change often requires meta-conceptual awareness and sophistication on the part of the learner.",
+    "mentions": []
+   },
+   {
+    "s": "Instructional approaches based on metacognition and self-regulated learning have been found to be effective in this regard and in enhancing students’ conceptual understanding.",
+    "mentions": [
+     "metacognition",
+     "self-regulated-learning"
+    ]
+   },
+   {
+    "s": "Moreover, what has come to be called cognitive-historical analysis, developed by Nancy J.",
+    "mentions": []
+   },
+   {
+    "s": "This type of analysis involves conducting historical case-studies of important episodes of theoretical change in the history of science and making use of the analytical tools of cognitive science to provide accounts of the cognitive processes involved.",
+    "mentions": []
+   },
+   {
+    "s": "Thus, the drive to make sense of anomalous observations that are inconsistent with existing concepts and the various model-based reasoning processes have been proposed as sources of conceptual change in individuals and learners.",
+    "mentions": []
+   },
+   {
+    "s": "The identification of sources of conceptual change has inspired the design of pedagogical interventions that aim to promote the development of deep conceptual understanding of challenging concepts.",
+    "mentions": []
+   }
+  ]
+ },
+ {
+  "id": "constructionism-learning-theory",
+  "title": "Constructionism (learning theory)",
+  "source_article": "Constructionism (learning theory)",
+  "section_level": false,
+  "lane": "constructivism",
+  "type": "theory",
+  "desc": "Learning theory involving the construction of mental models",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "建构主义理论"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Constructionist learning is a theory of learning centred on mental models. Constructionism advocates student-centered, discovery learning where students use what they already know to acquire more knowledge. Students learn through participation in project-based learning where they make connections between different ideas and areas of knowledge facilitated by the teacher through coaching rather than using lectures or step-by-step guidance. Further, constructionism holds that learning can happen most effectively when people are active in making tangible objects in the real world. In this sense, constructionism is connected with experiential learning and builds on Jean Piaget's epistemological theory of constructivism. Seymour Papert defined constructionism in a proposal to the National Science Foundation titled Constructionism: A New Opportunity for Elementary Science Education as follows: The word constructionism is a mnemonic for two aspects of the theory of science education underlying this project. From constructivist theories of psychology we take a view of learning as a reconstruction rather than as a transmission of knowledge. Then we extend the idea of manipulative materials to the idea that learning is most effective when part of an activity the learner experiences as constructing a meaningful product. Some scholars have tried to describe constructionism as a \"learning-by-making\" formula but, as Seymour Papert and Idit Harel say at the start of Situating Constructionism, it should be considered \"much richer and more multifaceted, and very much deeper in its implications than …",
+  "sentences": [
+   {
+    "s": "Constructionism advocates student-centered, discovery learning where students use what they already know to acquire more knowledge.",
+    "mentions": [
+     "discovery-learning",
+     "student-centered-learning"
+    ]
+   },
+   {
+    "s": "Students learn through participation in project-based learning where they make connections between different ideas and areas of knowledge facilitated by the teacher through coaching rather than using lectures or step-by-step guidance.",
+    "mentions": [
+     "project-based-learning"
+    ]
+   },
+   {
+    "s": "In this sense, constructionism is connected with experiential learning and builds on Jean Piaget's epistemological theory of constructivism.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "experiential-learning",
+     "p-jean-piaget",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Seymour Papert defined constructionism in a proposal to the National Science Foundation titled Constructionism: A New Opportunity for Elementary Science Education as follows:",
+    "mentions": [
+     "p-seymour-papert"
+    ]
+   },
+   {
+    "s": "Then we extend the idea of manipulative materials to the idea that learning is most effective when part of an activity the learner experiences as constructing a meaningful product.",
+    "mentions": []
+   },
+   {
+    "s": "Some scholars have tried to describe constructionism as a \"learning-by-making\" formula but, as Seymour Papert and Idit Harel say at the start of Situating Constructionism, it should be considered \"much richer and more multifaceted, and very much deeper in its implications than could be conveyed by any such formula.\"",
+    "mentions": [
+     "p-seymour-papert"
+    ]
+   },
+   {
+    "s": "Papert's ideas became well known through the publication of his seminal book Mindstorms: Children, Computers, and Powerful Ideas (Basic Books, 1980).",
+    "mentions": [
+     "p-seymour-papert"
+    ]
+   },
+   {
+    "s": "Papert described children creating programs in the Logo educational programming language.",
+    "mentions": [
+     "p-seymour-papert"
+    ]
+   },
+   {
+    "s": "Problem-based learning is a constructionist method which allows students to learn about a subject by exposing them to multiple problems and asking them to construct their understanding of the subject through these problems.",
+    "mentions": [
+     "problem-based-learning"
+    ]
+   },
+   {
+    "s": "The following five strategies make problem-based learning more effective:",
+    "mentions": [
+     "problem-based-learning"
+    ]
+   },
+   {
+    "s": "The larger task is important because it allows students to see that the activities can be applied to many aspects of life and, as a result, students are more likely to find the activities they are doing useful.",
+    "mentions": []
+   },
+   {
+    "s": "Not only can constructionism be applied to mathematics but to the social sciences as well.",
+    "mentions": []
+   },
+   {
+    "s": "Digital storytelling is another application of constructionism to the social sciences.",
+    "mentions": []
+   },
+   {
+    "s": "Papert was a huge proponent of bringing technology to classrooms, beginning with his early uses of the Logo language to teach mathematics to children.",
+    "mentions": [
+     "p-seymour-papert"
+    ]
+   },
+   {
+    "s": "While constructionism has, due to its impetus, been primarily used in science and mathematics teaching (in the form of inquiry-based science), it is arguable that it developed in a different form in the field of media studies in which students often engage with media theory and practice simultaneously in a complementary praxis.",
+    "mentions": [
+     "inquiry-based-learning"
+    ]
+   },
+   {
+    "s": "Beginning in the 1980s, The LEGO Group funded research of Papert's research group at the MIT Media Laboratory, which at the time was known as the \"Epistemology and Learning Group.",
+    "mentions": [
+     "p-seymour-papert"
+    ]
+   },
+   {
+    "s": "Its creators were Wally Feurzeig, Cynthia Solomon, and Papert.",
+    "mentions": [
+     "p-seymour-papert"
+    ]
+   },
+   {
+    "s": "Scratch was developed in the early 21st century at MIT Media Lab Lifelong Kindergarten Group led by Papert's pupil Mitchel Resnick.",
+    "mentions": [
+     "p-lauren-resnick",
+     "p-seymour-papert"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "constructivism-philosophy-of-education",
+  "title": "Constructivism (philosophy of education)",
+  "source_article": "Constructivism (philosophy of education)",
+  "section_level": false,
+  "lane": "constructivism",
+  "type": "paradigm",
+  "desc": "Theory of knowledge",
+  "zh_candidates": {
+   "zhwiki_title": "建構主義 (學習理論)",
+   "wikidata_labels": {
+    "zh-hans": "建构主义",
+    "zh-hant": "建構主義",
+    "zh-hk": "建構主義",
+    "zh": "建構主義"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Constructivism is a theory that suggests that learners do not passively acquire knowledge through direct instruction. Instead, they construct their understanding through experiences and social interaction, integrating new information with their existing knowledge. This theory originates from Swiss developmental psychologist Jean Piaget's theory of cognitive development.",
+  "sentences": [
+   {
+    "s": "Constructivism is a theory that suggests that learners do not passively acquire knowledge through direct instruction.",
+    "mentions": [
+     "direct-instruction",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "This theory originates from Swiss developmental psychologist Jean Piaget's theory of cognitive development.",
+    "mentions": [
+     "p-jean-piaget",
+     "piaget-s-theory-of-cognitive-development"
+    ]
+   },
+   {
+    "s": "Constructivism in educational psychology can be attributed to the work of Jean Piaget (1896–1980) and his theory of cognitive development.",
+    "mentions": [
+     "p-jean-piaget",
+     "piaget-s-theory-of-cognitive-development",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Piaget's focus was on how humans make meaning by integrating experiences with ideas, emphasizing human development as distinct from external influences Another influential figure, Lev Vygotsky (1896–1934), emphasized the importance of sociocultural learning in his theory of social constructivism, highlighting how interactions with adults, peers, and cognitive tools contribute to the formation of mental constructs.",
+    "mentions": [
+     "p-jean-piaget",
+     "p-lev-vygotsky",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Building upon Vygotsky's work, Jerome Bruner and other educational psychologists introduced the concept of instructional scaffolding, where the learning environment provides support that is gradually removed as learners internalize the knowledge.",
+    "mentions": [
+     "instructional-scaffolding",
+     "p-jerome-bruner",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Views more focused on human development within the social sphere include the sociocultural or socio-historical perspective of Lev Vygotsky and the situated cognition perspectives of Mikhail Bakhtin, Jean Lave, and Etienne Wenger.",
+    "mentions": [
+     "p-etienne-wenger",
+     "p-jean-lave",
+     "p-lev-vygotsky",
+     "situated-cognition"
+    ]
+   },
+   {
+    "s": "Piaget's theory of constructivist learning has significantly influenced learning theories and teaching methods in education.",
+    "mentions": [
+     "p-jean-piaget",
+     "piaget-s-theory-of-cognitive-development"
+    ]
+   },
+   {
+    "s": "This idea aligns with Vygotsky's concept of the \"zone of proximal development,\" where students are challenged at a level slightly above their current development.",
+    "mentions": [
+     "flow-psychology",
+     "p-lev-vygotsky",
+     "zone-of-proximal-development"
+    ]
+   },
+   {
+    "s": "Interactive learning can be facilitated through various approaches such as reciprocal teaching, peer collaboration, cognitive apprenticeship, problem-based instruction, anchored instruction, and other methods that involve collaborative learning.",
+    "mentions": [
+     "anchored-instruction",
+     "cognitive-apprenticeship",
+     "collaborative-learning",
+     "cooperative-learning",
+     "reciprocal-teaching"
+    ]
+   },
+   {
+    "s": "Social constructivism, which is strongly influenced by Vygotsky's work, proposes that knowledge is initially built within a social setting and is then taken in by individuals.",
+    "mentions": [
+     "p-lev-vygotsky",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "One concept within social constructivism is authentic or situated learning, which involves students participating in activities directly related to the practical application of their learning within a culture similar to the real-world setting.",
+    "mentions": [
+     "situated-learning",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "According to Vygotsky, meaningful learning occurs within the zone of proximal development (ZPD)—the range between what a learner can accomplish independently and what they can achieve with the guidance of a more knowledgeable peer or instructor.",
+    "mentions": [
+     "flow-psychology",
+     "meaningful-learning",
+     "p-lev-vygotsky",
+     "zone-of-proximal-development"
+    ]
+   },
+   {
+    "s": "Ernst von Glasersfeld developed radical constructivism by coupling Piaget's theory of learning and philosophical viewpoint about the nature of knowledge with Kant's rejection of an objective reality independent of human perception or reason.",
+    "mentions": [
+     "p-ernst-von-glasersfeld",
+     "p-jean-piaget",
+     "piaget-s-theory-of-cognitive-development",
+     "radical-constructivism",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "It is possible to see social constructivism as a bringing together of aspects of the work of Piaget with that of Bruner and Vygotsky.",
+    "mentions": [
+     "p-jean-piaget",
+     "p-jerome-bruner",
+     "p-lev-vygotsky",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "For example, Bruner identified three key principles of constructivism theory that include (1) Instruction must address the experiences and contexts that make the learner willing and capable of learning (learner readiness);(2), Instruction must be structured for easy comprehension by the student (structured teaching), and (3) Instruction should be designed to facilitate extrapolation and/or fill in the gaps beyond the information provided.",
+    "mentions": [
+     "p-jerome-bruner",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Here, Bruner built the bridge between Piaget's theory, that focuses on the early intellectual development of children that results from their engagement with the environment, and with Vygotsky's theory on sociocultural learning.",
+    "mentions": [
+     "p-jean-piaget",
+     "p-jerome-bruner",
+     "p-lev-vygotsky",
+     "piaget-s-theory-of-cognitive-development"
+    ]
+   },
+   {
+    "s": "Together Piaget, Bruner, and Vygotsky implement social constructivism theories.",
+    "mentions": [
+     "p-jean-piaget",
+     "p-jerome-bruner",
+     "p-lev-vygotsky",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "The concept communal constructivism was developed by Leask and Younie, in 1995, through their research on the European SchoolNet, which demonstrated the value of experts collaborating to push the boundaries of knowledge, including communal construction of new knowledge between experts, rather than the social construction of knowledge, as described by Vygotsky, where there is a learner to teacher scaffolding relationship.",
+    "mentions": [
+     "p-lev-vygotsky",
+     "social-constructivism"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "discovery-learning",
+  "title": "Discovery learning",
+  "source_article": "Discovery learning",
+  "section_level": false,
+  "lane": "constructivism",
+  "type": "pedagogy",
+  "desc": "Technique of inquiry-based learning",
+  "zh_candidates": {
+   "zhwiki_title": "發現式學習",
+   "wikidata_labels": {
+    "zh": "發現式學習"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Discovery learning is a technique of inquiry-based learning and is considered a constructivist-based approach to education. It is also referred to as problem-based learning, experiential learning, and 21st-century learning. It is supported by the work of learning theorists and psychologists Jean Piaget, Jerome Bruner, and Seymour Papert. Jerome Bruner is often credited with originating discovery learning in the 1960s, but his ideas are very similar to those of earlier writers such as John Dewey. Bruner argues that \"Practice in discovering for oneself teaches one to acquire information in a way that makes that information more readily viable in problem solving\". This philosophy later became the discovery-learning movement of the 1960s. The mantra of this philosophical movement suggests that people should \"learn by doing\". The label of discovery learning can cover a variety of instructional techniques. According to a meta-analytic review conducted by Alfieri, Brooks, Aldrich, and Tenenbaum (2011), a discovery-learning task can range from implicit pattern detection, to the elicitation of explanations and working through manuals to conducting simulations. Discovery learning can occur whenever the student is not provided with an exact answer but rather the materials in order to find the answer oneself. Discovery learning takes place in problem-solving situations where learners interact with their environments by exploring and manipulating objects, wrestling with questions and controversies, or performing experiments, while drawing on their own experiences and prior knowledge.",
+  "sentences": [
+   {
+    "s": "Discovery learning is a technique of inquiry-based learning and is considered a constructivist-based approach to education.",
+    "mentions": [
+     "inquiry-based-learning"
+    ]
+   },
+   {
+    "s": "It is also referred to as problem-based learning, experiential learning, and 21st-century learning.",
+    "mentions": [
+     "experiential-learning",
+     "problem-based-learning"
+    ]
+   },
+   {
+    "s": "It is supported by the work of learning theorists and psychologists Jean Piaget, Jerome Bruner, and Seymour Papert.",
+    "mentions": [
+     "p-jean-piaget",
+     "p-jerome-bruner",
+     "p-seymour-papert"
+    ]
+   },
+   {
+    "s": "Jerome Bruner is often credited with originating discovery learning in the 1960s, but his ideas are very similar to those of earlier writers such as John Dewey.",
+    "mentions": [
+     "p-jerome-bruner",
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Bruner argues that \"Practice in discovering for oneself teaches one to acquire information in a way that makes that information more readily viable in problem solving\".",
+    "mentions": [
+     "p-jerome-bruner"
+    ]
+   },
+   {
+    "s": "The mantra of this philosophical movement suggests that people should \"learn by doing\".",
+    "mentions": [
+     "learning-by-doing"
+    ]
+   },
+   {
+    "s": "Bruner (1961), one of the early pioneers of discovery learning, cautioned that discovery could not happen without some basic knowledge.",
+    "mentions": [
+     "p-jerome-bruner"
+    ]
+   },
+   {
+    "s": "Mayer (2004) argued that pure unassisted discovery should be eliminated due to the lack of evidence that it improves learning outcomes.",
+    "mentions": [
+     "p-richard-e-mayer"
+    ]
+   },
+   {
+    "s": "Early research demonstrated that directed discovery had positive effects on retention of information at six weeks after instruction versus that of traditional direct instruction.",
+    "mentions": [
+     "direct-instruction"
+    ]
+   },
+   {
+    "s": "Some studies show that students in discovery situations are more likely than those receiving direct instruction to encounter inconsistent or misleading feedback, encoding errors, causal misattributions, and inadequate practice and elaborations.",
+    "mentions": [
+     "direct-instruction"
+    ]
+   },
+   {
+    "s": "In these cases, direct instruction has been shown to be an efficient way to teach procedures that are difficult for students to discover on their own, such as those involved in geometry, algebra, and computer programming.",
+    "mentions": [
+     "direct-instruction"
+    ]
+   },
+   {
+    "s": "In support of the fundamental concept of discovery learning, Bruner (1961) suggested that students are more likely to remember concepts if they discover them on their own as opposed to those that are taught directly.",
+    "mentions": [
+     "p-jerome-bruner"
+    ]
+   },
+   {
+    "s": "\"For example, a science teacher might provide students with a brief demonstration of how perceptions of color change depending on the intensity of the light source and then ask them to design their own experiment to further examine this relationship\".",
+    "mentions": [
+     "observational-learning"
+    ]
+   },
+   {
+    "s": "Bruner also cautioned that such discovery could not be made prior to or without at least some base of knowledge in the topic.",
+    "mentions": [
+     "p-jerome-bruner"
+    ]
+   },
+   {
+    "s": "Kauffman has related his concerns over the use of discovery-based learning as opposed to direct instruction.",
+    "mentions": [
+     "direct-instruction"
+    ]
+   },
+   {
+    "s": "Other researchers note that there is promising work being done in the field to incorporate constructivism and cooperative grouping so that curriculum and pedagogy can meet the needs of diverse learners in an inclusion setting.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "\"Cognitive load theory suggests that the free exploration of a highly complex environment may generate a heavy working memory load that is detrimental to learning\".",
+    "mentions": [
+     "cognitive-load",
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Sweller reported that a better alternative to discovery learning was guided instruction.",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "genetic-epistemology",
+  "title": "Genetic epistemology",
+  "source_article": "Genetic epistemology",
+  "section_level": false,
+  "lane": "constructivism",
+  "type": "theory",
+  "desc": "Study of the origins of knowledge",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "发生认识论",
+    "zh-cn": "发生认识论"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Genetic epistemology (or developmental theory of knowledge) is a study of the origins (genesis) of knowledge (epistemology) established by Swiss psychologist Jean Piaget. This theory opposes traditional epistemology and unites constructivism and structuralism. Piaget took epistemology as the starting point and adopted the method of genetics, arguing that all knowledge of the child is generated through interaction with the environment.",
+  "sentences": [
+   {
+    "s": "Genetic epistemology (or developmental theory of knowledge) is a study of the origins (genesis) of knowledge (epistemology) established by Swiss psychologist Jean Piaget.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "This theory opposes traditional epistemology and unites constructivism and structuralism.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Piaget took epistemology as the starting point and adopted the method of genetics, arguing that all knowledge of the child is generated through interaction with the environment.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "The highest form of development is equilibration.",
+    "mentions": []
+   },
+   {
+    "s": "Piaget believed that knowledge is a biological function that results from the actions of an individual through change.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "He also stated that knowledge consists of structures and comes about by the adaptation of these structures to the environment.",
+    "mentions": []
+   },
+   {
+    "s": "Piaget proposes three types of knowledge: physical, logical-mathematical, and social knowledge.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "The acquisition of physical knowledge has been equated with learning in Piaget's theory (Gruber and Voneche, 1995).",
+    "mentions": [
+     "p-jean-piaget",
+     "piaget-s-theory-of-cognitive-development"
+    ]
+   },
+   {
+    "s": "Piaget also called his view constructivism, because he firmly believed that knowledge acquisition is a process of continuous self-construction.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "p-jean-piaget",
+     "self-concept",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Piaget believed that children actively approach their environments and acquire knowledge through their actions.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "inquiry-based-learning",
+  "title": "Inquiry-based learning",
+  "source_article": "Inquiry-based learning",
+  "section_level": false,
+  "lane": "constructivism",
+  "type": "pedagogy",
+  "desc": "Form of active learning",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "Inquiry-based learning"
+   },
+   "wikidata_aliases": [
+    "探究式教學"
+   ]
+  },
+  "lead": "Inquiry-based learning (also spelled as enquiry-based learning in British English) is a form of active learning that starts by posing questions, problems or scenarios. It contrasts with traditional education, which generally relies on the teacher presenting facts and their knowledge about the subject. Inquiry-based learning is often assisted by a facilitator rather than a lecturer. Inquirers will identify and research issues and questions to develop knowledge or solutions. Inquiry-based learning includes problem-based learning, and is generally used in small-scale investigations and projects, as well as research. The inquiry-based instruction is principally very closely related to the development and practice of thinking and problem-solving skills.",
+  "sentences": [
+   {
+    "s": "Inquiry-based learning (also spelled as enquiry-based learning in British English) is a form of active learning that starts by posing questions, problems or scenarios.",
+    "mentions": [
+     "active-learning"
+    ]
+   },
+   {
+    "s": "Inquiry-based learning includes problem-based learning, and is generally used in small-scale investigations and projects, as well as research.",
+    "mentions": [
+     "problem-based-learning"
+    ]
+   },
+   {
+    "s": "Inquiry-based learning is primarily a pedagogical method, developed during the discovery learning movement of the 1960s as a response to traditional forms of instruction—where people were required to memorize information from instructional materials, such as direct instruction and rote learning.",
+    "mentions": [
+     "direct-instruction",
+     "discovery-learning"
+    ]
+   },
+   {
+    "s": "The philosophy of inquiry based learning finds its antecedents in constructivist learning theories, such as the work of Piaget, Dewey, Vygotsky, and Freire among others, and can be considered a constructivist philosophy.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "p-jean-piaget",
+     "p-john-dewey",
+     "p-lev-vygotsky",
+     "p-paulo-freire"
+    ]
+   },
+   {
+    "s": "Generating information and making meaning of it based on personal or societal experience is referred to as constructivism.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Dewey's experiential learning pedagogy (that is, learning through experiences) comprises the learner actively participating in personal or authentic experiences to make meaning from it.",
+    "mentions": [
+     "experiential-learning",
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Inquiry can be conducted through experiential learning because inquiry values the same concepts, which include engaging with the content/material in questioning, as well as investigating and collaborating to make meaning.",
+    "mentions": [
+     "experiential-learning"
+    ]
+   },
+   {
+    "s": "Vygotsky approached constructivism as learning from an experience that is influenced by society and the facilitator.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "p-lev-vygotsky",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "John Dewey, a well-known philosopher of education at the beginning of the 20th century, was the first to criticize the fact that science education was not taught in a way to develop young scientific thinkers.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Dewey proposed that science should be taught as a process and way of thinking – not as a subject with facts to be memorized.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "While Dewey was the first to draw attention to this issue, much of the reform within science education followed the lifelong work and efforts of Joseph Schwab.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Open learning has been developed by a number of science educators including the American John Dewey and the German Martin Wagenschein.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "While open/true inquiry may contribute to students' initiative, flexibility and adaptability better than guided inquiry in the long run, some claim that it may lead to high cognitive load and that guided inquiry is more efficient in terms of time and content learning.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "Sociologist of education Phillip Brown defined inquisitive learning as learning that is intrinsically motivated (e.g. by curiosity and interest in knowledge for its own sake), as opposed to acquisitive learning that is extrinsically motivated (e.g. by acquiring high scores on examinations to earn credentials).",
+    "mentions": [
+     "p-ann-brown",
+     "p-john-seely-brown"
+    ]
+   },
+   {
+    "s": "America's Next Generation Science Standards (NGSS) embrace student centered inquiry-based pedagogy by implementing a three-part approach to science education: Disciplinary Core Ideas (DCIs), Science and Engineering Practices (SEPs), and Cross Cutting Concepts (CCCs).",
+    "mentions": [
+     "student-centered-learning"
+    ]
+   },
+   {
+    "s": "As a student-centered strategy, problem-based learning fits well within an inquiry based classroom.",
+    "mentions": [
+     "problem-based-learning",
+     "student-centered-learning"
+    ]
+   },
+   {
+    "s": "Bronfenbrenner's ecological model, Vygotsky's zone of proximal development, Piaget's child development theory and Dewey's experiential learning are the heart of the program's design.",
+    "mentions": [
+     "experiential-learning",
+     "flow-psychology",
+     "p-jean-piaget",
+     "p-john-dewey",
+     "p-lev-vygotsky",
+     "zone-of-proximal-development"
+    ]
+   },
+   {
+    "s": "Mayer from the University of California, Santa Barbara, wrote in 2004 that there was sufficient research evidence to make any reasonable person skeptical about the benefits of discovery learning—practiced under the guise of cognitive constructivism or social constructivism—as a preferred instructional method.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "discovery-learning",
+     "p-richard-e-mayer",
+     "social-constructivism"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "piaget-s-theory-of-cognitive-development",
+  "title": "Piaget's theory of cognitive development",
+  "source_article": "Piaget's theory of cognitive development",
+  "section_level": false,
+  "lane": "constructivism",
+  "type": "theory",
+  "desc": "Theory that discusses human intelligence from an epistemological perspective",
+  "zh_candidates": {
+   "zhwiki_title": "認知發展論",
+   "wikidata_labels": {
+    "zh-hans": "认知发展论",
+    "zh-hant": "認知發展論",
+    "zh-hk": "認知發展論",
+    "zh": "認知發展論"
+   },
+   "wikidata_aliases": [
+    "具体运算阶段",
+    "前运算阶段",
+    "形式运算阶段",
+    "感知运动阶段",
+    "认知发展理论"
+   ]
+  },
+  "lead": "Piaget's theory of cognitive development, or his genetic epistemology, is a comprehensive theory about the nature and development of human intelligence. It was originated by the Swiss developmental psychologist Jean Piaget (1896–1980). The theory deals with the nature of knowledge itself and how humans gradually come to acquire, construct, and use it. Piaget's theory is mainly known as a developmental stage theory. In 1919, while working at the Alfred Binet Laboratory School in Paris, Piaget \"was intrigued by the fact that children of different ages made different kinds of mistakes while solving problems\". His experience and observations at the Alfred Binet Laboratory were the beginnings of his theory of cognitive development. He believed that children of different ages made different mistakes because of the \"quality rather than quantity\" of their intelligence. Piaget proposed four stages to describe the cognitive development of children: the sensorimotor stage, the preoperational stage, the concrete operational stage, and the formal operational stage. Each stage describes a specific age group. In each stage, he described how children develop their cognitive skills. For example, he believed children experience the world through action, represent things with words, think logically, and use reasoning. To Piaget, cognitive development was a progressive reorganisation of mental processes resulting from biological maturation and environmental experience. He believed children construct an understanding of the world around them, notice discrepancies between what they already know …",
+  "sentences": [
+   {
+    "s": "Piaget's theory of cognitive development, or his genetic epistemology, is a comprehensive theory about the nature and development of human intelligence.",
+    "mentions": [
+     "genetic-epistemology",
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "It was originated by the Swiss developmental psychologist Jean Piaget (1896–1980).",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "Piaget's theory is mainly known as a developmental stage theory.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "In 1919, while working at the Alfred Binet Laboratory School in Paris, Piaget \"was intrigued by the fact that children of different ages made different kinds of mistakes while solving problems\".",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "Piaget proposed four stages to describe the cognitive development of children: the sensorimotor stage, the preoperational stage, the concrete operational stage, and the formal operational stage.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "Child-centred classrooms and \"open education\" directly apply Piaget's views.",
+    "mentions": [
+     "p-jean-piaget",
+     "student-centered-learning"
+    ]
+   },
+   {
+    "s": "Piaget stated that the figurative, or representational, aspects of intelligence are subservient to its operative and dynamic aspects and therefore that understanding essentially derives from the operative aspect of intelligence.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "Various teaching methods have been developed based on Piaget's insights that call for the use of questioning and inquiry-based education to help learners more blatantly face the sorts of contradictions to their pre-existing schemas that are conducive to learning.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "Piaget believed that the human brain has been programmed through evolution to bring equilibrium, which is what he believed ultimately influences structures by the internal and external processes through assimilation and accommodation.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "In his theory of cognitive development, Jean Piaget proposed that humans progress through four developmental stages: the sensorimotor stage, preoperational stage, concrete operational stage, and formal operational stage.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "Piaget coined the term \"precausal thinking\" to describe the way in which preoperational children use their own existing ideas or views, like in egocentrism, to explain cause-and-effect relationships.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "Piaget's water level task has also been applied to the elderly by Formann and results showed an age-associated non-linear decline of performance.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "Piaget’s theory has been challenged through research studies on a child’s cognitive development such as the habituation paradigm.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "These infants were shocked and confused, despite their ages not aligning with the eight months proposed by Piaget.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "Piaget's theory has been said to undervalue the influence that culture has on cognitive development.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "More recent work from a newer dynamic systems approach has strongly challenged some of the basic presumptions of the \"core knowledge\" school that Piaget suggested.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "Additionally, some psychologists, such as Lev Vygotsky and Jerome Bruner, thought differently from Piaget, suggesting that language was more important for cognition development than Piaget implied.",
+    "mentions": [
+     "p-jean-piaget",
+     "p-jerome-bruner",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Robert Kegan extended Piaget's developmental model to adults in describing what he called constructive-developmental psychology.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "problem-based-learning",
+  "title": "Problem-based learning",
+  "source_article": "Problem-based learning",
+  "section_level": false,
+  "lane": "constructivism",
+  "type": "pedagogy",
+  "desc": "Learner-centric pedagogy",
+  "zh_candidates": {
+   "zhwiki_title": "問題導向學習",
+   "wikidata_labels": {
+    "zh-hans": "问题导向学习",
+    "zh-hant": "問題導向學習",
+    "zh-hk": "問題導向學習",
+    "zh": "問題導向學習"
+   },
+   "wikidata_aliases": [
+    "基于问题的学习"
+   ]
+  },
+  "lead": "Problem-based learning (PBL) is a teaching method in which students aim to learn about a subject through the experience of solving an open-ended problem found in trigger material. The PBL process does not focus on problem solving with a defined solution, but is designed for the development of other skills and attributes. This includes knowledge acquisition, enhanced group collaboration and communication. The PBL process was developed for medical education and has since been used for other programs of learning. The process aims to allow for learners to develop skills used for their future practice. The PBL tutorial process often involves working in small groups of learners. Each student takes on a role within the group that may be formal or informal and the role often alternates. It is focused on the student's reflection and reasoning to construct their own learning. The Maastricht seven-jump process involves clarifying terms, defining problem(s), brainstorming, structuring and hypothesis, learning objectives, independent study and synthesising. In short, it is identifying what they already know, what they need to know, and how and where to access new information that may lead to the resolution of the problem. The role of the tutor within the process is to facilitate learning by supporting, guiding, and monitoring the learning process. The tutor aims to build the confidence of a student to address problems, while also expanding their understanding. This process …",
+  "sentences": [
+   {
+    "s": "This process is based on constructivism.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "It is student-focused, which allows for active learning and better understanding and retention of knowledge.",
+    "mentions": [
+     "active-learning"
+    ]
+   },
+   {
+    "s": "It fosters active learning, and also retention and development of lifelong learning skills.",
+    "mentions": [
+     "active-learning"
+    ]
+   },
+   {
+    "s": "Project based learning is more of teamwork and collaborative learning.",
+    "mentions": [
+     "collaborative-learning",
+     "cooperative-learning",
+     "project-based-learning"
+    ]
+   },
+   {
+    "s": "Since the students are self-motivated, good teamwork, self-directed learning etc. the teachers who have worked in both traditional and project based learning formats prefer project based learning.",
+    "mentions": [
+     "project-based-learning"
+    ]
+   },
+   {
+    "s": "Sweller and others published a series of studies over the past twenty years that is relevant to problem-based learning, concerning cognitive load and what they describe as the guidance-fading effect.",
+    "mentions": [
+     "cognitive-load",
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "Sweller et al. conducted several classroom-based studies with students studying algebra problems.",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "These studies have shown that active problem solving early in the learning process is a less effective instructional strategy than studying worked examples (Sweller and Cooper, 1985; Cooper and Sweller, 1987).",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "Certainly active problem solving is useful as learners become more competent, and better able to deal with their working memory limitations.",
+    "mentions": [
+     "working-memory"
+    ]
+   },
+   {
+    "s": "Sweller (1988) proposed cognitive load theory to explain how novices react to problem solving during the early stages of learning.",
+    "mentions": [
+     "cognitive-load",
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "Sweller, et al. suggests a worked example early, and then a gradual introduction of problems to be solved.",
+    "mentions": [
+     "p-john-sweller"
+    ]
+   },
+   {
+    "s": "Many forms of scaffolding have been implemented in problem-based learning to reduce the cognitive load of learners.",
+    "mentions": [
+     "cognitive-load"
+    ]
+   },
+   {
+    "s": "One example is a study on a project called GenScope, an inquiry-based science software application, which found that students using the GenScope software showed significant gains over the control groups, with the largest gains shown in students from basic courses.",
+    "mentions": [
+     "inquiry-based-learning"
+    ]
+   },
+   {
+    "s": "PBL curriculum includes building these attributes through knowledge building, written and interpersonal interactions and through the experience of the problem solving process.",
+    "mentions": [
+     "knowledge-building"
+    ]
+   },
+   {
+    "s": "For the instructors, instructional design principles for the instructors regarding the design and development of online PBL must include collaborative characteristics.",
+    "mentions": [
+     "instructional-design"
+    ]
+   },
+   {
+    "s": "As instructional technology developed over time coupled with the emergence of the internet in the mid-1990s, online education became popular gaining huge attention from organizations and institutions.",
+    "mentions": [
+     "distance-education",
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "However, the use of PBL in complete online education does not seem as established based on the relatively scarce references available in the literature.",
+    "mentions": [
+     "distance-education",
+     "educational-technology"
+    ]
+   },
+   {
+    "s": "P5BL mentoring is a structured activity that involves situated learning and constructivist learning strategies to foster the culture of practice that would extend beyond the university campus to real life.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "situated-learning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "project-based-learning",
+  "title": "Project-based learning",
+  "source_article": "Project-based learning",
+  "section_level": false,
+  "lane": "constructivism",
+  "type": "pedagogy",
+  "desc": "Learner centric pedagogy",
+  "zh_candidates": {
+   "zhwiki_title": "專題研習",
+   "wikidata_labels": {
+    "zh-hans": "专题研习",
+    "zh-hant": "專題研習",
+    "zh-hk": "專題研習",
+    "zh": "專題研習"
+   },
+   "wikidata_aliases": [
+    "探究学习",
+    "探究式学习：18条原则",
+    "探究式學習",
+    "研究性学习"
+   ]
+  },
+  "lead": "Project-based learning is a teaching method that uses a dynamic classroom approach in which students acquire deeper knowledge through active exploration of real-world challenges and problems. Students learn about a subject by working for an extended period of time to investigate and respond to a complex question, challenge, or problem. It is a style of active learning and inquiry-based learning. Project-based learning contrasts with paper-based, rote memorization, or teacher-led instruction that presents established facts or portrays a smooth path to knowledge by instead posing questions, problems, or scenarios.",
+  "sentences": [
+   {
+    "s": "Project-based learning is a teaching method that uses a dynamic classroom approach in which students acquire deeper knowledge through active exploration of real-world challenges and problems.",
+    "mentions": []
+   },
+   {
+    "s": "Students learn about a subject by working for an extended period of time to investigate and respond to a complex question, challenge, or problem.",
+    "mentions": []
+   },
+   {
+    "s": "It is a style of active learning and inquiry-based learning.",
+    "mentions": [
+     "active-learning",
+     "inquiry-based-learning"
+    ]
+   },
+   {
+    "s": "Project-based learning contrasts with paper-based, rote memorization, or teacher-led instruction that presents established facts or portrays a smooth path to knowledge by instead posing questions, problems, or scenarios.",
+    "mentions": []
+   },
+   {
+    "s": "John Dewey is recognized as one of the early proponents of project-based education or at least its principles through his idea of \"learning by doing\".",
+    "mentions": [
+     "learning-by-doing",
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "In My Pedagogical Creed (1897) Dewey enumerated his beliefs including the view that \"the teacher is not in the school to impose certain ideas or to form certain habits in the child, but is there as a member of the community to select the influences which shall affect the child and to assist him in properly responding to these\".",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "William Heard Kilpatrick built on the theory of Dewey, who was his teacher, and introduced the project method as a component of Dewey's problem method of teaching.",
+    "mentions": [
+     "p-john-dewey"
+    ]
+   },
+   {
+    "s": "Greeno) also associated project-based learning with Jean Piaget's \"situated learning\" perspective and constructivist theories.",
+    "mentions": [
+     "p-jean-piaget",
+     "situated-learning"
+    ]
+   },
+   {
+    "s": "Piaget advocated an idea of learning that does not focus on memorization.",
+    "mentions": [
+     "p-jean-piaget"
+    ]
+   },
+   {
+    "s": "Further developments to project-based education as a pedagogy later drew from the experience- and perception-based theories on education proposed by theorists such as Jan Comenius, Johann Heinrich Pestalozzi, and Maria Montessori, among others.",
+    "mentions": []
+   },
+   {
+    "s": "Problem-based learning is a similar pedagogic approach; however, problem-based approaches structure students' activities more by asking them to solve specific (open-ended) problems rather than relying on students to come up with their own problems in the course of completing a project.",
+    "mentions": [
+     "problem-based-learning"
+    ]
+   },
+   {
+    "s": "The basis of Project-based learning lies in the authenticity or real-life application of the research.",
+    "mentions": []
+   },
+   {
+    "s": "Artifacts may include a variety of media such as writings, art, drawings, three-dimensional representations, videos, photography, or technology-based presentations.",
+    "mentions": []
+   },
+   {
+    "s": "Another definition of project-based learning includes a type of instruction where students work together to solve real-world problems in their schools and communities.",
+    "mentions": []
+   },
+   {
+    "s": "The first is challenge-based learning/problem-based learning, the second is place-based education, and the third is activity-based learning.",
+    "mentions": [
+     "problem-based-learning"
+    ]
+   },
+   {
+    "s": "Project-based learning emphasizes learning activities that are long-term, interdisciplinary, and student-centered.",
+    "mentions": [
+     "student-centered-learning"
+    ]
+   },
+   {
+    "s": "According to Andrew Miller of the Buck Institute of Education, \"In order to be transparent to parents and students, you need to be able to track and monitor ongoing formative assessments that show work toward that standard.",
+    "mentions": [
+     "formative-assessment",
+     "p-george-armitage-miller"
+    ]
+   },
+   {
+    "s": "In the digital and remote learning era, traditional roles have adapted to incorporate virtual collaboration.",
+    "mentions": [
+     "distance-education"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "radical-constructivism",
+  "title": "Radical constructivism",
+  "source_article": "Radical constructivism",
+  "section_level": false,
+  "lane": "constructivism",
+  "type": "theory",
+  "desc": "Position of epistemology",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {
+    "zh": "激进建构主义"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Radical constructivism is an approach to epistemology that situates knowledge in terms of knowers' experience. It looks to break with the conception of knowledge as a correspondence between a knower's understanding of their experience and the world beyond that experience. Adopting a skeptical position towards correspondence as in principle impossible to verify because one cannot access the world beyond one's experience in order to test the relation, radical constructivists look to redefine epistemology in terms of the viability of knowledge within knowers' experience. This break from the traditional framing of epistemology differentiates it from \"trivial\" forms of constructivism that emphasise the role of the knower in constructing knowledge while maintaining the traditional perspective of knowledge in terms of correspondence. Radical constructivism has been described as a \"post-epistemological\" position. Radical constructivism was initially formulated by Ernst von Glasersfeld, who drew on the work of Jean Piaget, Giambattista Vico, and George Berkeley amongst others. Radical constructivism is closely related to second-order cybernetics, and especially the work of Heinz von Foerster, Humberto Maturana, and Francisco Varela. During the 1980s, Siegfried J. Schmidt played a leading role in establishing radical constructivism as a paradigm within the German speaking academic world. Radical constructivism has been influential in educational research and the philosophy of science. Constructivist Foundations is a free online journal publishing peer-reviewed articles on radical constructivism by researchers from multiple domains.",
+  "sentences": [
+   {
+    "s": "Radical constructivism is an approach to epistemology that situates knowledge in terms of knowers' experience.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "This break from the traditional framing of epistemology differentiates it from \"trivial\" forms of constructivism that emphasise the role of the knower in constructing knowledge while maintaining the traditional perspective of knowledge in terms of correspondence.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Radical constructivism has been described as a \"post-epistemological\" position.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Radical constructivism was initially formulated by Ernst von Glasersfeld, who drew on the work of Jean Piaget, Giambattista Vico, and George Berkeley amongst others.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "p-ernst-von-glasersfeld",
+     "p-jean-piaget",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Radical constructivism is closely related to second-order cybernetics, and especially the work of Heinz von Foerster, Humberto Maturana, and Francisco Varela.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Schmidt played a leading role in establishing radical constructivism as a paradigm within the German speaking academic world.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Radical constructivism has been influential in educational research and the philosophy of science.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Constructivist Foundations is a free online journal publishing peer-reviewed articles on radical constructivism by researchers from multiple domains.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "social-constructivism"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "spiral-approach",
+  "title": "Spiral approach",
+  "source_article": "Spiral approach",
+  "section_level": false,
+  "lane": "constructivism",
+  "type": "pedagogy",
+  "desc": "Teaching technique",
+  "zh_candidates": {
+   "zhwiki_title": null,
+   "wikidata_labels": {},
+   "wikidata_aliases": []
+  },
+  "lead": "See also spiral model, a software development approach. The spiral approach is a technique often used in education where the initial focus of instruction is the basic facts of a subject, with further details being introduced as learning progresses. Throughout instruction, both the initial basic facts and the relationships to later details are repeatedly emphasized to help enter into long-term memory. Educational researchers R. M. Harden and N. Stamper describe a spiral curriculum as one in which topics, subjects or themes are revisited throughout a course, with later encounters linked to earlier learning and increasing the learner's competence. Jerome Bruner proposed the spiral curriculum as a teaching approach in which each subject or skill area is revisited at intervals, at a more sophisticated level each time. First, there is basic knowledge of a subject, then more sophistication is added, reinforcing principles that were first discussed. This system is used in China and India. Bruner's spiral curriculum, however, draws heavily from evolution to explain how to learn better, and thus it drew criticism from conservatives. In the United States classes are split by grade — life sciences in 9th grade, chemistry in 10th, physics in 11th. The spiral teaches life sciences, chemistry, physics all in one year, then two subjects, then one, then all three again to understand how they mold together. Bruner also believes learning should be spurred by interest …",
+  "sentences": [
+   {
+    "s": "The spiral approach is a technique often used in education where the initial focus of instruction is the basic facts of a subject, with further details being introduced as learning progresses.",
+    "mentions": []
+   },
+   {
+    "s": "Jerome Bruner proposed the spiral curriculum as a teaching approach in which each subject or skill area is revisited at intervals, at a more sophisticated level each time.",
+    "mentions": [
+     "p-jerome-bruner"
+    ]
+   },
+   {
+    "s": "Bruner's spiral curriculum, however, draws heavily from evolution to explain how to learn better, and thus it drew criticism from conservatives.",
+    "mentions": [
+     "p-jerome-bruner"
+    ]
+   },
+   {
+    "s": "Bruner also believes learning should be spurred by interest in the material rather than tests or punishment, since one learns best when one finds the acquired knowledge appealing.",
+    "mentions": [
+     "p-jerome-bruner"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "activity-theory",
+  "title": "Activity theory",
+  "source_article": "Activity theory",
+  "section_level": false,
+  "lane": "sociocultural",
+  "type": "theory",
+  "desc": "Soviet psychological framework",
+  "zh_candidates": {
+   "zhwiki_title": "活動理論",
+   "wikidata_labels": {
+    "zh": "活動理論"
+   },
+   "wikidata_aliases": []
+  },
+  "lead": "Activity theory (AT; Russian: Теория деятельности) is an umbrella term for a line of eclectic social-sciences theories and research with its roots in the Soviet psychological activity theory pioneered by Sergei Rubinstein in the 1930s. It was later advocated for and popularized by Alexei Leont'ev. Some of the traces of the theory in its inception can also be found in a few works of Lev Vygotsky. These scholars sought to understand human activities as systemic and socially situated phenomena and to go beyond paradigms of reflexology (the teaching of Vladimir Bekhterev and his followers) and classical conditioning (the teaching of Ivan Pavlov and his school), psychoanalysis and behaviorism. It became one of the major psychological approaches in the former USSR, being widely used in both theoretical and applied psychology, and in education, professional training, ergonomics, social psychology and work psychology. Activity theory is more of a descriptive meta-theory or framework than a predictive theory. It considers an entire work/activity system (including teams, organizations, etc.) beyond just one actor or user. It accounts for environment, history of the person, culture, role of the artifact, motivations, and complexity of real-life activity. One of the strengths of AT is that it bridges the gap between the individual subject and the social reality—it studies both through the mediating activity. The unit of analysis in AT is the concept of object-oriented, collective and culturally mediated …",
+  "sentences": [
+   {
+    "s": "Some of the traces of the theory in its inception can also be found in a few works of Lev Vygotsky.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "These scholars sought to understand human activities as systemic and socially situated phenomena and to go beyond paradigms of reflexology (the teaching of Vladimir Bekhterev and his followers) and classical conditioning (the teaching of Ivan Pavlov and his school), psychoanalysis and behaviorism.",
+    "mentions": [
+     "behaviorism",
+     "classical-conditioning",
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "It became one of the major psychological approaches in the former USSR, being widely used in both theoretical and applied psychology, and in education, professional training, ergonomics, social psychology and work psychology.",
+    "mentions": []
+   },
+   {
+    "s": "This system includes the object (or objective), subject, mediating artifacts (signs and tools), rules, community and division of labor.",
+    "mentions": []
+   },
+   {
+    "s": "According to ethnographer Bonnie Nardi, a leading theorist in AT, activity theory \"focuses on practice, which obviates the need to distinguish 'applied' from 'pure' science—understanding everyday practice in the real world is the very objective of scientific practice. ...",
+    "mentions": []
+   },
+   {
+    "s": "Sometimes called \"Cultural-Historical Activity Theory\", this approach is particularly useful for studying a group that exists \"largely in virtual form, its communications mediated largely through electronic and printed texts.",
+    "mentions": [
+     "cultural-historical-activity-theory"
+    ]
+   },
+   {
+    "s": "Cultural-Historical Activity Theory has accordingly also been applied to genre theory within writing studies to consider how quasi-stabilized forms of communication regularize relations and work while forming communally shared knowledge and values in both educational and workplace settings.",
+    "mentions": [
+     "cultural-historical-activity-theory"
+    ]
+   },
+   {
+    "s": "The first is associated with the Moscow Institute of Psychology and in particular the \"troika\" of young Russian researchers, Vygotsky, Leont'ev and Luria.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Vygotsky founded cultural-historical psychology, a field that became the basis for modern AT; Leont'ev, one of the principal founders of activity theory, both developed and reacted against Vygotsky's work.",
+    "mentions": [
+     "cultural-historical-psychology",
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Leont'ev's formulation of general activity theory is currently a strong influence in post-Soviet developments in AT, which have largely been in social-scientific, organizational, and writing-studies rather than psychological research and organization.",
+    "mentions": []
+   },
+   {
+    "s": "This work was subsequently developed by researchers such as Pushkin, Zinchenko & Gordeeva, Ponomarenko, Zarakovsky and others, and is currently most well known through the work on systemic-structural activity theory being carried out by G.",
+    "mentions": []
+   },
+   {
+    "s": "Bedny and his associates, including a focus on the application of this theory as well as other related theories.",
+    "mentions": []
+   },
+   {
+    "s": "After Vygotsky's early death, Leont'ev became the leader of the research group nowadays known as the Kharkov School of Psychology and extended Vygotsky's research framework in significantly new ways.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "He concluded that Pavlov's reflexionism was not a sufficient explanation of animal behaviour and that animals have an active relation to reality, which he called \"activity\".",
+    "mentions": [
+     "p-ivan-pavlov"
+    ]
+   },
+   {
+    "s": "The Scandinavian AT school of thought seeks to integrate and develop concepts from Vygotsky's Cultural-historical psychology and Leont'ev's activity theory with Western intellectual developments such as Cognitive Science, American Pragmatism, Constructivism, and Actor-Network Theory.",
+    "mentions": [
+     "constructivism-philosophy-of-education",
+     "cultural-historical-psychology",
+     "p-lev-vygotsky",
+     "social-constructivism"
+    ]
+   },
+   {
+    "s": "Vygotsky described consciousness as a phenomenon that unifies attention, intention, memory, reasoning, and speech...\" and (p.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "In addition, the key idea of internalisation was originally introduced by Vygotsky as \"the internal reconstruction of an external operation.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   },
+   {
+    "s": "Internalisation has been described by Engeström as the \"key psychological mechanism\" discovered by Vygotsky and is further discussed by Verenikina.",
+    "mentions": [
+     "p-lev-vygotsky"
+    ]
+   }
+  ]
+ }
+]
